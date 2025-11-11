@@ -1,0 +1,942 @@
+function app_service_err(t, o) {
+    try {
+        o.f = '717-app_service-' + t;
+        fetch('/error', {
+            method: 'POST',
+            headers: {
+                'content-type': 'application/json'
+            },
+            body: JSON.stringify(o)
+        }).then(r=>r.text()).then(t=>t).catch(e=>e);
+    } catch (e) {}
+}
+self.onunhandledrejection = ({reason: r={}})=>app_service_err('rej', {
+    e: r.message,
+    s: r.stack
+});
+self.onerror = (m,f,l,c,e)=>app_service_err('exc', {
+    e: m,
+    s: (e && e.stack) || (f + '@' + l + ':' + c)
+});
+(function() {
+    function g(a, b, c=[]) {
+        a.port.postMessage(b, c)
+    }
+    class r {
+        constructor({port: a, send: b, gb: c, client: d}, e={}) {
+            this.methods = {};
+            d ? (a = new MessageChannel,
+            d.postMessage({}, [a.port2]),
+            (this.port = a.port1).onmessage = this.ea.bind(this)) : a ? (this.port = a).onmessage = this.ea.bind(this) : (this.port = b,
+            c && (c.onmessage = this.ea.bind(this)));
+            this.methods = e;
+            this.pa = Array(1E3);
+            this.I = 100
+        }
+        async ea({data: {M: a, I: b, D: c, X: d}={}}) {
+            if (a)
+                try {
+                    let e, f;
+                    const [h,n] = await (null == (f = (e = this.methods)[a]) ? void 0 : f.call(e, c)) || [];
+                    b && g(this, {
+                        I: b,
+                        D: h
+                    }, n)
+                } catch (e) {
+                    b && g(this, {
+                        I: b,
+                        X: e instanceof Error ? {
+                            message: e.message,
+                            stack: e.stack
+                        } : e
+                    })
+                }
+            else
+                b && (a = this.pa[b],
+                d ? a.Ga(d) : a.Ia(c),
+                this.pa[b] = void 0)
+        }
+        la(a, b) {
+            g(this, {
+                M: a,
+                D: b,
+                I: void 0
+            });
+            return new Promise((c,d)=>this.pa[void 0] = {
+                Ia: c,
+                Ga: d
+            })
+        }
+    }
+    ;function t(a, b, c, d, e, f) {
+        b = (b + a & 4294967295) + (d + f & 4294967295) & 4294967295;
+        return (b << e | b >>> 32 - e) + c & 4294967295
+    }
+    function u(a, b) {
+        let c = a[0]
+          , d = a[1]
+          , e = a[2]
+          , f = a[3];
+        c = t(d & e | ~d & f, c, d, b[0], 7, -680876936);
+        f = t(c & d | ~c & e, f, c, b[1], 12, -389564586);
+        e = t(f & c | ~f & d, e, f, b[2], 17, 606105819);
+        d = t(e & f | ~e & c, d, e, b[3], 22, -1044525330);
+        c = t(d & e | ~d & f, c, d, b[4], 7, -176418897);
+        f = t(c & d | ~c & e, f, c, b[5], 12, 1200080426);
+        e = t(f & c | ~f & d, e, f, b[6], 17, -1473231341);
+        d = t(e & f | ~e & c, d, e, b[7], 22, -45705983);
+        c = t(d & e | ~d & f, c, d, b[8], 7, 1770035416);
+        f = t(c & d | ~c & e, f, c, b[9], 12, -1958414417);
+        e = t(f & c | ~f & d, e, f, b[10], 17, -42063);
+        d = t(e & f | ~e & c, d, e, b[11], 22, -1990404162);
+        c = t(d & e | ~d & f, c, d, b[12], 7, 1804603682);
+        f = t(c & d | ~c & e, f, c, b[13], 12, -40341101);
+        e = t(f & c | ~f & d, e, f, b[14], 17, -1502002290);
+        d = t(e & f | ~e & c, d, e, b[15], 22, 1236535329);
+        c = t(d & f | e & ~f, c, d, b[1], 5, -165796510);
+        f = t(c & e | d & ~e, f, c, b[6], 9, -1069501632);
+        e = t(f & d | c & ~d, e, f, b[11], 14, 643717713);
+        d = t(e & c | f & ~c, d, e, b[0], 20, -373897302);
+        c = t(d & f | e & ~f, c, d, b[5], 5, -701558691);
+        f = t(c & e | d & ~e, f, c, b[10], 9, 38016083);
+        e = t(f & d | c & ~d, e, f, b[15], 14, -660478335);
+        d = t(e & c | f & ~c, d, e, b[4], 20, -405537848);
+        c = t(d & f | e & ~f, c, d, b[9], 5, 568446438);
+        f = t(c & e | d & ~e, f, c, b[14], 9, -1019803690);
+        e = t(f & d | c & ~d, e, f, b[3], 14, -187363961);
+        d = t(e & c | f & ~c, d, e, b[8], 20, 1163531501);
+        c = t(d & f | e & ~f, c, d, b[13], 5, -1444681467);
+        f = t(c & e | d & ~e, f, c, b[2], 9, -51403784);
+        e = t(f & d | c & ~d, e, f, b[7], 14, 1735328473);
+        d = t(e & c | f & ~c, d, e, b[12], 20, -1926607734);
+        c = t(d ^ e ^ f, c, d, b[5], 4, -378558);
+        f = t(c ^ d ^ e, f, c, b[8], 11, -2022574463);
+        e = t(f ^ c ^ d, e, f, b[11], 16, 1839030562);
+        d = t(e ^ f ^ c, d, e, b[14], 23, -35309556);
+        c = t(d ^ e ^ f, c, d, b[1], 4, -1530992060);
+        f = t(c ^ d ^ e, f, c, b[4], 11, 1272893353);
+        e = t(f ^ c ^ d, e, f, b[7], 16, -155497632);
+        d = t(e ^ f ^ c, d, e, b[10], 23, -1094730640);
+        c = t(d ^ e ^ f, c, d, b[13], 4, 681279174);
+        f = t(c ^ d ^ e, f, c, b[0], 11, -358537222);
+        e = t(f ^ c ^ d, e, f, b[3], 16, -722521979);
+        d = t(e ^ f ^ c, d, e, b[6], 23, 76029189);
+        c = t(d ^ e ^ f, c, d, b[9], 4, -640364487);
+        f = t(c ^ d ^ e, f, c, b[12], 11, -421815835);
+        e = t(f ^ c ^ d, e, f, b[15], 16, 530742520);
+        d = t(e ^ f ^ c, d, e, b[2], 23, -995338651);
+        c = t(e ^ (d | ~f), c, d, b[0], 6, -198630844);
+        f = t(d ^ (c | ~e), f, c, b[7], 10, 1126891415);
+        e = t(c ^ (f | ~d), e, f, b[14], 15, -1416354905);
+        d = t(f ^ (e | ~c), d, e, b[5], 21, -57434055);
+        c = t(e ^ (d | ~f), c, d, b[12], 6, 1700485571);
+        f = t(d ^ (c | ~e), f, c, b[3], 10, -1894986606);
+        e = t(c ^ (f | ~d), e, f, b[10], 15, -1051523);
+        d = t(f ^ (e | ~c), d, e, b[1], 21, -2054922799);
+        c = t(e ^ (d | ~f), c, d, b[8], 6, 1873313359);
+        f = t(d ^ (c | ~e), f, c, b[15], 10, -30611744);
+        e = t(c ^ (f | ~d), e, f, b[6], 15, -1560198380);
+        d = t(f ^ (e | ~c), d, e, b[13], 21, 1309151649);
+        c = t(e ^ (d | ~f), c, d, b[4], 6, -145523070);
+        f = t(d ^ (c | ~e), f, c, b[11], 10, -1120210379);
+        e = t(c ^ (f | ~d), e, f, b[2], 15, 718787259);
+        d = t(f ^ (e | ~c), d, e, b[9], 21, -343485551);
+        a[0] = c + a[0] & 4294967295;
+        a[1] = d + a[1] & 4294967295;
+        a[2] = e + a[2] & 4294967295;
+        a[3] = f + a[3] & 4294967295
+    }
+    ;Object.$ = Object.assign;
+    Object.ya = (a,b)=>{
+        for (const c in b)
+            if (b.hasOwnProperty(c)) {
+                const d = b[c];
+                a[c] = d instanceof Array ? (a[c]instanceof Array ? a[c] : []).concat(d) : d instanceof Object && !(d instanceof Function) ? Object.ya(a[c]instanceof Object ? a[c] : {}, d) : d
+            }
+        return a
+    }
+    ;
+    Object.Na = a=>Object.keys(a).length;
+    Object.La = (a,b)=>{
+        const c = {};
+        for (const d in b)
+            c[d] = 1 === b[d] ? a[d] : b[d]instanceof Function ? b[d](a) : b[d];
+        return c
+    }
+    ;
+    Object.da = (a,b,c=!0)=>{
+        if (!(a instanceof Object && b instanceof Object))
+            return a === b;
+        if (a instanceof Array || b instanceof Array)
+            return Array.da(a, b, c);
+        const d = Object.keys(a);
+        if (d.length !== Object.keys(b).length)
+            return !1;
+        for (const e of d)
+            if (!Object.da(a[e], b[e], c))
+                return !1;
+        return !0
+    }
+    ;
+    Function.ua = a=>new Promise(b=>setTimeout(b, a));
+    Array.da = (a,b,c)=>{
+        if (!(a instanceof Array && b instanceof Array && a.length === b.length))
+            return !1;
+        if (c)
+            for (let d = a.length; d--; )
+                if (!Object.da(a[d], b[d], c))
+                    return !1;
+        if (!c)
+            for (const d of a)
+                if (!b.some(e=>Object.da(d, e, c)))
+                    return !1;
+        return !0
+    }
+    ;
+    Array.Ma = (a,b,c=1)=>{
+        const d = [];
+        if (a > b)
+            for (; a >= b; a -= c)
+                d.push(a);
+        else
+            for (; a <= b; a += c)
+                d.push(a);
+        return d
+    }
+    ;
+    Array.prototype.ta = function() {
+        return this[Math.floor(Math.random() * this.length)]
+    }
+    ;
+    function v(a, ...b) {
+        (b = b.filter(c=>void 0 !== c)).length && a.push(...b);
+        return a
+    }
+    function w(a, b) {
+        b && a.forEach(b);
+        return a
+    }
+    Array.prototype.ha = function(a, b) {
+        return this.filter(c=>!~a.findIndex(d=>b(c, d)))
+    }
+    ;
+    Array.prototype.sa = Array.prototype.map;
+    String.prototype.$ = function(...a) {
+        let b = 0;
+        return this.replace(/~/g, ()=>a[b++])
+    }
+    ;
+    String.prototype.Number = function() {
+        return Number(this.replace(/,/g, "")) || 0
+    }
+    ;
+    Number.$ = (a,b=0)=>"number" === typeof a ? a.$(b) : "-";
+    Number.xa = ()=>Math.floor(256 * Math.random()) + 0;
+    Number.wa = a=>a ? Math.floor(a / 36E5) + ":" + x(Math.floor(a % 36E5 / 6E4)) + ":" + x(Math.floor(a / 1E3 % 60)) : "-";
+    Number.Sa = a=>Math.floor(a / 3600) + ":" + x(Math.floor(a % 3600 / 60));
+    Number.Ra = a=>{
+        if (!a)
+            return "0";
+        let b = Math.floor(Math.log(Math.abs(a)) / Math.log(1024));
+        return (a / 1024 ** b).toFixed(1) + ["B", "K", "M", "G", "T"][b]
+    }
+    ;
+    Number.ra = ()=>(Number(void 0) || 0).ra();
+    Number.ia = ()=>"-";
+    Number.ta = (a,b)=>Math.floor(Math.random() * (b - a + 1)) + a;
+    Number.prototype.$ = function(a=0) {
+        return this.toFixed(a).replace(/\B(?=(\d{3},?)+(?!\d))/g, ",")
+    }
+    ;
+    Number.prototype.ia = function() {
+        return this.toFixed(0).replace(/\B(?=(\d{3},?)+(?!\d))/g, ",")
+    }
+    ;
+    Number.prototype.ra = function() {
+        if (!this)
+            return "-";
+        const a = Math.floor(Math.log(Math.abs(this)) / Math.log(1024));
+        return (this / 1024 ** a).toFixed(2) + ["B", "K", "M", "G", "T"][a]
+    }
+    ;
+    function x(a) {
+        return ("0".repeat(2) + a).slice(-2)
+    }
+    const y = -(6E4 * (new Date).getTimezoneOffset());
+    Date.Ta = a=>[1, 5, 9, 13, 17, 22, 26, 30].includes(a % 33);
+    Date.ka = ()=>{
+        a += 1;
+        b += 1595;
+        var a = -355668 + 365 * b + 8 * ~~(b / 33) + ~~((b % 33 + 3) / 4) + NaN + (7 > a ? 31 * (a - 1) : 30 * (a - 7) + 186);
+        var b = 400 * ~~(a / 146097);
+        a %= 146097;
+        36524 < a && (b += 100 * ~~(--a / 36524),
+        a %= 36524,
+        365 <= a && a++);
+        b += 4 * ~~(a / 1461);
+        a %= 1461;
+        365 < a && (b += ~~((a - 1) / 365),
+        a = (a - 1) % 365);
+        a += 1;
+        let c;
+        const d = [0, 31, 0 === b % 4 && 0 !== b % 100 || 0 === b % 400 ? 29 : 28, 31, 30, 31, 30, 31, 31, 30, 31, 30, 31];
+        for (c = 0; 13 > c && a > d[c]; c++)
+            a -= d[c];
+        return new Date(b,c - 1,a)
+    }
+    ;
+    Date.ia = ()=>"-";
+    Date.Ua = ()=>{
+        const a = new Date;
+        a.setHours(0, 0, 0, 0);
+        return a
+    }
+    ;
+    Date.Va = ()=>Math.floor((Date.now() + y) / 864E5);
+    Date.Oa = ()=>Math.floor((Date.now() + y) / 864E5);
+    Date.prototype.ia = function() {
+        if (!this.getTime())
+            return "-";
+        const {y: a, m: b, d: c} = this.ka();
+        return "y/M/D".replace(/[YyMDhms]/g, d=>{
+            switch (d) {
+            case "Y":
+                return a;
+            case "y":
+                return a.toFixed().slice(-2);
+            case "M":
+                return b + 1;
+            case "D":
+                return c;
+            case "h":
+                return x(this.getHours());
+            case "m":
+                return x(this.getMinutes());
+            case "s":
+                return x(this.getSeconds())
+            }
+        }
+        )
+    }
+    ;
+    Date.prototype.$ = function(a) {
+        const {y: b, m: c, d} = this.ka();
+        return a({
+            eb: b,
+            fb: b.toFixed().slice(-2),
+            cb: c + 1,
+            bb: d,
+            Ya: this.getFullYear(),
+            ab: this.getUTCFullYear(),
+            Xa: this.getMonth(),
+            $a: this.getUTCMonth(),
+            Wa: this.getDate(),
+            Za: this.getUTCDate(),
+            H: this.getHours(),
+            h: this.getUTCHours(),
+            M: this.getMinutes(),
+            m: this.getUTCMinutes(),
+            S: this.getSeconds(),
+            s: this.getUTCSeconds()
+        })
+    }
+    ;
+    Date.prototype.ka = function() {
+        var a = this.getFullYear()
+          , b = this.getMonth() + 1
+          , c = this.getDate();
+        let d;
+        d = 2 < b ? a + 1 : a;
+        c = 355666 + 365 * a + ~~((d + 3) / 4) - ~~((d + 99) / 100) + ~~((d + 399) / 400) + c + [0, 31, 59, 90, 120, 151, 181, 212, 243, 273, 304, 334][b - 1];
+        a = -1595 + 33 * ~~(c / 12053);
+        c %= 12053;
+        a += 4 * ~~(c / 1461);
+        c %= 1461;
+        365 < c && (a += ~~((c - 1) / 365),
+        c = (c - 1) % 365);
+        186 > c ? (b = 1 + ~~(c / 31),
+        c = 1 + c % 31) : (b = 7 + ~~((c - 186) / 30),
+        c = 1 + (c - 186) % 30);
+        return {
+            y: a,
+            m: b - 1,
+            d: c
+        }
+    }
+    ;
+    Date.prototype.wa = function(a=!1) {
+        return a ? this.getUTCHours() : this.getHours()
+    }
+    ;
+    const z = ("object" == typeof window ? window : self).location;
+    Number.prototype.ia = function() {
+        return `<l>${this.toFixed(0).replace(/\B(?=(\d{3},?)+(?!\d))/g, ",")}</l>`
+    }
+    ;
+    URL.Pa = a=>a && (a instanceof URL ? a : new URL(a,z.href));
+    URL.Ka = ()=>new URL(z.href);
+    URL.prototype.ba = function(a) {
+        let b;
+        return null != (b = this.searchParams.get(a)) ? b : void 0
+    }
+    ;
+    URL.prototype.Set = function(a, b) {
+        if ("string" === typeof a)
+            void 0 === b || null === b || b instanceof Array && !b.length ? this.searchParams.delete(a) : this.searchParams.set(a, b.toString());
+        else
+            for (const [c,d] of Object.entries(a))
+                this.Set(c, d);
+        return this
+    }
+    ;
+    URL.prototype.da = function(a) {
+        return this.pathname === (null == a ? void 0 : a.pathname)
+    }
+    ;
+    ArrayBuffer.Qa = function(a, b) {
+        var c = null == a ? void 0 : a.byteLength;
+        if (!c || c !== (null == b ? void 0 : b.byteLength))
+            return !1;
+        c = c % 4 ? c % 2 ? Int8Array : Int16Array : Int32Array;
+        a = a.buffer ? new c(a.buffer,a.byteOffset,a.byteLength / c.BYTES_PER_ELEMENT) : new c(a);
+        b = b.buffer ? new c(b.buffer,b.byteOffset,b.byteLength / c.BYTES_PER_ELEMENT) : new c(b);
+        for (c = a.length; c--; )
+            if (a[c] !== b[c])
+                return !1;
+        return !0
+    }
+    ;
+    Uint8Array.aa = function(a) {
+        if (!/^([0-9a-f]{2})*$/i.test(a))
+            throw Error("HEX Error: " + a);
+        const b = new Uint8Array(a.length / 2);
+        for (let c = 0; c < a.length; c += 2)
+            b[c / 2] = parseInt(a.slice(c, c + 2), 16);
+        return b
+    }
+    ;
+    Uint8Array.ja = a=>Uint8Array.from(atob(a), b=>b.charCodeAt(0));
+    Uint8Array.ta = function(a) {
+        const b = new Uint8Array(a);
+        for (; a--; )
+            b[a] = Number.xa();
+        return b
+    }
+    ;
+    Uint8Array.prototype.aa = function() {
+        const a = [];
+        for (let b = this.length; b--; )
+            a[b] = ("00" + this[b].toString(16)).slice(-2);
+        return a.join("")
+    }
+    ;
+    Uint8Array.prototype.ja = function() {
+        let a = "";
+        for (let b = 0; b < this.length; b++)
+            a += String.fromCharCode(this[b]);
+        return btoa(a)
+    }
+    ;
+    Uint8Array.prototype.ha = function(a, b) {
+        return this.subarray(a, a + b)
+    }
+    ;
+    DataView.prototype.p = 0;
+    Blob.aa = a=>new Blob([Uint8Array.aa(a)]);
+    function A(a, b) {
+        return !0 === b ? IDBKeyRange.only(a) : b ? a ? IDBKeyRange.bound(a, b, !1, !1) : IDBKeyRange.upperBound(b, !1) : IDBKeyRange.lowerBound(a, !1)
+    }
+    function B(a, b) {
+        a.Ja = w(b, c=>{
+            c.oa = a;
+            return c
+        }
+        )
+    }
+    async function C(a) {
+        let b;
+        return null != (b = a.db) ? b : a.db = new Promise((c,d)=>{
+            const e = indexedDB.open(a.name, a.version);
+            e.onupgradeneeded = ()=>a.ma(a.db = e.result);
+            e.onsuccess = ()=>{
+                a.db = e.result;
+                a.db.onclose = ()=>a.db = null;
+                c(a.db)
+            }
+            ;
+            e.onerror = ()=>d(e.error)
+        }
+        )
+    }
+    function D(a, b, c) {
+        return a.db.createObjectStore(b, c)
+    }
+    class E {
+        constructor(a) {
+            this.name = "sp4";
+            this.version = 1;
+            a && B(this, a)
+        }
+        ma() {
+            this.Ja.forEach(a=>a.ma())
+        }
+        async Request(a, b, c, d=0, e=!1) {
+            const f = (await C(this)).transaction(a, d ? "readwrite" : "readonly", {
+                durability: 2 === d ? "strict" : "relaxed"
+            });
+            a = f.objectStore(a);
+            b = c(b ? a.index(b) : a);
+            return e ? b : b instanceof Array ? Promise.all(b.sa(h=>this.la(f, h))) : this.la(f, b)
+        }
+        la(a, b) {
+            return new Promise((c,d)=>{
+                a.onerror = ()=>d(a.error);
+                b.onerror = ()=>d(b.error);
+                b.onsuccess = ()=>c(b.result)
+            }
+            )
+        }
+    }
+    async function F(a) {
+        return new Promise((b,c)=>{
+            const d = a.Ha;
+            d.onsuccess = ()=>{
+                let e;
+                return b(d.result && (null != (e = d.result.value) ? e : Object.assign(d.result.primaryKey, {
+                    key: d.result.key
+                })))
+            }
+            ;
+            d.onerror = ()=>c(d.error);
+            "done" === d.readyState && (d.result ? d.result.continue(void 0) : b(null))
+        }
+        )
+    }
+    async function G(a) {
+        const b = [];
+        for (let c, d = 0; 10 > d && (c = await F(a)); d++)
+            b.push(c);
+        return b
+    }
+    class H {
+        constructor(a) {
+            this.Ha = a
+        }
+    }
+    function I(a, b) {
+        return a.Request(null, c=>c.count(b))
+    }
+    async function K(a) {
+        return new H(await a.oa.Request(a.name, "t", b=>b.openKeyCursor(void 0, "next"), 0, !0))
+    }
+    function L(a, b) {
+        return a.Request(null, c=>c.getAllKeys(b, void 0))
+    }
+    function M(a, b) {
+        return a.Request(null, c=>c.getAll(b, void 0))
+    }
+    function N(a, b) {
+        return a.Request(null, c=>b instanceof Array ? b.sa(d=>c.put(d)) : c.put(b), 1)
+    }
+    function O(a, b) {
+        return a.Request(null, c=>c.delete(b), 1)
+    }
+    class P {
+        constructor(a, b, c=[]) {
+            this.name = a;
+            this.keys = b;
+            this.Fa = c
+        }
+        ma() {
+            const a = D(this.oa, this.name, {
+                keyPath: this.keys
+            });
+            this.Fa.forEach(b=>a.createIndex(...b))
+        }
+        Request(a, b, c=0) {
+            return this.oa.Request(this.name, a, b, c)
+        }
+        ba(a) {
+            return this.Request(null, b=>b.get(a))
+        }
+    }
+    ;const Q = Uint8Array
+      , R = (new Q(24)).fill(0)
+      , S = (new Q(24)).fill(255);
+    async function T() {
+        indexedDB.deleteDatabase("app");
+        indexedDB.deleteDatabase("spw");
+        await caches.delete("v1");
+        await self.skipWaiting()
+    }
+    async function U() {
+        await self.clients.claim()
+    }
+    async function W(a, b, c) {
+        const d = Q.aa(c.lid)
+          , e = Q.ja(c.key);
+        var f = e, h = f.length, n = [1732584193, -271733879, -1732584194, 271733878], k;
+        for (k = 64; k <= f.length; k += 64) {
+            var l = f.subarray(k - 64, k);
+            const m = [];
+            for (let p = 0; 64 > p; p += 4)
+                m[p >> 2] = l[p] + (l[p + 1] << 8) + (l[p + 2] << 16) + (l[p + 3] << 24);
+            u(n, m)
+        }
+        f = f.subarray(k - 64);
+        l = [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0];
+        for (k = 0; k < f.length; k++)
+            l[k >> 2] |= f[k] << (k % 4 << 3);
+        l[k >> 2] |= 128 << (k % 4 << 3);
+        if (55 < k)
+            for (u(n, l),
+            k = 0; 16 > k; k++)
+                l[k] = 0;
+        l[14] = 8 * h;
+        u(n, l);
+        f = new Uint8Array(16);
+        for (h = 0; 4 > h; h++)
+            k = n[h],
+            l = 4 * h,
+            f[l] = k & 255,
+            f[l + 1] = k >> 8 & 255,
+            f[l + 2] = k >> 16 & 255,
+            f[l + 3] = k >> 24 & 255;
+        n = Q.ja(c.enc);
+        for (h = 3; h--; )
+            try {
+                await N(a.ga, {
+                    d: b,
+                    l: d,
+                    k: e,
+                    m: f,
+                    e: n
+                });
+                for (const m of c.crs)
+                    await N(a.fa, {
+                        l: d,
+                        c: Q.aa(m._id),
+                        i: Object.$(m, c.pub),
+                        s: 0,
+                        t: Date.now()
+                    });
+                return [200]
+            } catch (m) {
+                a.Error("License", m),
+                await X(a)
+            }
+        throw 540;
+    }
+    async function X(a) {
+        try {
+            for (const b of await G(await K(a.ca)))
+                await O(a.ca, b)
+        } catch (b) {
+            a.Error("Purge", b)
+        }
+    }
+    async function Y(a, {d: b, l: c}) {
+        await O(a.ga, [b, c]);
+        await O(a.fa, A([c], [c, []]));
+        await O(a.na, A([c], [c, []]));
+        await O(a.ca, A([c], [c, [], [], []]))
+    }
+    async function Z(a, b, c, d, e, f) {
+        const [h,,n,k] = c.slice(1, -5).split("/")
+          , l = k.replace("L", "01");
+        var m = a.qa[b];
+        b = a.qa[b] = e && (null == m ? void 0 : m.i) === l ? m : await aa(a, l, Q.aa(h), Q.aa(n), d, c);
+        b !== m && m && (m.b.e = -1);
+        f && (b.$ = 0);
+        for (f = null; !b.$ && !f; ) {
+            m = a;
+            c = b;
+            d = e;
+            c.b.e = -1;
+            c.b = {
+                s: d,
+                e: Math.min(d + 10, c.length),
+                c: -1
+            };
+            for (ba(m, c); !b.$ && !b[e]; )
+                await Function.ua(500);
+            m = e >= b.t - 1 ? b.z % 2097152 : 2097152;
+            let p;
+            b.$ || (f = null == (p = await a.ca.ba([b.l, b.c, b.v, e])) ? void 0 : p.b) && !(f.size < m) || (b[e] = f = null)
+        }
+        return new Response(f || "",{
+            status: b.$ || 200
+        })
+    }
+    async function ca(a, b) {
+        const c = b.pathname.match(/^\/(?:|([0-9a-f]{88})(?:[0-9a-f]{64})?\/(?:([0-9a-f]{24})\/([0-9a-f]{24})?)?|register|settings)$/);
+        c && (b.pathname = "/",
+        b.search = Date.now().toString());
+        try {
+            var d;
+            const e = await (null != (d = a.cache) ? d : a.cache = await caches.open("v2")).match(b, {
+                ignoreSearch: !1
+            });
+            if (!c && e)
+                return e
+        } catch (e) {
+            a.Error("$Cache1", e)
+        }
+        for (; ; )
+            try {
+                const e = await fetch(b.href, {
+                    cache: "no-store"
+                })
+                  , f = new Response(await e.arrayBuffer(),e);
+                try {
+                    await a.cache.delete(b, {
+                        ignoreSearch: !0
+                    }),
+                    await a.cache.put(b, f.clone())
+                } catch (h) {
+                    a.Error("$Cache2", h)
+                }
+                return f
+            } catch (e) {
+                if (c && a.cache && (d = a.cache.match(b, {
+                    ignoreSearch: !0
+                })))
+                    return d
+            }
+    }
+    async function aa(a, b, c, d, e, f) {
+        const h = Q.aa(b)
+          , n = Math.ceil(e / 2097152)
+          , k = Array(n).fill(0);
+        a = await L(a.ca, A([c, d, h, 0], [c, d, h, 9E9]));
+        for (const l of a)
+            k[l[3]] = 1;
+        return Object.assign(k, {
+            i: b,
+            v: h,
+            l: c,
+            c: d,
+            z: e,
+            t: n,
+            u: f,
+            $: 0,
+            b: {
+                s: -1,
+                e: -1,
+                c: -1
+            },
+            d: {}
+        })
+    }
+    async function ba(a, b) {
+        try {
+            const c = b.b;
+            for (let d = c.s; d < c.e; d++)
+                b[d] || b.d[d] || (b.d[c.c = d] = !0,
+                await da(a, b, d),
+                b.d[d] = !1);
+            c.e = c.c = -1
+        } catch (c) {
+            "number" === typeof c ? b.$ = c : a.Error("SegLoop", c)
+        }
+    }
+    async function da(a, b, c) {
+        const d = await ea(b, c);
+        for (let e = 3; e--; )
+            try {
+                return await N(a.ca, {
+                    l: b.l,
+                    c: b.c,
+                    v: b.v,
+                    s: c,
+                    b: d,
+                    t: Date.now()
+                }),
+                b[c] = 1
+            } catch (f) {
+                a.Error("SegLoop1", f),
+                await X(a)
+            }
+        throw 540;
+    }
+    async function ea(a, b) {
+        for (; ; )
+            try {
+                const c = await fetch(`${a.u}?v=21&f=3&s=${b}&bytes=${2097152 * b}-${2097152 * (b + 1) - 1}`);
+                if (299 < c.status)
+                    throw c.status;
+                const d = await c.arrayBuffer();
+                if (d.byteLength < (b >= a.t - 1 ? a.z % 2097152 : 2097152))
+                    throw null;
+                return new Blob([d])
+            } catch (c) {
+                if ("number" === typeof c)
+                    throw c;
+                await Function.ua(3E3)
+            }
+    }
+    new class {
+        constructor() {
+            self.oninstall = a=>a.waitUntil(T());
+            self.onactivate = a=>a.waitUntil(U());
+            self.onfetch = this.Ba.bind(this);
+            self.onmessage = this.ea.bind(this);
+            this.qa = {};
+            new E([this.ga = new P("licenses",["d", "l"]), this.fa = new P("courses",["l", "c"]), this.na = new P("contents",["l", "c"]), this.ca = new P("segments",["l", "c", "v", "s"],[["t", "t"]]), new P("uploads","t"), this.va = new P("configs","k")])
+        }
+        Error(a, b, c) {
+            try {
+                let d, e;
+                const f = {
+                    f: "717-app-service",
+                    m: a,
+                    a: c,
+                    e: (null == b ? void 0 : b.message) || b,
+                    s: null == b ? void 0 : null == (d = b.stack) ? void 0 : d.trim(),
+                    t: null == (e = Error().stack) ? void 0 : e.trim()
+                };
+                fetch("/error", {
+                    method: "POST",
+                    headers: {
+                        "Content-Type": "application/json"
+                    },
+                    body: JSON.stringify(f)
+                }).then(h=>h.text()).then(h=>h).catch(h=>h)
+            } catch (d) {}
+        }
+        ea(a) {
+            const b = a.source;
+            (new r({
+                send: b
+            },{
+                [10]: this.Ca.bind(this),
+                [1]: this.Aa.bind(this),
+                [11]: this.za.bind(this),
+                [89]: this.Da.bind(this, b.id),
+                [85]: this.Ea.bind(this)
+            })).ea(a)
+        }
+        async Ca(a) {
+            const b = await fetch("/?v=24", {
+                method: "POST",
+                body: a
+            });
+            if (200 !== b.status)
+                throw b.status;
+            await W(this, a.slice(2, 14), await b.json())
+        }
+        async Aa(a) {
+            const b = a.slice(2, 14)
+              , c = b.aa();
+            let d;
+            const e = (null == (d = await this.va.ba("devices")) ? void 0 : d.v) || [];
+            if (!e.includes(c)) {
+                for (const f of await (await fetch("/?v=24", {
+                    method: "POST",
+                    body: a
+                })).json())
+                    await W(this, b, f);
+                await N(this.va, {
+                    k: "devices",
+                    v: v(e, c)
+                })
+            }
+            a = [];
+            for (const f of await M(this.ga, A([b], [b, []])))
+                w(v(a, ...(await M(this.fa, A([f.l], [f.l, []])))), h=>h.k = f.k);
+            for (const f of a)
+                f.z = await I(this.ca, A([f.l, f.c], [f.l, f.c, [], []]));
+            return [a.sort((f,h)=>h.t - f.t)]
+        }
+        async za(a) {
+            var b = a.ha(2, 12);
+            const c = a.ha(56, 12)
+              , d = a.ha(68, 12);
+            b = await this.ga.ba([b, c]);
+            if (!b)
+                throw 10;
+            if (12 !== (null == d ? void 0 : d.byteLength))
+                throw 1;
+            const e = d && await this.fa.ba([c, d]) || {
+                l: c,
+                c: d
+            };
+            var f;
+            e.d = null == (f = await this.na.ba([c, d])) ? void 0 : f.d;
+            f = Date.now();
+            let h = null;
+            try {
+                const q = await fetch(`/?s=${e.d && e.s || 0}&v=${24}`, {
+                    method: "POST",
+                    body: new Blob([a])
+                });
+                if (200 < q.status)
+                    throw q.status;
+                h = await q.json()
+            } catch (q) {
+                console.error("SERVICE.Course.Fetch ->", q);
+                564 !== q && 561 !== q || await Y(this, b);
+                if (200 < q)
+                    throw q;
+                let J;
+                if (!e.s || f - e.u > 864E5 * ((null == (J = b.u) ? void 0 : J.offline) || 0) || e.u > f)
+                    throw 102;
+            }
+            const {syn: n, lcn: {info: k={}, data: l=null}={}, crs: {info: m={}, data: p=null}={}} = h || {};
+            for (a = 3; a--; )
+                try {
+                    return await N(this.fa, Object.assign(e, {
+                        i: Object.assign(e.i || {}, m, k),
+                        s: n,
+                        t: f,
+                        u: n && f
+                    })),
+                    l && await N(this.ga, Object.assign(b, {
+                        u: l
+                    })),
+                    p && await N(this.na, {
+                        l: c,
+                        c: d,
+                        d: e.d = (new TextEncoder).encode(JSON.stringify(p))
+                    }),
+                    [{
+                        L: b,
+                        C: e
+                    }, [b.e.buffer, e.d.buffer]]
+                } catch (q) {
+                    this.Error("Course", q),
+                    await X(this)
+                }
+            throw 540;
+        }
+        Da(a) {
+            if (a = this.qa[a])
+                a.$ = 299,
+                a.b.e = -1
+        }
+        async Ba(a) {
+            if (a.request.url.startsWith("http"))
+                try {
+                    const b = a.request
+                      , c = new URL(b.url)
+                      , d = c.ba("Z")
+                      , e = a.clientId;
+                    if (d)
+                        return a.respondWith(Z(this, e, c.pathname, Number(d), Number(c.ba("S")), Number(c.ba("J"))));
+                    "GET" !== b.method || (b.url + b.referrer).includes("/player/") || a.respondWith(ca(this, c))
+                } catch (b) {
+                    this.Error("Fetch", b)
+                }
+        }
+        async Ea({b: a}) {
+            try {
+                await (await fetch("/?p=6&v=24", {
+                    method: "POST",
+                    body: a
+                })).text()
+            } catch (b) {}
+        }
+    }
+    ;
+}
+)();

@@ -1,0 +1,3 @@
+(module
+  (func $e.f (;0;) (export "f") (import "e" "f"))
+)

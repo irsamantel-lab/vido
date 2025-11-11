@@ -1,0 +1,2964 @@
+ALL FUNCTIONS WITH SIGNATURES
+======================================================================
+
+    1. a_a()
+    2. a_b() -> double
+    3. a_c(a:int) -> int
+    4. a_d(a:int) -> int
+    5. a_e() -> double
+    6. a_f(a:int, b:int, c:int, d:int) -> int
+    7. a_g(a:int, b:int, c:int, d:int) -> int
+    8. a_h(a:int, b:int)
+    9. a_i(a:int, b:int, c:int)
+   10. a_j(a:int, b:int, c:int, d:int) -> int
+   11. a_k(a:int, b:int, c:int, d:int) -> int
+   12. a_l(a:int, b:int, c:int, d:int, e:int) -> int
+   13. a_m(a:int, b:int, c:int) -> int
+   14. a_n(a:int) -> int
+   15. a_o(a:int, b:int, c:int, d:int) -> int
+   16. a_p(a:int, b:int, c:int) -> int
+   17. a_q(a:int, b:int, c:int, d:int) -> int
+   18. a_r(a:int, b:int, c:int) -> int
+   19. a_s(a:int, b:int) -> int
+   20. a(a:int, b:int) -> int
+   21. a_u(a:int, b:int) -> int
+   22. a_v(a:int, b:int, c:int)
+   23. a_w(a:int, b:int, c:int, d:int) -> int
+   24. a_x(a:int, b:int) -> int
+   25. a_y(a:int, b:int) -> int
+   26. a_z(a:int, b:int) -> int
+   27. a_A() -> int
+   28. f_ba(a:int_ptr, b:int, c:int, d:int)
+   29. f_ca(a:int_ptr)
+   30. f_da(a:int)
+   31. f_ea(a:{ a:byte, b:byte, c:byte, d:byte }, b:{ a:long, b:long, c:long, d:long }, c:int) -> int
+   32. f_fa(a:int_ptr, b:{ a:int, b:int }) -> int
+   33. f_ga(a:int, b:int, c:int) -> int
+   34. f_ha(a:int_ptr) -> int
+   35. f_ia(a:{ a:ubyte, b:ubyte }, b:{ a:ubyte, b:ubyte }) -> int
+   36. f_ja(a:int, b:long, c:int) -> long
+   37. f_ka(a:{ a:int, b:int, c:int, d:int }, b:int, c:int)
+   38. f_la(a:int, b:int_ptr) -> int
+   39. f_ma(a:int, b:int, c:int, d:int) -> int
+   40. f_na(a:double) -> double
+   41. f_oa(a:short_ptr, b:ushort_ptr, c:int, d:int)
+   42. f_pa(a:{ a:short, b:short, c:short, d:short, e:short, f:short, g:short, h:short }, b:{ a:ushort, b:ushort, c:ushort, d:ushort, e:ushort, f:ushort, g:ushort, h:ushort, i:ushort, j:ushort, k:ushort }, c:int, d:int)
+   43. f_qa(a:short_ptr, b:ushort_ptr, c:int, d:int)
+   44. f_ra(a:{ a:short, b:short, c:short, d:short, e:short, f:short, g:short, h:short }, b:{ a:ushort, b:ushort, c:ushort, d:ushort, e:ushort, f:ushort, g:ushort, h:ushort, i:ushort, j:ushort, k:ushort }, c:int, d:int)
+   45. f_sa(a:short_ptr, b:ushort_ptr, c:int, d:int)
+   46. f_ta(a:{ a:short, b:short, c:short, d:short, e:short, f:short, g:short, h:short }, b:{ a:ushort, b:ushort, c:ushort, d:ushort, e:ushort, f:ushort, g:ushort, h:ushort, i:ushort, j:ushort, k:ushort }, c:int, d:int)
+   47. f_ua(a:short_ptr, b:ushort_ptr, c:int, d:int)
+   48. f_va(a:{ a:short, b:short, c:short, d:short, e:short, f:short, g:short, h:short }, b:{ a:ushort, b:ushort, c:ushort, d:ushort, e:ushort, f:ushort, g:ushort, h:ushort, i:ushort, j:ushort, k:ushort }, c:int, d:int)
+   49. f_wa(a:byte_ptr, b:ubyte_ptr, c:int, d:int)
+   50. f_xa(a:{ a:byte, b:byte, c:byte, d:byte, e:byte, f:byte, g:byte, h:byte }, b:{ a:ubyte, b:ubyte, c:ubyte, d:ubyte, e:ubyte, f:ubyte, g:ubyte, h:ubyte, i:ubyte, j:ubyte, k:ubyte }, c:int, d:int)
+   51. f_ya(a:int_ptr, b:long_ptr, c:int, d:int, e:int, f:int, g:int, h:int) -> int
+   52. f_za(a:int, b:int, c:int, d:int) -> int
+   53. f_ab(a:int) -> int
+   54. f_bb(a:int)
+   55. f_cb(a:int, b:int, c:int) -> int
+   56. f_db(a:long, b:long, c:long, d:int) -> long
+   57. f_eb(a:{ a:int, b:int }, b:long) -> int
+   58. f_fb(a:int, b:int, c:int) -> int
+   59. f_gb(a:int, b:{ a:int, b:double, c:int, d:int, e:int, f:int, g:int }) -> double
+   60. f_hb(a:int, b:ubyte_ptr) -> int
+   61. f_ib(a:int)
+   62. f_jb(a:int)
+   63. f_kb(a:int, b:int, c:int, d:int, e:{ a:ubyte, b:ubyte, c:ubyte, d:ubyte, e:ubyte, f:ubyte }, f:int, g:int, h:int, i:int, j:int)
+   64. f_lb(a:{ a:long, b:long }, b:int, c:int, d:int, e:int)
+   65. f_mb(a:short_ptr, b:{ a:int, b:int, c:int, d:int, e:int, f:int, g:int, h:int }, c:int, d:int, e:int, f:int)
+   66. f_nb(a:short_ptr, b:{ a:int, b:int, c:int, d:int, e:int, f:int, g:int, h:int }, c:int, d:int, e:int, f:int)
+   67. f_ob(a:short_ptr, b:{ a:short, b:short, c:short, d:short, e:short, f:short, g:short, h:short }, c:int, d:int, e:int, f:int)
+   68. f_pb(a:short_ptr, b:{ a:short, b:short, c:short, d:short, e:short, f:short, g:short, h:short }, c:int, d:int, e:int, f:int)
+   69. f_qb(a:byte_ptr, b:{ a:short, b:short, c:short, d:short, e:short, f:short, g:short, h:short }, c:int, d:int, e:int, f:int)
+   70. f_rb(a:int) -> int
+   71. f_sb(a:{ a:int, b:int, c:int, d:int, e:int, f:int, g:int, h:int, i:int, j:int, k:int, l:int, m:int, n:int, o:int, p:int }, b:{ a:int, b:int, c:int, d:int, e:int, f:int, g:int, h:int }, c:int)
+   72. f_tb(a:{ a:float, b:float, c:float, d:float, e:float, f:float, g:float, h:float, i:float, j:float, k:float, l:float, m:float, n:float, o:float, p:float }, b:{ a:float, b:float, c:float, d:float, e:float, f:float, g:float, h:float }, c:int)
+   73. f_ub(a:{ a:double, b:double, c:double, d:double, e:double, f:double, g:double, h:double, i:double, j:double, k:double, l:double, m:double, n:double, o:double, p:double }, b:{ a:double, b:double, c:double, d:double, e:double, f:double, g:double, h:double }, c:int)
+   74. f_vb(a:int_ptr) -> int
+   75. f_wb(a:int, b:int) -> int
+   76. D(a:int) -> int
+   77. f_yb(a:int, b:int, c:int, d:double, e:int, f:long) -> int
+   78. f_zb(a:int)
+   79. f_ac(a:int, b:int, c:int)
+   80. f_bc(a:int_ptr, b:int) -> int
+   81. f_cc(a:{ a:long, b:long }, b:long, c:long, d:long, e:long)
+   82. f_dc(a:{ a:int, b:int, c:long }, b:{ a:int, b:int, c:long }) -> int
+   83. f_ec(a:int, b:int) -> int
+   84. f_fc(a:int_ptr)
+   85. f_gc(a:int, b:int, c:int, d:int, e:int, f:int, g:int, h:int, i:int, j:int, k:int) -> int
+   86. f_hc(a:ubyte_ptr, b:int) -> int
+   87. f_ic(a:int_ptr, b:int_ptr, c:long, d:long, e:long) -> int
+   88. f_jc(a:int) -> int
+   89. f_kc(a:int, b:int) -> int
+   90. f_lc(a:int, b:int) -> int
+   91. f_mc(a:int, b:int) -> int
+   92. f_nc(a:int, b:int, c:int) -> int
+   93. f_oc(a:double) -> double
+   94. f_pc(a:int_ptr, b:int, c:int)
+   95. f_qc(a:{ a:long, b:long }, b:long, c:long, d:long, e:long)
+   96. f_rc(a:int)
+   97. f_sc(a:{ a:float, b:float, c:float, d:float, e:float, f:float, g:float, h:float }, b:float_ptr, c:int)
+   98. f_tc(a:{ a:float, b:float, c:float, d:float, e:float, f:float, g:float, h:float }, b:float_ptr, c:int)
+   99. f_uc(a:int, b:{ a:short, b:short }, c:int, d:int) -> int
+  100. f_vc(a:int)
+  101. f_wc(a:ubyte_ptr, b:int, c:int)
+  102. f_xc(a:int, b:int, c:long, d:int, e:int, f:int, g:int) -> int
+  103. f_yc(a:int_ptr, b:int, c:int)
+  104. f_zc(a:{ a:int, b:int, c:int, d:int, e:int, f:int, g:int }) -> int
+  105. f_ad(a:int, b:int, c:int, d:int, e:int)
+  106. f_bd(a:int_ptr, b:int, c:int) -> int
+  107. f_cd(a:{ a:long, b:long }, b:long, c:long, d:int)
+  108. f_dd(a:{ a:short, b:short, c:short, d:short }, b:{ a:ushort, b:ushort, c:ushort, d:ushort, e:ushort, f:ushort, g:ushort, h:ushort, i:ushort, j:ushort, k:ushort, l:ushort, m:ushort, n:ushort, o:ushort, p:ushort, q:ushort, r:ushort, s:ushort, t:ushort, u:ushort, v:ushort, w:ushort, x:ushort, y:ushort, z:ushort, aa:ushort, ba:ushort }, c:int)
+  109. f_ed(a:{ a:short, b:short, c:short, d:short }, b:{ a:ushort, b:ushort, c:ushort, d:ushort, e:ushort, f:ushort, g:ushort }, c:int, d:int)
+  110. f_fd(a:{ a:short, b:short, c:short, d:short }, b:{ a:ushort, b:ushort, c:ushort, d:ushort, e:ushort, f:ushort, g:ushort, h:ushort, i:ushort, j:ushort, k:ushort, l:ushort, m:ushort, n:ushort, o:ushort, p:ushort, q:ushort, r:ushort, s:ushort, t:ushort, u:ushort, v:ushort, w:ushort, x:ushort, y:ushort, z:ushort, aa:ushort, ba:ushort }, c:int)
+  111. f_gd(a:{ a:short, b:short, c:short, d:short }, b:{ a:ushort, b:ushort, c:ushort, d:ushort, e:ushort, f:ushort, g:ushort }, c:int, d:int)
+  112. f_hd(a:{ a:short, b:short, c:short, d:short }, b:{ a:ushort, b:ushort, c:ushort, d:ushort, e:ushort, f:ushort, g:ushort, h:ushort, i:ushort, j:ushort, k:ushort, l:ushort, m:ushort, n:ushort, o:ushort, p:ushort, q:ushort, r:ushort, s:ushort, t:ushort, u:ushort, v:ushort, w:ushort, x:ushort, y:ushort, z:ushort, aa:ushort, ba:ushort }, c:int)
+  113. f_id(a:{ a:short, b:short, c:short, d:short }, b:{ a:ushort, b:ushort, c:ushort, d:ushort, e:ushort, f:ushort, g:ushort }, c:int, d:int)
+  114. f_jd(a:{ a:short, b:short, c:short, d:short }, b:{ a:ushort, b:ushort, c:ushort, d:ushort, e:ushort, f:ushort, g:ushort, h:ushort, i:ushort, j:ushort, k:ushort, l:ushort, m:ushort, n:ushort, o:ushort, p:ushort, q:ushort, r:ushort, s:ushort, t:ushort, u:ushort, v:ushort, w:ushort, x:ushort, y:ushort, z:ushort, aa:ushort, ba:ushort }, c:int)
+  115. f_kd(a:{ a:short, b:short, c:short, d:short }, b:{ a:ushort, b:ushort, c:ushort, d:ushort, e:ushort, f:ushort, g:ushort }, c:int, d:int)
+  116. f_ld(a:{ a:byte, b:byte, c:byte, d:byte }, b:{ a:ubyte, b:ubyte, c:ubyte, d:ubyte, e:ubyte, f:ubyte, g:ubyte, h:ubyte, i:ubyte, j:ubyte, k:ubyte, l:ubyte, m:ubyte, n:ubyte, o:ubyte, p:ubyte, q:ubyte, r:ubyte, s:ubyte, t:ubyte, u:ubyte, v:ubyte, w:ubyte, x:ubyte, y:ubyte, z:ubyte, aa:ubyte, ba:ubyte }, c:int)
+  117. f_md(a:{ a:byte, b:byte, c:byte, d:byte }, b:{ a:ubyte, b:ubyte, c:ubyte, d:ubyte, e:ubyte, f:ubyte, g:ubyte }, c:int, d:int)
+  118. f_nd(a:int_ptr)
+  119. f_od(a:int)
+  120. f_pd(a:int, b:{ a:int, b:int, c:int, d:int, e:int, f:int, g:int, h:int, i:int, j:int, k:int, l:int, m:int, n:int, o:int, p:int }, c:int, d:int)
+  121. f_qd(a:int, b:{ a:int, b:int, c:int, d:int, e:int, f:int, g:int, h:int, i:int, j:int, k:int, l:int, m:int, n:int, o:int, p:int, q:int, r:int, s:int, t:int, u:int, v:int, w:int, x:int, y:int, z:int, aa:int, ba:int, ca:int, da:int, ea:int, fa:int }, c:int, d:int)
+  122. f_rd(a:int, b:int, c:int, d:int)
+  123. f_sd(a:int, b:int, c:int, d:int)
+  124. f_td(a:int, b:int, c:int, d:int)
+  125. f_ud(a:int, b:int, c:int, d:int)
+  126. f_vd(a:int, b:{ a:float, b:float, c:float, d:float, e:float, f:float, g:float, h:float, i:float, j:float, k:float, l:float, m:float, n:float, o:float, p:float }, c:int, d:int)
+  127. f_wd(a:int, b:{ a:float, b:float, c:float, d:float, e:float, f:float, g:float, h:float, i:float, j:float, k:float, l:float, m:float, n:float, o:float, p:float, q:float, r:float, s:float, t:float, u:float, v:float, w:float, x:float, y:float, z:float, aa:float, ba:float, ca:float, da:float, ea:float, fa:float }, c:int, d:int)
+  128. f_xd(a:int, b:int, c:int, d:int)
+  129. f_yd(a:int, b:int, c:int, d:int)
+  130. f_zd(a:int, b:int, c:int, d:int)
+  131. f_ae(a:int, b:int, c:int, d:int)
+  132. f_be(a:int, b:{ a:double, b:double, c:double, d:double, e:double, f:double, g:double, h:double, i:double, j:double, k:double, l:double, m:double, n:double, o:double, p:double }, c:int, d:int)
+  133. f_ce(a:int, b:{ a:double, b:double, c:double, d:double, e:double, f:double, g:double, h:double, i:double, j:double, k:double, l:double, m:double, n:double, o:double, p:double, q:double, r:double, s:double, t:double, u:double, v:double, w:double, x:double, y:double, z:double, aa:double, ba:double, ca:double, da:double, ea:double, fa:double }, c:int, d:int)
+  134. f_de(a:int, b:int, c:int, d:int)
+  135. f_ee(a:int, b:int, c:int, d:int)
+  136. f_fe(a:int, b:int, c:int, d:int)
+  137. f_ge(a:int, b:int, c:int, d:int)
+  138. f_he(a:int)
+  139. f_ie(a:int)
+  140. f_je(a:int)
+  141. f_ke(a:int)
+  142. f_le(a:{ a:float, b:float, c:float, d:float, e:float, f:float, g:float, h:float, i:float, j:float, k:float, l:float, m:float, n:float, o:float, p:float, q:float, r:float, s:float, t:float, u:float, v:float, w:float, x:float, y:float, z:float, aa:float, ba:float, ca:float, da:float, ea:float, fa:float })
+  143. f_me(a:{ a:float, b:float, c:float, d:float, e:float, f:float, g:float, h:float, i:float, j:float, k:float, l:float, m:float, n:float, o:float, p:float })
+  144. f_ne(a:{ a:long, b:long }, b:long, c:long, d:long, e:long)
+  145. f_oe(a:int, b:{ a:ubyte, b:ubyte }) -> int
+  146. f_pe(a:int) -> int
+  147. f_qe(a:{ a:long, b:long }, b:int)
+  148. f_re(a:int)
+  149. f_se(a:int_ptr, b:int, c:int, d:int, e:int, f:int_ptr) -> int
+  150. f_te(a:int, b:int_ptr, c:int, d:{ a:ubyte, b:ubyte }, e:{ a:ubyte, b:ubyte }, f:int, g:int, h:int)
+  151. f_ue(a:int_ptr, b:int_ptr, c:int_ptr, d:int, e:{ a:int, b:int }, f:int, g:int, h:int_ptr, i:int, j:int_ptr, k:int, l:int, m:int, n:int, o:int, p:{ a:int, b:int }, q:{ a:int, b:int }, r:{ a:int, b:int, c:int }, s:int)
+  152. f_ve(a:int_ptr, b:int_ptr, c:int, d:int_ptr, e:int, f:int, g:int, h:int, i:int, j:int_ptr, k:int, l:int_ptr, m:int, n:int, o:int, p:{ a:int, b:int }, q:{ a:int, b:int, c:int }, r:int, s:int)
+  153. f_we(a:int_ptr, b:int_ptr, c:int_ptr, d:int, e:{ a:int, b:int }, f:int, g:int, h:int_ptr, i:int, j:int_ptr, k:int, l:int, m:int, n:int, o:int, p:{ a:int, b:int }, q:{ a:int, b:int }, r:int, s:{ a:int, b:int, c:int })
+  154. f_xe(a:int_ptr, b:int_ptr, c:int_ptr, d:int, e:int, f:int, g:int, h:int_ptr, i:int, j:int_ptr, k:int, l:int, m:int, n:int, o:int, p:{ a:int, b:int, c:int }, q:{ a:int, b:int }, r:int, s:int)
+  155. f_ye(a:int_ptr, b:int_ptr, c:int_ptr, d:int, e:{ a:int, b:int }, f:int, g:int, h:int, i:int_ptr, j:int_ptr, k:int, l:int, m:int, n:int, o:int, p:{ a:int, b:int }, q:{ a:int, b:int }, r:int, s:int)
+  156. f_ze(a:int_ptr, b:int_ptr, c:int_ptr, d:int, e:int, f:int, g:int, h:int, i:int_ptr, j:int_ptr, k:int, l:int, m:int, n:int, o:int, p:{ a:int, b:int }, q:{ a:int, b:int, c:int }, r:int, s:int)
+  157. f_af(a:int_ptr, b:int_ptr, c:int_ptr, d:{ a:int, b:int }, e:int, f:int, g:int_ptr, h:int_ptr, i:int, j:int, k:int_ptr, l:int_ptr, m:int, n:int_ptr, o:int_ptr, p:int_ptr, q:{ a:int, b:int, c:int })
+  158. f_bf(a:int_ptr, b:int_ptr, c:int_ptr, d:{ a:int, b:int }, e:int, f:int, g:int_ptr, h:int, i:int_ptr, j:int, k:int_ptr, l:int_ptr, m:int, n:int_ptr, o:int_ptr, p:{ a:int, b:int, c:int }, q:int_ptr)
+  159. f_cf(a:int) -> int
+  160. f_df(a:float) -> float
+  161. f_ef(a:int, b:int, c:ubyte_ptr, d:int) -> int
+  162. f_ff(a:int_ptr, b:int) -> int
+  163. f_gf(a:int, b:int) -> int
+  164. f_hf(a:int)
+  165. f_if(a:{ a:int, b:int, c:int, d:int, e:int }, b:ushort_ptr@1) -> int
+  166. f_jf(a:int_ptr, b:int) -> int
+  167. f_kf() -> int
+  168. f_lf(a:int)
+  169. f_mf(a:int, b:int) -> int
+  170. f_nf(a:int_ptr) -> int
+  171. f_of(a:byte_ptr, b:int_ptr, c:int, d:int_ptr, e:int_ptr) -> int
+  172. f_pf(a:{ a:int, b:int }, b:int, c:int, d:int, e:int)
+  173. f_qf(a:int, b:int) -> int
+  174. f_rf(a:{ a:long, b:long }, b:{ a:long, b:long })
+  175. f_sf(a:int_ptr, b:int, c:int, d:int, e:int) -> int
+  176. f_tf(a:int_ptr, b:int, c:int)
+  177. f_uf(a:int, b:int, c:long, d:int)
+  178. f_vf(a:double, b:int) -> double
+  179. f_wf(a:int, b:int, c:int)
+  180. f_xf(a:int) -> int
+  181. f_yf(a:int_ptr)
+  182. f_zf(a:double) -> float
+  183. f_ag(a:double) -> float
+  184. f_bg(a:int, b:long)
+  185. f_cg(a:int, b:int, c:{ a:int, b:long }) -> int
+  186. f_dg(a:{ a:int, b:int }, b:int) -> int
+  187. f_eg(a:int)
+  188. f_fg(a:int_ptr) -> int
+  189. f_gg(a:int_ptr, b:int, c:int_ptr@1, d:int, e:int) -> int
+  190. f_hg(a:int_ptr, b:int, c:ubyte_ptr, d:int, e:int) -> int
+  191. f_ig(a:{ a:long, b:long }, b:double)
+  192. f_jg(a:int, b:{ a:ubyte, b:ubyte, c:ubyte, d:ubyte, e:ubyte }) -> int
+  193. f_kg(a:int, b:int, c:int) -> int
+  194. f_lg(a:int, b:int, c:int, d:long, e:int) -> int
+  195. f_mg(a:int, b:int, c:int, d:int) -> int
+  196. f_ng(a:int_ptr) -> int
+  197. f_og(a:int, b:int, c:int, d:int, e:int, f:int)
+  198. f_pg(a:int_ptr) -> int
+  199. f_qg(a:int_ptr) -> int
+  200. f_rg(a:int, b:int) -> int
+  201. f_sg(a:int, b:int_ptr) -> int
+  202. f_tg(a:int) -> int
+  203. f_ug(a:int, b:int, c:int) -> int
+  204. f_vg(a:int) -> int
+  205. f_wg(a:int, b:int) -> int
+  206. f_xg(a:int, b:int, c:int) -> int
+  207. f_yg(a:int_ptr, b:int_ptr) -> int
+  208. f_zg(a:int_ptr, b:int_ptr) -> int
+  209. f_ah(a:int, b:short_ptr, c:int)
+  210. f_bh(a:double, b:double) -> double
+  211. f_ch(a:int) -> int
+  212. f_dh(a:{ a:short, b:short, c:short, d:short }, b:int, c:{ a:ushort, b:ushort, c:ushort, d:ushort, e:ushort, f:ushort, g:ushort }, d:int, e:{ a:int, b:int, c:int, d:int })
+  213. f_eh(a:{ a:short, b:short, c:short, d:short }, b:int, c:{ a:ushort, b:ushort, c:ushort, d:ushort, e:ushort, f:ushort, g:ushort }, d:int, e:{ a:int, b:int, c:int, d:int })
+  214. f_fh(a:short_ptr, b:ushort_ptr, c:int, d:int, e:{ a:short, b:short, c:short, d:short })
+  215. f_gh(a:{ a:short, b:short, c:short, d:short }, b:ushort_ptr, c:{ a:ushort, b:ushort, c:ushort, d:ushort, e:ushort, f:ushort, g:ushort }, d:int, e:{ a:short, b:short, c:short, d:short })
+  216. f_hh(a:{ a:byte, b:byte, c:byte, d:byte }, b:ubyte_ptr, c:{ a:ubyte, b:ubyte, c:ubyte, d:ubyte, e:ubyte, f:ubyte, g:ubyte }, d:int, e:int)
+  217. f_ih(a:int, b:int, c:int, d:int, e:int) -> int
+  218. f_jh(a:int_ptr, b:int, c:int) -> int
+  219. f_kh(a:int)
+  220. f_lh(a:int_ptr, b:int, c:int_ptr, d:int) -> int
+  221. f_mh(a:{ a:ubyte, b:ubyte }, b:ubyte_ptr, c:int) -> int
+  222. f_nh(a:int_ptr)
+  223. f_oh(a:int)
+  224. f_ph(a:int, b:int)
+  225. f_qh(a:ubyte_ptr, b:ubyte_ptr) -> int
+  226. f_rh(a:{ a:long, b:long }, b:int)
+  227. f_sh(a:int, b:int, c:int) -> int
+  228. f_th(a:ubyte_ptr, b:{ a:ubyte, b:ubyte, c:ubyte }, c:int) -> int
+  229. f_uh(a:int, b:int_ptr) -> int
+  230. f_vh(a:int, b:int) -> int
+  231. f_wh(a:int, b:int_ptr, c:int) -> int
+  232. f_xh(a:{ a:int, b:int, c:int, d:int }, b:int)
+  233. f_yh(a:int_ptr, b:int, c:{ a:ubyte, b:ubyte }, d:int_ptr) -> int
+  234. f_zh(a:int)
+  235. f_ai(a:int_ptr@1)
+  236. f_bi(a:{ a:float, b:float, c:float, d:float, e:float, f:float, g:float, h:float, i:float, j:float, k:float, l:float, m:float, n:float, o:float, p:float, q:float, r:float, s:float, t:float, u:float, v:float, w:float, x:float, y:float, z:float, aa:float, ba:float, ca:float, da:float, ea:float, fa:float, ga:float, ha:float })
+  237. f_ci(a:int, b:int, c:long)
+  238. f_di(a:int_ptr, b:int_ptr, c:int) -> int
+  239. f_ei(a:int, b:int_ptr, c:int, d:int_ptr, e:int_ptr) -> int
+  240. f_fi(a:int, b:int) -> int
+  241. f_gi(a:int) -> int
+  242. f_hi(a:int, b:int, c:long, d:int, e:int) -> int
+  243. f_ii(a:int, b:{ a:long, b:long }, c:int, d:int) -> int
+  244. f_ji(a:int, b:int) -> int
+  245. f_ki(a:int, b:int_ptr, c:long)
+  246. f_li(a:{ a:ubyte, b:ubyte }, b:int, c:int_ptr) -> int
+  247. f_mi(a:double) -> double
+  248. f_ni(a:{ a:long, b:long }, b:long, c:long, d:int)
+  249. f_oi(a:int, b:int, c:int, d:int)
+  250. f_pi(a:int, b:int, c:int_ptr, d:int) -> int
+  251. f_qi(a:int, b:int, c:int, d:int, e:int, f:int, g:int, h:int, i:int, j:{ a:double, b:double }) -> int
+  252. f_ri(a:long, b:long, c:long, d:long) -> int
+  253. f_si(a:int, b:int, c:int, d:int, e:int, f:int, g:int, h:int, i:int) -> int
+  254. f_ti(a:int, b:int, c:int, d:int, e:int_ptr, f:int, g:int_ptr, h:int) -> int
+  255. f_ui(a:int, b:int, c:int) -> int
+  256. f_vi(a:int) -> int
+  257. f_wi(a:int, b:int, c:int, d:{ a:int, b:int, c:int, d:int }) -> int
+  258. f_xi(a:int, b:int, c:int) -> int
+  259. f_yi(a:int_ptr, b:int) -> int
+  260. f_zi(a:int_ptr, b:int_ptr) -> int
+  261. f_aj(a:{ a:int, b:int }, b:int) -> int
+  262. f_bj(a:int, b:int) -> int
+  263. f_cj(a:int, b:int, c:long, d:int) -> int
+  264. f_dj(a:{ a:int, b:int, c:long }, b:long)
+  265. f_ej(a:long, b:byte_ptr) -> int
+  266. f_fj(a:byte_ptr, b:int, c:int_ptr) -> int
+  267. f_gj(a:int_ptr, b:int_ptr, c:int) -> int
+  268. f_hj(a:byte_ptr, b:int, c:int, d:int) -> int
+  269. f_ij(a:int, b:int, c:int, d:int)
+  270. f_jj(a:int, b:int) -> int
+  271. f_kj(a:int, b:int, c:int)
+  272. f_lj(a:int, b:int, c:int)
+  273. f_mj(a:int) -> int
+  274. f_nj(a:int, b:int, c:int)
+  275. f_oj(a:int, b:int, c:int)
+  276. f_pj(a:int, b:int, c:int)
+  277. f_qj(a:int, b:int, c:int, d:int)
+  278. f_rj(a:int)
+  279. f_sj(a:int, b:int, c:int)
+  280. f_tj(a:int_ptr, b:int_ptr, c:int, d:int, e:int, f:int, g:int)
+  281. f_uj(a:int, b:int, c:int, d:int, e:int, f:int) -> int
+  282. f_vj(a:int, b:int, c:int, d:double)
+  283. f_wj(a:float) -> float
+  284. f_xj(a:int, b:int, c:int, d:int, e:int) -> int
+  285. f_yj(a:int_ptr) -> int
+  286. f_zj(a:int_ptr, b:int_ptr, c:int)
+  287. f_ak(a:int_ptr, b:int)
+  288. f_bk(a:int_ptr, b:int, c:int_ptr, d:int, e:int) -> int
+  289. f_ck(a:int, b:{ a:int, b:int, c:int, d:int, e:long, f:long }) -> int
+  290. f_dk(a:int, b:int_ptr) -> int
+  291. f_ek(a:int, b:int_ptr, c:int_ptr, d:int_ptr) -> int
+  292. f_fk(a:int) -> int
+  293. f_gk(a:double) -> double
+  294. f_hk(a:double, b:double, c:int) -> double
+  295. f_ik(a:double, b:double) -> double
+  296. f_jk(a:double) -> double
+  297. f_kk(a:int_ptr, b:int_ptr) -> int
+  298. f_lk(a:int_ptr, b:int, c:int, d:int) -> int
+  299. f_mk(a:{ a:short, b:short }, b:int_ptr, c:{ a:ushort, b:ushort, c:ushort, d:ushort, e:ushort }, d:int, e:int)
+  300. f_nk(a:{ a:short, b:short }, b:int_ptr, c:{ a:ushort, b:ushort, c:ushort, d:ushort, e:ushort }, d:int, e:int)
+  301. f_ok(a:{ a:short, b:short }, b:short_ptr, c:{ a:ushort, b:ushort, c:ushort, d:ushort, e:ushort }, d:int, e:ushort_ptr)
+  302. f_pk(a:{ a:short, b:short }, b:short_ptr, c:{ a:ushort, b:ushort, c:ushort, d:ushort, e:ushort }, d:int, e:ushort_ptr)
+  303. f_qk(a:int, b:{ a:ushort, b:ushort, c:ushort, d:ushort, e:ushort, f:ushort, g:ushort, h:ushort, i:ushort, j:ushort, k:ushort }, c:int, d:int)
+  304. f_rk(a:int, b:{ a:ushort, b:ushort, c:ushort, d:ushort, e:ushort, f:ushort, g:ushort, h:ushort, i:ushort, j:ushort, k:ushort }, c:int, d:int)
+  305. f_sk(a:int, b:{ a:ushort, b:ushort, c:ushort, d:ushort, e:ushort, f:ushort, g:ushort, h:ushort, i:ushort, j:ushort, k:ushort }, c:int, d:int)
+  306. f_tk(a:int, b:{ a:ushort, b:ushort, c:ushort, d:ushort, e:ushort, f:ushort, g:ushort, h:ushort, i:ushort, j:ushort, k:ushort }, c:int, d:int)
+  307. f_uk(a:int, b:ushort_ptr, c:int, d:int)
+  308. f_vk(a:int, b:ushort_ptr, c:int, d:int)
+  309. f_wk(a:int, b:ushort_ptr, c:int, d:int)
+  310. f_xk(a:int, b:ushort_ptr, c:int, d:int)
+  311. f_yk(a:int, b:{ a:int, b:int, c:int, d:int, e:int, f:int, g:int, h:int }, c:int, d:int, e:int, f:int)
+  312. f_zk(a:int, b:{ a:int, b:int, c:int, d:int, e:int, f:int, g:int, h:int }, c:int, d:int, e:int, f:int)
+  313. f_al(a:int, b:{ a:short, b:short, c:short, d:short, e:short, f:short, g:short, h:short }, c:int, d:int, e:int, f:int)
+  314. f_bl(a:int, b:{ a:short, b:short, c:short, d:short, e:short, f:short, g:short, h:short }, c:int, d:int, e:int, f:int)
+  315. f_cl(a:int_ptr@1, b:int_ptr, c:int)
+  316. f_dl(a:int_ptr, b:int)
+  317. f_el(a:int, b:{ a:short, b:short, c:short, d:short, e:short, f:short, g:short, h:short }, c:int, d:int, e:int, f:int)
+  318. f_fl(a:int, b:ubyte_ptr, c:int, d:int)
+  319. f_gl(a:int, b:{ a:ubyte, b:ubyte, c:ubyte, d:ubyte, e:ubyte, f:ubyte, g:ubyte, h:ubyte, i:ubyte, j:ubyte, k:ubyte }, c:int, d:int)
+  320. f_hl(a:{ a:byte, b:byte }, b:{ a:short, b:short, c:short, d:short, e:short, f:short, g:short, h:short, i:short, j:short, k:short, l:short, m:short, n:short }, c:{ a:ubyte, b:ubyte, c:ubyte, d:ubyte, e:ubyte }, d:int, e:ubyte_ptr)
+  321. f_il(a:int) -> int
+  322. f_jl(a:int_ptr, b:int_ptr) -> int
+  323. f_kl(a:{ a:long, b:long }, b:{ a:long, b:long })
+  324. f_ll(a:{ a:long, b:long }, b:{ a:long, b:long })
+  325. f_ml(a:{ a:long, b:long }, b:{ a:long, b:long })
+  326. f_nl(a:int, b:int, c:int)
+  327. f_ol(a:int, b:short_ptr, c:int)
+  328. f_pl(a:int_ptr, b:int, c:int) -> int
+  329. f_ql(a:int, b:int_ptr, c:int, d:int, e:int, f:int, g:int)
+  330. f_rl(a:int, b:int) -> int
+  331. f_sl(a:int, b:int, c:int) -> int
+  332. f_tl(a:int, b:int)
+  333. f_ul(a:int, b:int, c:int) -> int
+  334. f_vl(a:int, b:int_ptr, c:int_ptr, d:int, e:{ a:short, b:short }) -> int
+  335. f_wl(a:int, b:int_ptr, c:int_ptr, d:int, e:int) -> int
+  336. f_xl(a:int_ptr, b:int, c:int, d:int, e:int)
+  337. f_yl(a:int, b:int, c:{ a:int, b:int }, d:{ a:int, b:int }, e:int, f:int, g:int, h:int, i:int)
+  338. f_zl(a:int, b:{ a:int, b:int }, c:{ a:int, b:int }, d:{ a:int, b:int }, e:int, f:int, g:int, h:int, i:int, j:int)
+  339. f_am(a:int, b:int, c:int, d:int, e:int, f:int, g:int, h:int, i:int, j:int, k:{ a:int, b:int }, l:int)
+  340. f_bm(a:int, b:int, c:int)
+  341. f_cm(a:ubyte_ptr, b:int) -> int
+  342. f_dm(a:int, b:int, c:int_ptr) -> int
+  343. f_em(a:{ a:int, b:long }, b:long) -> long
+  344. f_fm(a:int) -> int
+  345. f_gm(a:int)
+  346. f_hm(a:int, b:int) -> int
+  347. f_im(a:int)
+  348. f_jm(a:int, b:int, c:int) -> int
+  349. f_km(a:int, b:int) -> int
+  350. f_lm(a:{ a:int, b:int, c:int, d:int }, b:int, c:int, d:int) -> int
+  351. f_mm(a:int_ptr, b:int_ptr) -> int
+  352. f_nm(a:int_ptr) -> int
+  353. f_om(a:int_ptr, b:int_ptr, c:int, d:int, e:int, f:int, g:int)
+  354. f_pm(a:{ a:ubyte, b:ubyte, c:ubyte, d:ubyte }, b:byte_ptr)
+  355. f_qm(a:int_ptr, b:int)
+  356. f_rm(a:int)
+  357. f_sm(a:int, b:int_ptr, c:int_ptr) -> int
+  358. f_tm(a:int)
+  359. f_um(a:int) -> int
+  360. f_vm(a:int) -> int
+  361. f_wm(a:int, b:int) -> int
+  362. f_xm(a:int, b:byte_ptr, c:ubyte_ptr, d:ubyte_ptr)
+  363. f_ym(a:int_ptr)
+  364. f_zm(a:long, b:long) -> double
+  365. f_an(a:short_ptr@1, b:int) -> int
+  366. f_bn(a:int, b:int_ptr)
+  367. f_cn(a:ubyte_ptr, b:int_ptr, c:int, d:long) -> long
+  368. f_dn(a:{ a:int, b:int }, b:int)
+  369. f_en(a:int, b:int, c:int, d:int, e:int, f:int, g:int)
+  370. f_fn(a:{ a:int, b:int }, b:int)
+  371. f_gn(a:int_ptr, b:{ a:ubyte, b:ubyte, c:ubyte, d:ubyte }, c:int) -> int
+  372. f_hn(a:int, b:int, c:int, d:int)
+  373. f_in(a:int, b:double, c:int)
+  374. f_jn(a:double, b:double) -> double
+  375. f_kn(a:int, b:int, c:int, d:int)
+  376. f_ln(a:int, b:int, c:int, d:int)
+  377. f_mn(a:double) -> double
+  378. f_nn(a:int, b:int, c:int) -> int
+  379. f_on(a:double, b:int_ptr) -> double
+  380. f_pn(a:int, b:int)
+  381. f_qn(a:int) -> int
+  382. f_rn(a:int, b:int, c:ubyte_ptr)
+  383. f_sn(a:int, b:int, c:ubyte_ptr, d:int)
+  384. f_tn(a:int_ptr, b:int_ptr) -> int
+  385. f_un(a:int, b:int_ptr) -> double
+  386. f_vn(a:int, b:int, c:int, d:int)
+  387. f_wn(a:{ a:int, b:int, c:int, d:int, e:int }) -> int
+  388. f_xn(a:{ a:int, b:int, c:int, d:int, e:int }, b:ubyte_ptr) -> int
+  389. f_yn(a:int)
+  390. f_zn(a:{ a:long, b:long, c:long, d:long }, b:long_ptr@1, c:int)
+  391. f_ao(a:{ a:long, b:long }, b:long_ptr@1, c:int)
+  392. f_bo(a:long_ptr, b:long_ptr@1, c:int)
+  393. f_co(a:int_ptr, b:int_ptr@1, c:int)
+  394. f_do(a:int, b:int, c:int)
+  395. f_eo(a:{ a:long, b:long }, b:long_ptr@1, c:int)
+  396. f_fo(a:byte_ptr, b:byte_ptr) -> int
+  397. f_go(a:long_ptr, b:long_ptr@1, c:int)
+  398. f_ho(a:int, b:long, c:long, d:long, e:long, f:int) -> int
+  399. f_io(a:int, b:int, c:int, d:int)
+  400. f_jo(a:{ a:short, b:short, c:short, d:short }, b:int_ptr, c:int, d:int)
+  401. f_ko(a:{ a:short, b:short, c:short, d:short }, b:{ a:int, b:int, c:int, d:int }, c:int, d:int)
+  402. f_lo(a:int, b:int, c:int, d:int)
+  403. f_mo(a:int, b:int, c:int, d:int)
+  404. f_no(a:int, b:int, c:int, d:int)
+  405. f_oo(a:{ a:short, b:short, c:short, d:short, e:short, f:short, g:short, h:short }, b:ushort_ptr, c:int, d:ushort_ptr, e:int)
+  406. f_po(a:{ a:short, b:short, c:short, d:short, e:short, f:short, g:short, h:short }, b:ushort_ptr, c:int, d:int, e:int)
+  407. f_qo(a:{ a:short, b:short, c:short, d:short, e:short, f:short, g:short, h:short }, b:ushort_ptr, c:int)
+  408. f_ro(a:int, b:ushort_ptr, c:ushort_ptr)
+  409. f_so(a:{ a:short, b:short, c:short, d:short }, b:int, c:int)
+  410. f_to(a:int, b:int, c:ushort_ptr)
+  411. f_uo(a:{ a:long, b:long, c:long, d:long }, b:int)
+  412. f_vo(a:{ a:long, b:long, c:long, d:long }, b:int)
+  413. f_wo(a:{ a:long, b:long, c:long, d:long }, b:int)
+  414. f_xo(a:{ a:long, b:long, c:long, d:long }, b:int)
+  415. f_yo(a:{ a:long, b:long, c:long, d:long }, b:int)
+  416. f_zo(a:long_ptr, b:int)
+  417. f_ap(a:long_ptr, b:int)
+  418. f_bp(a:long_ptr, b:int)
+  419. f_cp(a:int, b:{ a:long, b:long })
+  420. f_dp(a:{ a:long, b:long }, b:{ a:long, b:long })
+  421. f_ep(a:{ a:long, b:long }, b:{ a:long, b:long })
+  422. f_fp(a:{ a:long, b:long }, b:int)
+  423. f_gp(a:{ a:long, b:long }, b:int)
+  424. f_hp(a:{ a:long, b:long }, b:int)
+  425. f_ip(a:{ a:long, b:long }, b:int)
+  426. f_jp(a:{ a:long, b:long }, b:{ a:long, b:long }, c:int, d:int)
+  427. f_kp(a:{ a:long, b:long }, b:int, c:int, d:int)
+  428. f_lp(a:{ a:short, b:short, c:short, d:short, e:short, f:short, g:short, h:short }, b:int, c:{ a:short, b:short, c:short, d:short, e:short, f:short, g:short, h:short }, d:{ a:short, b:short, c:short, d:short, e:short, f:short, g:short, h:short })
+  429. f_mp(a:{ a:short, b:short, c:short, d:short, e:short, f:short, g:short, h:short }, b:{ a:short, b:short, c:short, d:short, e:short, f:short, g:short, h:short }, c:int, d:{ a:short, b:short, c:short, d:short, e:short, f:short, g:short, h:short })
+  430. f_np(a:{ a:short, b:short, c:short, d:short, e:short, f:short, g:short, h:short }, b:{ a:short, b:short, c:short, d:short, e:short, f:short, g:short, h:short }, c:int, d:{ a:short, b:short, c:short, d:short, e:short, f:short, g:short, h:short })
+  431. f_op(a:{ a:short, b:short, c:short, d:short, e:short, f:short, g:short, h:short }, b:{ a:short, b:short, c:short, d:short, e:short, f:short, g:short, h:short }, c:{ a:short, b:short, c:short, d:short, e:short, f:short, g:short, h:short }, d:int)
+  432. f_pp(a:{ a:short, b:short, c:short, d:short, e:short, f:short, g:short, h:short }, b:int, c:int, d:int)
+  433. f_qp(a:{ a:short, b:short, c:short, d:short, e:short, f:short, g:short, h:short }, b:{ a:short, b:short, c:short, d:short, e:short, f:short, g:short, h:short }, c:int, d:{ a:short, b:short, c:short, d:short, e:short, f:short, g:short, h:short })
+  434. f_rp(a:{ a:long, b:long }, b:int, c:ushort_ptr, d:int)
+  435. f_sp(a:{ a:long, b:long }, b:int, c:int, d:int)
+  436. f_tp(a:long_ptr, b:int, c:int)
+  437. f_up(a:long_ptr, b:ushort_ptr, c:int)
+  438. f_vp(a:long_ptr, b:ushort_ptr, c:int)
+  439. f_wp(a:{ a:short, b:short, c:short, d:short }, b:{ a:ushort, b:ushort, c:ushort, d:ushort }, c:int)
+  440. f_xp(a:{ a:short, b:short, c:short, d:short }, b:{ a:short, b:short, c:short, d:short }, c:{ a:short, b:short, c:short, d:short })
+  441. f_yp(a:{ a:short, b:short, c:short, d:short }, b:ushort_ptr, c:{ a:short, b:short, c:short, d:short })
+  442. f_zp(a:{ a:short, b:short, c:short, d:short }, b:int, c:int)
+  443. f_aq(a:{ a:short, b:short, c:short, d:short }, b:{ a:ushort, b:ushort, c:ushort }, c:{ a:short, b:short, c:short, d:short })
+  444. f_bq(a:{ a:short, b:short, c:short, d:short }, b:int, c:int)
+  445. f_cq(a:long_ptr, b:ushort_ptr, c:int)
+  446. f_dq(a:long_ptr, b:int, c:int)
+  447. f_eq(a:int, b:{ a:long, b:long }, c:int, d:int)
+  448. f_fq(a:int_ptr, b:int)
+  449. f_gq(a:int_ptr, b:int)
+  450. f_hq(a:int_ptr, b:{ a:int, b:int, c:int, d:int, e:int, f:int, g:int, h:int, i:int, j:int, k:int, l:int, m:int, n:int, o:int, p:int }, c:int)
+  451. f_iq(a:{ a:int, b:int }, b:int) -> int
+  452. f_jq(a:int)
+  453. f_kq(a:ubyte_ptr, b:int, c:int, d:int, e:int_ptr, f:int, g:int) -> int
+  454. f_lq(a:int_ptr, b:int, c:int_ptr, d:int_ptr, e:int, f:int, g:int) -> int
+  455. f_mq(a:int_ptr) -> int
+  456. f_nq(a:int_ptr, b:int, c:int) -> int
+  457. f_oq(a:int_ptr, b:int) -> int
+  458. f_pq(a:{ a:int, b:int, c:int, d:int, e:int, f:int }, b:int) -> int
+  459. f_qq(a:int, b:int, c:int) -> int
+  460. f_rq(a:int)
+  461. f_sq(a:int, b:float, c:int)
+  462. f_tq(a:int, b:int, c:int)
+  463. f_uq(a:int, b:int, c:int, d:int, e:int)
+  464. f_vq(a:int, b:int, c:int, d:int, e:int)
+  465. f_wq(a:int) -> long
+  466. f_xq(a:int_ptr, b:{ a:int, b:int, c:int }, c:int_ptr, d:int, e:int, f:int, g:int, h:int, i:{ a:int, b:int }, j:int, k:int, l:int, m:int) -> int
+  467. f_yq(a:int_ptr, b:int, c:int, d:ubyte_ptr) -> int
+  468. f_zq(a:{ a:int, b:int, c:int, d:int }, b:int, c:int)
+  469. f_ar(a:{ a:int, b:int, c:int, d:int }, b:int, c:int, d:int, e:int, f:int, g:int_ptr, h:int, i:int)
+  470. f_br(a:int, b:int, c:int, d:int, e:int, f:int, g:int) -> int
+  471. f_cr(a:int_ptr, b:int) -> int
+  472. f_dr(a:int_ptr, b:int, c:int, d:int) -> int
+  473. f_er(a:int)
+  474. f_fr(a:int) -> int
+  475. f_gr(a:int_ptr)
+  476. f_hr(a:int, b:int, c:int, d:int, e:int) -> int
+  477. f_ir(a:int)
+  478. f_jr(a:{ a:int, b:int, c:int, d:int, e:int, f:int }, b:int_ptr, c:int_ptr, d:int)
+  479. f_kr(a:int, b:int, c:int, d:int) -> int
+  480. f_lr(a:int) -> int
+  481. f_mr(a:int, b:int) -> int
+  482. f_nr(a:int, b:int, c:int) -> int
+  483. f_or(a:int, b:int) -> int
+  484. f_pr(a:int, b:int, c:int) -> int
+  485. f_qr(a:int, b:int)
+  486. f_rr(a:int_ptr, b:int, c:int, d:int, e:int_ptr, f:int_ptr) -> int
+  487. f_sr(a:int_ptr) -> int
+  488. f_tr(a:int_ptr) -> int
+  489. f_ur(a:int, b:int) -> int
+  490. f_vr(a:int_ptr, b:int)
+  491. f_wr(a:int) -> long
+  492. f_xr(a:double)
+  493. f_yr(a:int_ptr)
+  494. f_zr(a:int, b:int) -> int
+  495. f_as()
+  496. f_bs(a:int, b:int, c:int) -> int
+  497. f_cs(a:int, b:int, c:int_ptr) -> int
+  498. f_ds() -> int
+  499. f_es(a:int, b:int, c:int) -> int
+  500. f_fs(a:int, b:int_ptr, c:int_ptr) -> int
+  501. f_gs(a:int, b:int)
+  502. f_hs(a:int, b:int, c:int, d:int, e:int) -> int
+  503. f_is(a:int, b:int, c:int, d:int)
+  504. f_js(a:{ a:ubyte, b:ubyte, c:ubyte }, b:int, c:int) -> int
+  505. f_ks(a:int, b:int) -> int
+  506. f_ls(a:int, b:int_ptr, c:int) -> int
+  507. f_ms(a:int, b:int) -> int
+  508. f_ns(a:int, b:ubyte_ptr, c:int, d:int) -> int
+  509. f_os(a:double, b:{ a:double, b:double }) -> int
+  510. f_ps(a:float) -> float
+  511. f_qs(a:int)
+  512. f_rs(a:int)
+  513. f_ss(a:int)
+  514. f_ts(a:int)
+  515. f_us(a:int_ptr) -> int
+  516. f_vs(a:{ a:int, b:int, c:int }, b:int) -> int
+  517. f_ws(a:int, b:{ a:ubyte, b:byte }, c:{ a:int, b:int, c:int, d:int, e:int, f:int }) -> int
+  518. f_xs(a:double) -> double
+  519. f_ys(a:int, b:int) -> int
+  520. f_zs(a:int_ptr, b:long) -> int
+  521. f_at(a:int_ptr) -> int
+  522. f_bt(a:int, b:int)
+  523. f_ct() -> int
+  524. f_dt(a:double, b:double) -> double
+  525. f_et(a:int_ptr) -> int
+  526. f_ft(a:int, b:{ a:ubyte, b:ubyte }, c:int_ptr, d:int_ptr) -> int
+  527. f_gt(a:int_ptr@1)
+  528. f_ht(a:int_ptr, b:int) -> int
+  529. f_it(a:int, b:int_ptr, c:int_ptr) -> int
+  530. f_jt(a:{ a:long, b:long }, b:long, c:long, d:long, e:long)
+  531. f_kt(a:int, b:{ a:ubyte, b:byte }, c:int) -> int
+  532. f_lt(a:int) -> int
+  533. f_mt(a:int)
+  534. f_nt(a:{ a:int, b:int }, b:{ a:int, b:int })
+  535. f_ot(a:int)
+  536. f_pt(a:int, b:int_ptr) -> int
+  537. f_qt() -> int
+  538. f_rt(a:int_ptr, b:int, c:long, d:long, e:ubyte_ptr)
+  539. f_st(a:int, b:short_ptr, c:int)
+  540. f_tt(a:int, b:int_ptr, c:int)
+  541. f_ut(a:int, b:int, c:int, d:int, e:long, f:long)
+  542. f_vt(a:int, b:int_ptr, c:int)
+  543. f_wt(a:int, b:int_ptr, c:int)
+  544. f_xt(a:int, b:long, c:long)
+  545. f_yt(a:int, b:int) -> int
+  546. f_zt(a:int, b:int_ptr, c:int)
+  547. f_au(a:int_ptr, b:int_ptr, c:int_ptr, d:int_ptr) -> int
+  548. f_bu(a:int_ptr@1, b:int_ptr, c:int)
+  549. f_cu(a:int_ptr, b:int, c:int)
+  550. f_du(a:int)
+  551. f_eu(a:int) -> int
+  552. f_fu(a:int_ptr) -> int
+  553. f_gu(a:int_ptr, b:int, c:int) -> int
+  554. f_hu(a:int_ptr, b:int, c:int)
+  555. f_iu(a:int_ptr, b:int, c:int, d:int, e:int, f:int)
+  556. f_ju(a:int_ptr, b:int, c:int, d:int, e:int, f:int)
+  557. f_ku(a:int_ptr, b:int, c:int, d:int, e:int, f:int)
+  558. f_lu(a:int, b:int, c:int_ptr)
+  559. f_mu(a:int_ptr, b:int, c:int)
+  560. f_nu(a:int, b:int, c:int, d:int, e:int) -> int
+  561. f_ou(a:int, b:int, c:int, d:int_ptr) -> int
+  562. f_pu(a:int, b:int) -> int
+  563. f_qu(a:int_ptr)
+  564. f_ru(a:int, b:int) -> int
+  565. f_su(a:int)
+  566. f_tu(a:int, b:int_ptr) -> int
+  567. f_uu(a:int, b:int) -> int
+  568. f_vu(a:int, b:int) -> int
+  569. f_wu(a:long_ptr@4, b:int)
+  570. f_xu(a:int, b:int, c:int) -> int
+  571. f_yu(a:int, b:{ a:byte, b:byte, c:byte, d:byte, e:byte, f:byte, g:byte, h:byte, i:byte }, c:int, d:int_ptr, e:int) -> int
+  572. f_zu(a:int_ptr, b:int_ptr, c:int) -> int
+  573. f_av(a:int_ptr, b:int, c:int) -> int
+  574. f_bv(a:int_ptr) -> int
+  575. f_cv(a:int_ptr, b:int, c:double) -> int
+  576. f_dv(a:int_ptr, b:long) -> int
+  577. f_ev(a:int_ptr, b:int_ptr, c:int_ptr, d:int, e:int, f:int, g:int, h:int_ptr, i:int)
+  578. f_fv(a:{ a:int, b:int }, b:int_ptr, c:int_ptr, d:int) -> int
+  579. f_gv(a:float, b:float) -> float
+  580. f_hv(a:float) -> float
+  581. f_iv(a:int_ptr) -> int
+  582. f_jv(a:int) -> int
+  583. f_kv(a:int_ptr, b:int_ptr, c:int, d:{ a:int, b:int, c:int, d:int, e:int, f:int }, e:int_ptr, f:int, g:int, h:int, i:int)
+  584. f_lv(a:int)
+  585. C()
+  586. f_nv(a:int, b:{ a:int, b:int, c:int }) -> int
+  587. f_ov(a:int, b:ubyte_ptr)
+  588. f_pv(a:int, b:int_ptr) -> int
+  589. f_qv(a:int)
+  590. f_rv(a:int, b:{ a:long, b:long }, c:long, d:int)
+  591. f_sv(a:int)
+  592. f_tv() -> int
+  593. f_uv(a:int_ptr, b:int_ptr, c:int, d:int, e:int, f:int, g:int, h:int) -> int
+  594. f_vv(a:int_ptr) -> int
+  595. f_wv(a:int, b:{ a:int, b:int, c:int, d:int, e:int }) -> int
+  596. f_xv(a:int_ptr, b:int_ptr, c:int_ptr, d:int_ptr, e:int_ptr, f:int_ptr, g:int_ptr, h:int_ptr)
+  597. f_yv(a:int, b:int_ptr, c:int_ptr)
+  598. f_zv(a:int_ptr, b:int, c:int, d:int, e:int) -> int
+  599. f_aw(a:int_ptr, b:int_ptr, c:int)
+  600. f_bw(a:int_ptr, b:int, c:double, d:int, e:int, f:int, g:int, h:int, i:double) -> int
+  601. f_cw(a:int_ptr, b:int_ptr, c:int_ptr, d:int, e:int)
+  602. f_dw(a:byte_ptr, b:int)
+  603. f_ew(a:int_ptr, b:int_ptr, c:int, d:int) -> int
+  604. f_fw(a:int) -> int
+  605. f_gw(a:{ a:long, b:long, c:int }, b:int_ptr, c:int) -> int
+  606. f_hw(a:int, b:int, c:int_ptr) -> int
+  607. f_iw(a:int_ptr, b:int_ptr, c:int_ptr) -> int
+  608. f_jw(a:int_ptr, b:int_ptr, c:int_ptr, d:int) -> int
+  609. f_kw(a:int, b:int) -> int
+  610. f_lw(a:int, b:int_ptr, c:int, d:ubyte_ptr, e:uint_ptr) -> int
+  611. f_mw(a:int)
+  612. f_nw(a:int)
+  613. f_ow(a:int, b:int) -> int
+  614. f_pw(a:int, b:int, c:int) -> int
+  615. f_qw(a:{ a:int, b:int }, b:{ a:int, b:int, c:int, d:int }, c:int) -> int
+  616. f_rw(a:int) -> int
+  617. f_sw(a:int, b:int) -> int
+  618. f_tw(a:int, b:int, c:int_ptr, d:int) -> int
+  619. f_uw() -> int
+  620. f_vw(a:int, b:int, c:{ a:int, b:int, c:int }) -> int
+  621. f_ww(a:int_ptr) -> int
+  622. f_xw(a:int_ptr) -> int
+  623. f_yw(a:int, b:int_ptr) -> int
+  624. f_zw(a:int) -> int
+  625. f_ax(a:int_ptr, b:int_ptr) -> int
+  626. f_bx(a:int_ptr, b:long_ptr)
+  627. f_cx(a:int)
+  628. f_dx(a:int)
+  629. f_ex(a:int_ptr, b:long_ptr@1) -> int
+  630. f_fx(a:int_ptr, b:int, c:int, d:int) -> int
+  631. f_gx(a:int_ptr) -> int
+  632. f_hx(a:int_ptr) -> int
+  633. f_ix(a:int, b:int, c:int) -> int
+  634. f_jx(a:int_ptr, b:int)
+  635. f_kx(a:int_ptr)
+  636. f_lx() -> int
+  637. f_mx(a:int_ptr, b:int_ptr, c:int, d:int, e:int)
+  638. f_nx(a:int, b:int_ptr, c:int) -> int
+  639. f_ox(a:int)
+  640. f_px(a:int_ptr, b:int) -> int
+  641. f_qx(a:int_ptr, b:int, c:int) -> int
+  642. f_rx(a:int_ptr, b:int)
+  643. f_sx(a:{ a:int, b:int, c:int, d:int, e:int, f:int, g:int, h:int }, b:int_ptr@1)
+  644. f_tx(a:int, b:long_ptr)
+  645. f_ux(a:int_ptr, b:int_ptr)
+  646. f_vx() -> int
+  647. f_wx(a:int) -> int
+  648. f_xx(a:int_ptr)
+  649. f_yx(a:int) -> int
+  650. f_zx(a:int) -> int
+  651. f_ay(a:int, b:int) -> int
+  652. f_by(a:int, b:int) -> int
+  653. f_cy(a:{ a:long, b:int, c:int, d:int }) -> int
+  654. f_dy(a:int) -> int
+  655. f_ey(a:int, b:long, c:int) -> long
+  656. f_fy(a:int, b:int) -> int
+  657. f_gy(a:int_ptr, b:int_ptr, c:long, d:long_ptr) -> int
+  658. f_hy(a:int_ptr, b:long, c:int_ptr) -> int
+  659. f_iy() -> int
+  660. f_jy(a:int_ptr, b:int_ptr) -> int
+  661. f_ky(a:{ a:byte, b:ubyte }, b:{ a:byte, b:ubyte }, c:byte_ptr, d:int_ptr, e:int)
+  662. f_ly(a:int_ptr, b:int, c:int, d:int, e:long, f:long, g:int, h:long_ptr, i:long_ptr, j:long_ptr) -> int
+  663. f_my(a:int, b:int, c:int, d:int) -> int
+  664. f_ny(a:int_ptr, b:int_ptr, c:int, d:int) -> int
+  665. f_oy(a:int_ptr, b:int_ptr, c:int, d:int_ptr, e:int) -> int
+  666. f_py(a:int_ptr) -> int
+  667. f_qy(a:int)
+  668. f_ry(a:int) -> int
+  669. f_sy(a:float, b:double_ptr) -> int
+  670. f_ty(a:int)
+  671. f_uy()
+  672. f_vy(a:int, b:int) -> int
+  673. f_wy(a:int, b:int) -> int
+  674. f_xy(a:int) -> int
+  675. f_yy(a:int, b:int, c:long)
+  676. f_zy(a:{ a:byte, b:byte, c:byte, d:byte }, b:int) -> int
+  677. f_az(a:int, b:int, c:int_ptr, d:int)
+  678. f_bz(a:int_ptr) -> int
+  679. f_cz(a:int, b:int, c:int_ptr, d:int, e:int, f:int, g:int) -> int
+  680. f_dz(a:int, b:int_ptr, c:int) -> int
+  681. f_ez(a:int, b:int) -> int
+  682. f_fz(a:double, b:double, c:int) -> double
+  683. f_gz(a:int, b:ubyte_ptr) -> long
+  684. f_hz(a:{ a:long, b:long }, b:int, c:ubyte_ptr, d:int)
+  685. f_iz(a:{ a:long, b:long }, b:long, c:long, d:int)
+  686. f_jz(a:{ a:long, b:long }, b:long, c:long, d:long, e:long)
+  687. f_kz(a:float, b:int) -> float
+  688. f_lz(a:int) -> int
+  689. f_mz(a:int_ptr, b:int)
+  690. f_nz(a:int, b:int) -> int
+  691. f_oz(a:int) -> int
+  692. f_pz(a:int) -> int
+  693. f_qz(a:int) -> int
+  694. f_rz(a:double_ptr, b:double_ptr, c:double)
+  695. f_sz(a:int_ptr, b:int, c:int) -> int
+  696. f_tz(a:int_ptr)
+  697. f_uz(a:int, b:int, c:byte_ptr, d:ubyte_ptr, e:int) -> int
+  698. f_vz(a:int, b:int) -> int
+  699. f_wz(a:ubyte_ptr, b:byte_ptr) -> int
+  700. f_xz(a:int, b:int, c:int)
+  701. f_yz(a:double, b:double) -> double
+  702. f_zz(a:int, b:{ a:double, b:double, c:double }, c:int_ptr, d:double_ptr, e:double_ptr) -> int
+  703. f_aaa(a:int, b:int, c:int, d:int)
+  704. f_baa(a:int_ptr, b:int)
+  705. f_caa(a:int) -> int
+  706. f_daa(a:int, b:int, c:int, d:int)
+  707. f_eaa(a:int_ptr, b:int, c:int, d:int)
+  708. f_faa(a:int_ptr, b:int, c:int, d:int)
+  709. f_gaa(a:int, b:int, c:long, d:int, e:int, f:int, g:float_ptr) -> int
+  710. f_haa(a:int) -> int
+  711. f_iaa(a:int, b:int, c:int, d:int)
+  712. f_jaa(a:int) -> int
+  713. f_kaa(a:int_ptr, b:int)
+  714. f_laa(a:int, b:int, c:int)
+  715. f_maa(a:int, b:long)
+  716. f_naa(a:int, b:ubyte_ptr, c:int) -> int
+  717. f_oaa(a:int, b:int_ptr) -> int
+  718. f_paa(a:{ a:ubyte, b:byte }, b:int) -> int
+  719. f_qaa() -> int
+  720. f_raa(a:int, b:int, c:int, d:int, e:int, f:int)
+  721. f_saa(a:{ a:int, b:int }, b:int_ptr, c:int)
+  722. f_taa(a:int, b:int_ptr) -> int
+  723. f_uaa(a:int, b:int, c:uint_ptr) -> int
+  724. f_vaa(a:int_ptr, b:int_ptr) -> int
+  725. f_waa(a:int_ptr, b:int_ptr) -> int
+  726. f_xaa(a:int_ptr, b:int_ptr) -> int
+  727. f_yaa(a:int, b:ubyte_ptr) -> int
+  728. f_zaa(a:int, b:int) -> int
+  729. f_aba(a:int, b:int, c:int) -> long
+  730. f_bba(a:int_ptr) -> long
+  731. f_cba(a:int, b:int, c:int) -> int
+  732. f_dba(a:int, b:int, c:int, d:int, e:int_ptr, f:int_ptr@1) -> int
+  733. f_eba(a:int, b:{ a:int, b:int, c:int }, c:int, d:int_ptr@1, e:int) -> int
+  734. f_fba(a:int, b:int, c:{ a:int, b:int }, d:ubyte_ptr, e:int) -> int
+  735. f_gba(a:int, b:int, c:{ a:int, b:int }, d:ushort_ptr@1, e:int, f:int) -> int
+  736. f_hba(a:int, b:int) -> int
+  737. f_iba(a:int_ptr) -> int
+  738. f_jba(a:int_ptr, b:ushort_ptr@1, c:int) -> int
+  739. f_kba(a:int)
+  740. f_lba(a:int_ptr, b:int_ptr, c:int_ptr, d:int_ptr) -> int
+  741. f_mba(a:int, b:int, c:{ a:short, b:ushort }, d:int, e:int) -> int
+  742. f_nba(a:{ a:int, b:int, c:int, d:int, e:int }, b:int_ptr@1)
+  743. f_oba(a:int, b:int, c:int, d:int) -> int
+  744. f_pba(a:int)
+  745. f_qba(a:int, b:int, c:float_ptr)
+  746. f_rba(a:int, b:int, c:int) -> int
+  747. f_sba(a:long) -> int
+  748. f_tba(a:int_ptr, b:int_ptr, c:int) -> int
+  749. f_uba(a:ubyte_ptr, b:int) -> int
+  750. f_vba(a:int, b:int) -> int
+  751. f_wba(a:int, b:int, c:int, d:int, e:int)
+  752. f_xba(a:int, b:{ a:ubyte, b:ubyte }, c:int)
+  753. f_yba(a:int) -> int
+  754. f_zba(a:byte_ptr) -> int
+  755. f_aca(a:int_ptr, b:int, c:int, d:int_ptr) -> int
+  756. f_bca(a:{ a:byte, b:byte, c:byte, d:byte }, b:{ a:ubyte, b:ubyte, c:ubyte }, c:int, d:int, e:int, f:int, g:int)
+  757. f_cca(a:{ a:byte, b:byte, c:byte, d:byte, e:byte, f:byte, g:byte, h:byte, i:byte, j:byte, k:byte, l:byte, m:byte, n:byte, o:byte, p:byte }, b:int, c:int)
+  758. f_dca(a:int, b:int) -> int
+  759. f_eca(a:int, b:int, c:int)
+  760. f_fca(a:{ a:int, b:int }, b:int)
+  761. f_gca(a:{ a:int, b:int }, b:{ a:int, b:int })
+  762. f_hca(a:{ a:int, b:int }, b:{ a:int, b:int })
+  763. f_ica(a:int, b:int_ptr, c:int) -> int
+  764. f_jca(a:int, b:int_ptr) -> int
+  765. f_kca(a:int_ptr)
+  766. f_lca(a:int_ptr, b:long)
+  767. f_mca(a:int_ptr, b:int, c:int)
+  768. f_nca(a:int, b:int, c:int, d:int, e:{ a:byte, b:byte, c:byte, d:byte })
+  769. f_oca(a:int, b:int, c:int, d:int)
+  770. f_pca(a:int, b:int, c:int, d:int, e:int, f:int, g:long, h:int, i:int, j:int) -> int
+  771. f_qca(a:int_ptr, b:int_ptr, c:int_ptr, d:int_ptr, e:int_ptr)
+  772. f_rca(a:int, b:int, c:int, d:int, e:{ a:byte, b:byte, c:byte, d:byte })
+  773. f_sca(a:int, b:int, c:int, d:int)
+  774. f_tca(a:int, b:int_ptr, c:int)
+  775. f_uca(a:int, b:int, c:int, d:int, e:{ a:byte, b:byte, c:byte, d:byte })
+  776. f_vca(a:int, b:int, c:int, d:int)
+  777. f_wca(a:int, b:int_ptr, c:int)
+  778. f_xca(a:int, b:int, c:int, d:int, e:{ a:byte, b:byte, c:byte, d:byte })
+  779. f_yca(a:int, b:int, c:int, d:int)
+  780. f_zca(a:int) -> int
+  781. f_ada(a:int, b:int_ptr, c:int)
+  782. f_bda(a:int, b:int, c:int, d:int, e:{ a:byte, b:byte, c:byte, d:byte })
+  783. f_cda(a:int, b:int, c:int, d:int) -> int
+  784. f_dda(a:int, b:int, c:int, d:int)
+  785. f_eda(a:int, b:int_ptr, c:int)
+  786. f_fda(a:{ a:int, b:int }, b:long_ptr@4, c:{ a:int, b:int }, d:long_ptr@4, e:int, f:int, g:int)
+  787. f_gda(a:int_ptr, b:int, c:int)
+  788. f_hda(a:int_ptr, b:int, c:int, d:int)
+  789. f_ida(a:{ a:int, b:int, c:int, d:int, e:int, f:int, g:int, h:int, i:int, j:int, k:int, l:int, m:int, n:int, o:int, p:int, q:int, r:int, s:int, t:int, u:int, v:int, w:int, x:int, y:int, z:int, aa:int, ba:int, ca:int, da:int, ea:int, fa:int, ga:int, ha:int }, b:int, c:int)
+  790. f_jda(a:{ a:long, b:int })
+  791. f_kda(a:int_ptr, b:int) -> int
+  792. f_lda(a:int_ptr, b:int, c:int_ptr) -> int
+  793. f_mda(a:int_ptr) -> int
+  794. f_nda(a:int_ptr, b:int) -> int
+  795. f_oda(a:int_ptr, b:int, c:int_ptr, d:int, e:int, f:int, g:int, h:int, i:int)
+  796. f_pda(a:int, b:int_ptr, c:int, d:int)
+  797. f_qda(a:int_ptr, b:int, c:int)
+  798. f_rda(a:int_ptr, b:int_ptr, c:int, d:int) -> int
+  799. f_sda(a:int_ptr, b:int) -> int
+  800. f_tda(a:int, b:int) -> int
+  801. f_uda(a:int, b:int_ptr, c:int, d:int) -> int
+  802. f_vda(a:int_ptr, b:int_ptr, c:int) -> int
+  803. f_wda(a:int_ptr, b:int, c:int)
+  804. f_xda(a:int_ptr, b:int) -> int
+  805. f_yda(a:int_ptr) -> int
+  806. f_zda(a:{ a:ubyte, b:ubyte, c:ubyte }, b:int, c:int, d:int, e:int) -> int
+  807. f_aea(a:{ a:int, b:int }, b:int_ptr, c:int_ptr, d:{ a:int, b:int, c:int, d:int, e:int, f:int, g:int, h:int, i:int, j:int, k:int }, e:int, f:int) -> int
+  808. f_bea(a:byte_ptr, b:int, c:int, d:int) -> int
+  809. f_cea(a:{ a:long, b:long }, b:long, c:long, d:long, e:long)
+  810. f_dea(a:int_ptr, b:int_ptr, c:int, d:int_ptr, e:int, f:{ a:int, b:int, c:int, d:int }, g:int) -> int
+  811. f_eea(a:int_ptr, b:int, c:int_ptr) -> int
+  812. f_fea(a:int_ptr) -> int
+  813. f_gea(a:int_ptr, b:int_ptr, c:int_ptr, d:int, e:int, f:int) -> int
+  814. f_hea(a:int)
+  815. f_iea(a:int)
+  816. f_jea(a:int, b:int_ptr, c:int, d:int, e:int, f:int, g:int, h:int) -> int
+  817. f_kea(a:int, b:int, c:int_ptr, d:int, e:int) -> int
+  818. f_lea(a:int, b:int) -> int
+  819. f_mea(a:int) -> int
+  820. f_nea(a:int, b:int) -> int
+  821. f_oea(a:int_ptr)
+  822. f_pea(a:int) -> int
+  823. f_qea(a:int, b:int) -> int
+  824. f_rea(a:double) -> double
+  825. f_sea(a:int) -> int
+  826. f_tea(a:byte_ptr, b:long)
+  827. f_uea(a:long) -> int
+  828. f_vea(a:int_ptr, b:int, c:int_ptr, d:int_ptr) -> int
+  829. f_wea(a:int_ptr, b:int, c:int) -> int
+  830. f_xea(a:int_ptr)
+  831. f_yea(a:int_ptr, b:int_ptr, c:int, d:int) -> int
+  832. f_zea(a:int_ptr, b:{ a:int, b:int, c:int, d:byte, e:byte, f:byte, g:byte, h:byte, i:int }) -> int
+  833. f_afa(a:int)
+  834. f_bfa(a:int_ptr, b:int, c:int, d:float_ptr)
+  835. f_cfa(a:int, b:int, c:int, d:int, e:int, f:int, g:int, h:{ a:double, b:double }) -> int
+  836. f_dfa(a:int) -> int
+  837. f_efa(a:double) -> int
+  838. f_ffa(a:ubyte_ptr) -> int
+  839. f_gfa(a:int_ptr) -> int
+  840. f_hfa(a:int)
+  841. f_ifa(a:int, b:{ a:int, b:int, c:int }, c:long) -> long
+  842. f_jfa(a:long, b:long, c:long) -> int
+  843. f_kfa(a:int, b:int, c:{ a:int, b:int, c:int, d:int }, d:int, e:int, f:int, g:int, h:int, i:int)
+  844. f_lfa(a:{ a:int, b:int, c:int, d:int }, b:{ a:int, b:int, c:int, d:int }, c:int, d:int, e:int, f:{ a:byte, b:byte, c:byte, d:byte }, g:int)
+  845. f_mfa(a:int_ptr) -> int
+  846. f_nfa(a:int) -> int
+  847. f_ofa(a:ubyte_ptr, b:int, c:byte_ptr, d:ubyte_ptr, e:ubyte_ptr, f:int)
+  848. f_pfa(a:{ a:long, b:int }) -> int
+  849. f_qfa(a:{ a:long, b:int })
+  850. f_rfa(a:int, b:int)
+  851. f_sfa(a:int, b:int_ptr, c:int) -> int
+  852. f_tfa(a:int)
+  853. f_ufa(a:int_ptr)
+  854. f_vfa(a:int_ptr, b:int, c:int) -> int
+  855. f_wfa(a:int) -> int
+  856. f_xfa(a:int_ptr, b:{ a:int, b:int, c:int, d:int }, c:{ a:int, b:int, c:int, d:int }, d:int, e:int, f:int, g:int, h:int, i:int)
+  857. f_yfa(a:int, b:int)
+  858. f_zfa(a:{ a:ubyte, b:ubyte, c:ubyte, d:ubyte, e:ubyte, f:ubyte }) -> int
+  859. f_aga(a:int_ptr, b:int, c:int, d:long_ptr@4) -> int
+  860. f_bga(a:{ a:long, b:long }, b:long, c:long, d:long, e:long)
+  861. f_cga(a:int, b:{ a:int, b:int, c:int }, c:int, d:{ a:int, b:int, c:int })
+  862. f_dga(a:int, b:int_ptr, c:int, d:int)
+  863. f_ega(a:int, b:{ a:int, b:int, c:int }, c:int, d:{ a:int, b:int, c:int })
+  864. f_fga(a:int, b:int_ptr, c:int, d:int)
+  865. f_gga(a:int, b:{ a:int, b:int, c:int }, c:int, d:{ a:int, b:int, c:int })
+  866. f_hga(a:int, b:{ a:int, b:int, c:int }, c:int, d:{ a:int, b:int, c:int })
+  867. f_iga(a:int, b:int_ptr, c:int, d:int)
+  868. f_jga(a:int, b:{ a:int, b:int, c:int }, c:int, d:{ a:int, b:int, c:int })
+  869. f_kga(a:int, b:int_ptr, c:int, d:int)
+  870. f_lga(a:int, b:{ a:int, b:int, c:int }, c:int, d:{ a:int, b:int, c:int })
+  871. f_mga(a:int_ptr, b:long, c:int) -> long
+  872. f_nga(a:int, b:{ a:int, b:int, c:int }, c:int, d:{ a:int, b:int, c:int })
+  873. f_oga(a:int, b:int_ptr, c:int, d:int)
+  874. f_pga(a:int, b:{ a:int, b:int, c:int }, c:int, d:{ a:int, b:int, c:int })
+  875. f_qga(a:int, b:int_ptr, c:int, d:int)
+  876. f_rga(a:int, b:{ a:int, b:int, c:int }, c:int, d:{ a:int, b:int, c:int })
+  877. f_sga(a:int, b:int, c:int, d:int, e:int, f:int, g:int_ptr)
+  878. f_tga(a:int, b:int, c:int, d:int, e:int, f:int, g:int_ptr)
+  879. f_uga(a:int, b:int, c:int, d:int, e:int, f:int, g:int_ptr)
+  880. f_vga(a:int, b:int, c:ushort_ptr@1, d:int, e:int, f:int, g:int_ptr)
+  881. f_wga(a:int, b:int, c:ushort_ptr@1, d:int, e:int, f:int, g:int_ptr)
+  882. f_xga(a:int, b:int, c:ushort_ptr@1, d:int, e:int, f:int, g:int_ptr)
+  883. f_yga(a:int, b:int, c:ushort_ptr@1, d:int, e:int, f:int, g:int_ptr)
+  884. f_zga(a:int, b:int, c:{ a:ubyte, b:ubyte, c:ubyte }, d:int, e:int, f:int, g:int_ptr)
+  885. f_aha(a:int, b:int, c:{ a:ubyte, b:ubyte, c:ubyte }, d:int, e:int, f:int, g:int_ptr)
+  886. f_bha(a:int, b:int, c:ushort_ptr@1, d:int, e:int, f:int, g:int_ptr)
+  887. f_cha(a:int, b:int, c:ushort_ptr@1, d:int, e:int, f:int, g:int_ptr)
+  888. f_dha(a:int, b:int, c:ushort_ptr@1, d:int, e:int, f:int, g:int_ptr)
+  889. f_eha(a:int, b:int, c:ushort_ptr@1, d:int, e:int, f:int, g:int_ptr)
+  890. f_fha(a:int, b:int, c:int, d:int, e:int, f:int, g:int_ptr)
+  891. f_gha(a:int, b:int, c:int, d:int, e:int, f:int, g:int_ptr)
+  892. f_hha(a:int, b:int, c:int, d:int, e:int, f:int, g:int_ptr)
+  893. f_iha(a:int, b:int, c:int, d:int, e:int, f:int, g:int_ptr)
+  894. f_jha(a:int, b:int, c:int, d:int, e:int, f:int, g:int_ptr)
+  895. f_kha(a:int, b:int, c:int, d:int, e:int, f:int, g:int_ptr)
+  896. f_lha(a:int, b:int, c:int, d:int, e:int, f:int, g:int_ptr)
+  897. f_mha(a:int, b:int, c:int, d:int, e:int, f:int, g:int_ptr)
+  898. f_nha(a:int, b:int, c:int, d:int, e:int, f:int, g:int_ptr)
+  899. f_oha(a:int, b:int, c:int, d:int, e:int, f:int, g:int_ptr)
+  900. f_pha(a:int, b:int, c:int, d:int, e:int, f:int, g:int_ptr)
+  901. f_qha(a:int, b:int, c:int, d:int, e:int, f:int, g:int_ptr)
+  902. f_rha(a:int, b:int, c:int, d:int, e:int, f:int, g:int_ptr)
+  903. f_sha(a:int, b:int, c:int, d:int, e:int, f:int, g:int_ptr)
+  904. f_tha(a:int, b:int, c:int, d:int, e:int, f:int, g:int_ptr)
+  905. f_uha(a:int, b:int, c:int, d:int, e:int, f:int, g:int_ptr)
+  906. f_vha(a:int, b:int, c:int, d:int, e:int, f:int, g:int_ptr)
+  907. f_wha(a:int, b:int, c:int, d:int, e:int, f:int, g:int_ptr)
+  908. f_xha(a:int, b:int, c:ushort_ptr@1, d:int, e:int, f:int, g:int_ptr)
+  909. f_yha(a:int, b:int, c:ushort_ptr@1, d:int, e:int, f:int, g:int_ptr)
+  910. f_zha(a:int, b:int, c:ushort_ptr@1, d:int, e:int, f:int, g:int_ptr)
+  911. f_aia(a:int, b:int, c:ushort_ptr@1, d:int, e:int, f:int, g:int_ptr)
+  912. f_bia(a:int, b:int, c:{ a:ubyte, b:ubyte, c:ubyte, d:ubyte, e:ubyte, f:ubyte }, d:int, e:int, f:int, g:int_ptr)
+  913. f_cia(a:int, b:int, c:{ a:ubyte, b:ubyte, c:ubyte, d:ubyte, e:ubyte, f:ubyte }, d:int, e:int, f:int, g:int_ptr)
+  914. f_dia(a:int, b:int, c:ushort_ptr@1, d:int, e:int, f:int, g:int_ptr)
+  915. f_eia(a:int, b:int, c:ushort_ptr@1, d:int, e:int, f:int, g:int_ptr)
+  916. f_fia(a:int, b:int, c:ushort_ptr@1, d:int, e:int, f:int, g:int_ptr)
+  917. f_gia(a:int, b:int, c:ushort_ptr@1, d:int, e:int, f:int, g:int_ptr)
+  918. f_hia(a:int, b:int, c:int, d:int, e:int, f:int, g:int_ptr)
+  919. f_iia(a:int, b:int, c:{ a:int, b:int }, d:int, e:int, f:int, g:int_ptr)
+  920. f_jia(a:int, b:int, c:ushort_ptr@1, d:int, e:int, f:int, g:int_ptr)
+  921. f_kia(a:int, b:int, c:ushort_ptr@1, d:int, e:int, f:int, g:int_ptr)
+  922. f_lia(a:int, b:int, c:int, d:int, e:int, f:int, g:int_ptr)
+  923. f_mia(a:int, b:int, c:int, d:int, e:int, f:int, g:int_ptr)
+  924. f_nia(a:int, b:int, c:int, d:int, e:int, f:int, g:int_ptr)
+  925. f_oia(a:int, b:int, c:int, d:int, e:int, f:int, g:int_ptr)
+  926. f_pia(a:int, b:int, c:int, d:int, e:int, f:int, g:int_ptr)
+  927. f_qia(a:int, b:int, c:{ a:int, b:int }, d:int, e:int, f:int, g:int_ptr)
+  928. f_ria(a:int, b:int, c:ushort_ptr@1, d:int, e:int, f:int, g:int_ptr)
+  929. f_sia(a:int, b:int, c:ushort_ptr@1, d:int, e:int, f:int, g:int_ptr)
+  930. f_tia(a:int, b:int, c:int, d:int, e:int, f:int, g:int_ptr)
+  931. f_uia(a:int, b:int, c:int, d:int, e:int, f:int, g:int_ptr)
+  932. f_via(a:int, b:int, c:int, d:int, e:int, f:int, g:int_ptr)
+  933. f_wia(a:int, b:int, c:int, d:int, e:int, f:int, g:int_ptr)
+  934. f_xia(a:ushort_ptr@1, b:int, c:int, d:int, e:int, f:int, g:ushort_ptr@1)
+  935. f_yia(a:ushort_ptr@1, b:int, c:int, d:int, e:int, f:int, g:ushort_ptr@1)
+  936. f_zia(a:ushort_ptr@1, b:int, c:int, d:int, e:int, f:int, g:ushort_ptr@1)
+  937. f_aja(a:ushort_ptr@1, b:int, c:int, d:int, e:int, f:int, g:ushort_ptr@1)
+  938. f_bja(a:ushort_ptr@1, b:int, c:int, d:int, e:int, f:int, g:ushort_ptr@1)
+  939. f_cja(a:ushort_ptr@1, b:int, c:int, d:int, e:int, f:int, g:ushort_ptr@1)
+  940. f_dja(a:int, b:int, c:int, d:int, e:int, f:int, g:int)
+  941. f_eja(a:int, b:int, c:{ a:int, b:int, c:int }, d:int, e:int_ptr)
+  942. f_fja(a:int, b:int, c:{ a:int, b:int, c:int }, d:int, e:int_ptr)
+  943. f_gja(a:int, b:int, c:{ a:int, b:int, c:int }, d:int, e:int_ptr)
+  944. f_hja(a:int, b:int, c:{ a:int, b:int, c:int }, d:int, e:int_ptr)
+  945. f_ija(a:int, b:int, c:{ a:int, b:int, c:int }, d:int, e:int_ptr)
+  946. f_jja(a:int, b:int, c:{ a:int, b:int, c:int }, d:int, e:int_ptr)
+  947. f_kja(a:int, b:int, c:{ a:int, b:int, c:int }, d:int, e:int_ptr)
+  948. f_lja(a:int, b:int, c:{ a:int, b:int, c:int }, d:int, e:int_ptr)
+  949. f_mja(a:int, b:int, c:{ a:int, b:int, c:int }, d:int, e:int_ptr)
+  950. f_nja(a:int, b:int, c:{ a:int, b:int, c:int }, d:int, e:int_ptr)
+  951. f_oja(a:int, b:int, c:{ a:int, b:int, c:int }, d:int, e:int_ptr)
+  952. f_pja(a:int, b:int, c:{ a:int, b:int, c:int }, d:int, e:int_ptr)
+  953. f_qja(a:int, b:int, c:{ a:int, b:int, c:int }, d:int, e:int_ptr)
+  954. f_rja(a:int, b:int, c:int, d:int, e:int, f:int, g:int)
+  955. f_sja(a:int, b:{ a:ubyte, b:ubyte }, c:int, d:int, e:{ a:ubyte, b:ubyte }, f:int, g:int)
+  956. f_tja(a:{ a:ubyte, b:ubyte }, b:int, c:int, d:int, e:{ a:ubyte, b:ubyte }, f:int, g:int)
+  957. f_uja(a:ubyte_ptr, b:int, c:int, d:int, e:ubyte_ptr, f:int, g:int)
+  958. f_vja(a:int, b:ubyte_ptr, c:int, d:int, e:ubyte_ptr, f:int, g:int)
+  959. f_wja(a:ubyte_ptr, b:int, c:int, d:int, e:ubyte_ptr, f:int, g:int)
+  960. f_xja(a:int, b:int, c:int, d:short_ptr@1, e:int, f:int, g:int, h:int, i:int)
+  961. f_yja(a:short_ptr@1, b:{ a:int, b:int }, c:int, d:int, e:{ a:int, b:int }, f:int, g:int, h:int, i:int, j:int)
+  962. f_zja(a:int, b:int, c:int, d:int, e:int, f:short_ptr@1, g:int, h:int, i:int, j:int, k:int, l:int)
+  963. f_aka(a:int, b:int, c:int, d:short_ptr@1, e:int, f:int, g:int, h:int, i:int)
+  964. f_bka(a:short_ptr@1, b:{ a:int, b:int }, c:int, d:int, e:{ a:int, b:int }, f:int, g:int, h:int, i:int, j:int)
+  965. f_cka(a:short_ptr@1, b:int, c:int, d:int, e:int, f:int, g:int, h:int, i:int, j:int, k:int, l:int)
+  966. f_dka(a:int, b:int, c:{ a:byte, b:byte }, d:int, e:int, f:int, g:int, h:int, i:int)
+  967. f_eka(a:{ a:byte, b:byte }, b:{ a:int, b:int }, c:int, d:int, e:{ a:int, b:int }, f:int, g:int, h:int, i:int, j:int)
+  968. f_fka(a:int, b:int, c:int, d:int, e:{ a:byte, b:byte }, f:int, g:int, h:int, i:int, j:int, k:int, l:int)
+  969. f_gka(a:int, b:int, c:{ a:int, b:int }, d:{ a:int, b:int }, e:{ a:byte, b:byte, c:byte, d:byte }, f:int, g:int, h:{ a:short, b:short }, i:int)
+  970. f_hka(a:{ a:byte, b:byte, c:byte, d:byte }, b:{ a:int, b:int }, c:{ a:int, b:int }, d:{ a:int, b:int }, e:int, f:int, g:int, h:int, i:int, j:int)
+  971. f_ika(a:{ a:byte, b:byte, c:byte, d:byte }, b:int, c:int, d:int, e:int, f:int, g:int, h:int, i:int, j:int, k:int, l:int)
+  972. G(a:int_ptr, b:int) -> int
+  973. f_kka(a:int, b:int, c:{ a:int, b:int }, d:{ a:int, b:int }, e:{ a:byte, b:byte, c:byte, d:byte }, f:int, g:int, h:{ a:short, b:short }, i:int)
+  974. f_lka(a:{ a:byte, b:byte, c:byte, d:byte }, b:{ a:int, b:int }, c:{ a:int, b:int }, d:{ a:int, b:int }, e:int, f:int, g:int, h:int, i:int, j:int)
+  975. f_mka(a:{ a:byte, b:byte, c:byte, d:byte }, b:int, c:int, d:int, e:int, f:int, g:int, h:int, i:int, j:int, k:int, l:int)
+  976. f_nka(a:int, b:int, c:{ a:int, b:int }, d:{ a:int, b:int }, e:{ a:byte, b:byte, c:byte, d:byte }, f:int, g:int, h:{ a:short, b:short }, i:int)
+  977. f_oka(a:{ a:byte, b:byte, c:byte, d:byte }, b:{ a:int, b:int }, c:{ a:int, b:int }, d:{ a:int, b:int }, e:int, f:int, g:int, h:int, i:int, j:int)
+  978. f_pka(a:{ a:byte, b:byte, c:byte, d:byte }, b:int, c:int, d:int, e:int, f:int, g:int, h:int, i:int, j:int, k:int, l:int)
+  979. f_qka(a:int, b:int, c:int, d:int, e:int, f:byte_ptr, g:int, h:int_ptr, i:int)
+  980. f_rka(a:int, b:{ a:int, b:int }, c:int, d:int, e:int, f:byte_ptr, g:int, h:int, i:int, j:int)
+  981. f_ska(a:int_ptr, b:int, c:int, d:int, e:int, f:int, g:int, h:int, i:int, j:byte_ptr, k:int, l:int)
+  982. f_tka(a:int, b:int, c:int, d:int, e:int, f:byte_ptr, g:int, h:int_ptr, i:int)
+  983. f_uka(a:int, b:{ a:int, b:int }, c:int, d:int, e:int, f:byte_ptr, g:int, h:int, i:int, j:int)
+  984. f_vka(a:int_ptr, b:int, c:int, d:int, e:int, f:int, g:int, h:int, i:int, j:byte_ptr, k:int, l:int)
+  985. f_wka(a:int, b:int, c:{ a:int, b:int }, d:{ a:int, b:int }, e:int, f:int, g:int, h:int, i:int)
+  986. f_xka(a:int, b:{ a:int, b:int }, c:{ a:int, b:int }, d:{ a:int, b:int }, e:int, f:int, g:int, h:int, i:int, j:int)
+  987. f_yka(a:int, b:int, c:int, d:int, e:int, f:int, g:int, h:int, i:int, j:int, k:int, l:int)
+  988. f_zka(a:int, b:int, c:{ a:int, b:int }, d:{ a:int, b:int }, e:int, f:int, g:int, h:int, i:int)
+  989. f_ala(a:int, b:{ a:int, b:int }, c:{ a:int, b:int }, d:{ a:int, b:int }, e:int, f:int, g:int, h:int, i:int, j:int)
+  990. f_bla(a:int, b:int, c:int, d:int, e:int, f:int, g:int, h:int, i:int, j:int, k:int, l:int)
+  991. f_cla(a:int, b:int, c:{ a:int, b:int }, d:{ a:int, b:int }, e:int, f:int, g:int, h:int, i:int)
+  992. f_dla(a:int, b:{ a:int, b:int }, c:{ a:int, b:int }, d:{ a:int, b:int }, e:int, f:int, g:int, h:int, i:int, j:int)
+  993. E(a:double) -> int
+  994. f_fla(a:int, b:int, c:int, d:int, e:int, f:int, g:int, h:int, i:int, j:int, k:int, l:int)
+  995. f_gla(a:int, b:int, c:{ a:int, b:int }, d:{ a:int, b:int }, e:int, f:int, g:int, h:int, i:int)
+  996. f_hla(a:int, b:{ a:int, b:int }, c:{ a:int, b:int }, d:{ a:int, b:int }, e:int, f:int, g:int, h:int, i:int, j:int)
+  997. f_ila(a:int, b:int, c:int, d:int, e:int, f:int, g:int, h:int, i:int, j:int, k:{ a:short, b:short }, l:int)
+  998. f_jla(a:int, b:int, c:{ a:int, b:int }, d:{ a:int, b:int }, e:int, f:int, g:int, h:int, i:int)
+  999. f_kla(a:int, b:{ a:int, b:int }, c:{ a:int, b:int }, d:{ a:int, b:int }, e:int, f:int, g:int, h:int, i:int, j:int)
+ 1000. f_lla(a:int, b:int, c:int, d:int, e:int, f:int, g:int, h:int, i:int, j:int, k:{ a:short, b:short }, l:int)
+ 1001. f_mla(a:int, b:int, c:int, d:{ a:int, b:int }, e:int, f:int, g:int, h:{ a:short, b:short }, i:int)
+ 1002. f_nla(a:int, b:int, c:{ a:int, b:int }, d:{ a:int, b:int }, e:int, f:int, g:int, h:int, i:int, j:int)
+ 1003. f_ola(a:int, b:int, c:int, d:int, e:int, f:int, g:int, h:int, i:int, j:int, k:{ a:byte, b:byte, c:byte, d:byte, e:byte, f:byte }, l:int)
+ 1004. f_pla(a:int, b:int, c:int, d:{ a:int, b:int }, e:int, f:int, g:int, h:{ a:short, b:short }, i:int)
+ 1005. f_qla(a:int, b:int, c:{ a:int, b:int }, d:{ a:int, b:int }, e:int, f:int, g:int, h:int, i:int, j:int)
+ 1006. f_rla(a:int, b:int, c:int, d:int, e:int, f:int, g:int, h:int, i:int, j:int, k:{ a:byte, b:byte, c:byte, d:byte, e:byte, f:byte }, l:int)
+ 1007. f_sla(a:int, b:int, c:{ a:int, b:int }, d:{ a:int, b:int }, e:int, f:int, g:int, h:int, i:int)
+ 1008. f_tla(a:int, b:{ a:int, b:int }, c:{ a:int, b:int }, d:{ a:int, b:int }, e:{ a:int, b:int }, f:int, g:int, h:int, i:int, j:int)
+ 1009. f_ula(a:int, b:int, c:int, d:int, e:int, f:int, g:int, h:int, i:int, j:int, k:int, l:int)
+ 1010. f_vla(a:int, b:int, c:{ a:int, b:int }, d:{ a:int, b:int }, e:int, f:int, g:int, h:int, i:int)
+ 1011. f_wla(a:int, b:{ a:int, b:int }, c:{ a:int, b:int }, d:{ a:int, b:int }, e:{ a:int, b:int }, f:int, g:int, h:int, i:int, j:int)
+ 1012. f_xla(a:int, b:int, c:int, d:int, e:int, f:int, g:int, h:int, i:int, j:int, k:int, l:int)
+ 1013. f_yla(a:int_ptr, b:int, c:{ a:int, b:int }, d:{ a:int, b:int }, e:int, f:short_ptr@1, g:int, h:int, i:int)
+ 1014. f_zla(a:int_ptr, b:{ a:int, b:int }, c:{ a:int, b:int }, d:{ a:int, b:int }, e:int, f:short_ptr@1, g:int, h:int, i:int, j:int)
+ 1015. f_ama(a:int_ptr, b:int, c:int, d:int, e:int, f:int, g:int, h:int, i:int, j:short_ptr@1, k:int, l:int)
+ 1016. f_bma(a:int_ptr, b:int, c:{ a:int, b:int }, d:{ a:int, b:int }, e:int, f:short_ptr@1, g:int, h:int, i:int)
+ 1017. f_cma(a:int_ptr, b:{ a:int, b:int }, c:{ a:int, b:int }, d:{ a:int, b:int }, e:int, f:short_ptr@1, g:int, h:int, i:int, j:int)
+ 1018. f_dma(a:int_ptr, b:int, c:int, d:int, e:int, f:int, g:int, h:int, i:int, j:short_ptr@1, k:int, l:int)
+ 1019. f_ema(a:int_ptr, b:int, c:{ a:int, b:int }, d:{ a:int, b:int }, e:int, f:short_ptr@1, g:int, h:int, i:int)
+ 1020. f_fma(a:int_ptr, b:{ a:int, b:int }, c:{ a:int, b:int }, d:{ a:int, b:int }, e:int, f:short_ptr@1, g:int, h:int, i:int, j:int)
+ 1021. f_gma(a:int_ptr, b:int, c:int, d:int, e:int, f:int, g:int, h:int, i:int, j:short_ptr@1, k:int, l:int)
+ 1022. f_hma(a:int_ptr, b:int, c:{ a:int, b:int }, d:{ a:int, b:int }, e:int, f:short_ptr@1, g:int, h:int, i:int)
+ 1023. f_ima(a:int_ptr, b:int, c:{ a:int, b:int }, d:{ a:int, b:int }, e:int, f:short_ptr@1, g:int, h:int, i:int)
+ 1024. f_jma(a:int_ptr, b:{ a:int, b:int }, c:{ a:int, b:int }, d:{ a:int, b:int }, e:int, f:short_ptr@1, g:int, h:int, i:int, j:int)
+ 1025. f_kma(a:int_ptr, b:{ a:int, b:int }, c:{ a:int, b:int }, d:{ a:int, b:int }, e:{ a:int, b:int }, f:short_ptr@1, g:int, h:int, i:int, j:int)
+ 1026. f_lma(a:int_ptr, b:int, c:int, d:int, e:int, f:int, g:int, h:int, i:int, j:short_ptr@1, k:int, l:int)
+ 1027. f_mma(a:int_ptr, b:int, c:int, d:int, e:int, f:int, g:int, h:int, i:int, j:short_ptr@1, k:int, l:int)
+ 1028. f_nma(a:int_ptr, b:int, c:{ a:int, b:int }, d:{ a:int, b:int }, e:int, f:short_ptr@1, g:int, h:int, i:int)
+ 1029. f_oma(a:int_ptr, b:int, c:{ a:int, b:int }, d:{ a:int, b:int }, e:int, f:short_ptr@1, g:int, h:int, i:int)
+ 1030. f_pma(a:int_ptr, b:{ a:int, b:int }, c:{ a:int, b:int }, d:{ a:int, b:int }, e:int, f:short_ptr@1, g:int, h:int, i:int, j:int)
+ 1031. f_qma(a:int_ptr, b:{ a:int, b:int }, c:{ a:int, b:int }, d:{ a:int, b:int }, e:{ a:int, b:int }, f:short_ptr@1, g:int, h:int, i:int, j:int)
+ 1032. f_rma(a:int_ptr, b:int, c:int, d:int, e:int, f:int, g:int, h:int, i:int, j:short_ptr@1, k:int, l:int)
+ 1033. f_sma(a:int_ptr, b:int, c:int, d:int, e:int, f:int, g:int, h:int, i:int, j:short_ptr@1, k:int, l:int)
+ 1034. f_tma(a:int_ptr, b:int, c:{ a:int, b:int }, d:{ a:int, b:int }, e:int, f:short_ptr@1, g:int, h:int, i:int)
+ 1035. f_uma(a:int_ptr, b:int, c:{ a:int, b:int }, d:{ a:int, b:int }, e:int, f:short_ptr@1, g:int, h:int, i:int)
+ 1036. f_vma(a:int_ptr, b:{ a:int, b:int }, c:{ a:int, b:int }, d:{ a:int, b:int }, e:int, f:short_ptr@1, g:int, h:int, i:int, j:int)
+ 1037. f_wma(a:int_ptr, b:{ a:int, b:int }, c:{ a:int, b:int }, d:{ a:int, b:int }, e:{ a:int, b:int }, f:short_ptr@1, g:int, h:int, i:int, j:int)
+ 1038. f_xma(a:int_ptr, b:int, c:int, d:int, e:int, f:int, g:int, h:int, i:int, j:short_ptr@1, k:int, l:int)
+ 1039. f_yma(a:int_ptr, b:int, c:int, d:int, e:int, f:int, g:int, h:int, i:int, j:short_ptr@1, k:int, l:int)
+ 1040. f_zma(a:int_ptr, b:int, c:{ a:int, b:int }, d:{ a:int, b:int }, e:int, f:short_ptr@1, g:int, h:int, i:int)
+ 1041. f_ana(a:int_ptr, b:int, c:{ a:int, b:int }, d:{ a:int, b:int }, e:int, f:short_ptr@1, g:int, h:int, i:int)
+ 1042. f_bna(a:int_ptr, b:{ a:int, b:int }, c:{ a:int, b:int }, d:{ a:int, b:int }, e:int, f:short_ptr@1, g:int, h:int, i:int, j:int)
+ 1043. f_cna(a:int_ptr, b:{ a:int, b:int }, c:{ a:int, b:int }, d:{ a:int, b:int }, e:{ a:int, b:int }, f:short_ptr@1, g:int, h:int, i:int, j:int)
+ 1044. f_dna(a:int_ptr, b:int, c:int, d:int, e:int, f:int, g:int, h:int, i:int, j:short_ptr@1, k:int, l:int)
+ 1045. f_ena(a:int_ptr, b:int, c:int, d:int, e:int, f:int, g:int, h:int, i:int, j:short_ptr@1, k:int, l:int)
+ 1046. f_fna(a:short_ptr@1, b:int, c:int, d:int, e:int, f:int, g:int, h:int, i:int, j:int, k:int, l:int)
+ 1047. f_gna(a:int_ptr, b:int, c:{ a:int, b:int }, d:{ a:int, b:int }, e:int, f:short_ptr@1, g:int, h:int, i:int)
+ 1048. f_hna(a:int_ptr, b:{ a:int, b:int }, c:{ a:int, b:int }, d:{ a:int, b:int }, e:int, f:short_ptr@1, g:int, h:int, i:int, j:int)
+ 1049. f_ina(a:int_ptr, b:int, c:int, d:int, e:int, f:int, g:int, h:int, i:int, j:short_ptr@1, k:int, l:int)
+ 1050. f_jna(a:int, b:int, c:{ a:int, b:int }, d:{ a:int, b:int }, e:int, f:int, g:int, h:int, i:int)
+ 1051. f_kna(a:int, b:{ a:int, b:int }, c:{ a:int, b:int }, d:{ a:int, b:int }, e:int, f:int, g:int, h:int, i:int, j:int)
+ 1052. f_lna(a:int, b:int, c:int, d:int, e:int, f:int, g:int, h:int, i:int, j:int, k:{ a:short, b:short }, l:int)
+ 1053. f_mna(a:int_ptr, b:int_ptr, c:int_ptr, d:int_ptr, e:int_ptr, f:int, g:int, h:int, i:int, j:{ a:int, b:int, c:int, d:int }, k:int, l:int)
+ 1054. f_nna(a:int, b:int, c:int, d:int, e:int, f:int, g:int, h:int, i:int, j:{ a:int, b:int, c:int, d:int }, k:int, l:int)
+ 1055. f_ona(a:int, b:int, c:int, d:int, e:int, f:int, g:int, h:int, i:int, j:{ a:int, b:int, c:int, d:int }, k:int, l:int)
+ 1056. f_pna(a:int_ptr, b:int, c:{ a:int, b:int }, d:{ a:int, b:int }, e:int, f:byte_ptr, g:int, h:int, i:int)
+ 1057. f_qna(a:int_ptr, b:{ a:int, b:int }, c:{ a:int, b:int }, d:{ a:int, b:int }, e:int, f:byte_ptr, g:int, h:int, i:int, j:int)
+ 1058. f_rna(a:int_ptr, b:int, c:int, d:int, e:int, f:int, g:int, h:int, i:int, j:byte_ptr, k:int, l:int)
+ 1059. f_sna(a:int_ptr, b:int, c:{ a:int, b:int }, d:{ a:int, b:int }, e:int, f:byte_ptr, g:int, h:int, i:int)
+ 1060. f_tna(a:int_ptr, b:{ a:int, b:int }, c:{ a:int, b:int }, d:{ a:int, b:int }, e:int, f:byte_ptr, g:int, h:int, i:int, j:int)
+ 1061. f_una(a:int_ptr, b:int, c:int, d:int, e:int, f:int, g:int, h:int, i:int, j:byte_ptr, k:int, l:int)
+ 1062. f_vna(a:int_ptr, b:int, c:{ a:int, b:int }, d:{ a:int, b:int }, e:int, f:byte_ptr, g:int, h:int, i:int)
+ 1063. f_wna(a:int_ptr, b:{ a:int, b:int }, c:{ a:int, b:int }, d:{ a:int, b:int }, e:int, f:byte_ptr, g:int, h:int, i:int, j:int)
+ 1064. f_xna(a:int_ptr, b:int, c:int, d:int, e:int, f:int, g:int, h:int, i:int, j:byte_ptr, k:int, l:int)
+ 1065. f_yna(a:int_ptr, b:int, c:{ a:int, b:int }, d:{ a:int, b:int }, e:int, f:byte_ptr, g:int, h:int, i:int)
+ 1066. f_zna(a:int_ptr, b:{ a:int, b:int }, c:{ a:int, b:int }, d:{ a:int, b:int }, e:int, f:byte_ptr, g:int, h:int, i:int, j:int)
+ 1067. f_aoa(a:int_ptr, b:int, c:int, d:int, e:int, f:int, g:int, h:int, i:int, j:byte_ptr, k:int, l:int)
+ 1068. f_boa(a:int_ptr, b:int, c:{ a:int, b:int }, d:{ a:int, b:int }, e:int, f:short_ptr@1, g:int, h:int, i:int)
+ 1069. f_coa(a:int_ptr, b:{ a:int, b:int }, c:{ a:int, b:int }, d:{ a:int, b:int }, e:int, f:short_ptr@1, g:int, h:int, i:int, j:int)
+ 1070. f_doa(a:int_ptr, b:int, c:int, d:int, e:int, f:int, g:int, h:int, i:int, j:short_ptr@1, k:int, l:int)
+ 1071. f_eoa(a:int_ptr, b:int, c:{ a:int, b:int }, d:{ a:int, b:int }, e:int, f:short_ptr@1, g:int, h:int, i:int)
+ 1072. f_foa(a:int_ptr, b:{ a:int, b:int }, c:{ a:int, b:int }, d:{ a:int, b:int }, e:int, f:short_ptr@1, g:int, h:int, i:int, j:int)
+ 1073. f_goa(a:int_ptr, b:int, c:int, d:int, e:int, f:int, g:int, h:int, i:int, j:short_ptr@1, k:int, l:int)
+ 1074. f_hoa(a:int_ptr, b:int, c:{ a:int, b:int }, d:{ a:int, b:int }, e:int, f:short_ptr@1, g:int, h:int, i:int)
+ 1075. f_ioa(a:int_ptr, b:{ a:int, b:int }, c:{ a:int, b:int }, d:{ a:int, b:int }, e:int, f:short_ptr@1, g:int, h:int, i:int, j:int)
+ 1076. f_joa(a:int_ptr, b:int, c:int, d:int, e:int, f:int, g:int, h:int, i:int, j:short_ptr@1, k:int, l:int)
+ 1077. f_koa(a:int_ptr, b:int, c:{ a:int, b:int }, d:{ a:int, b:int }, e:int, f:short_ptr@1, g:int, h:int, i:int)
+ 1078. f_loa(a:int_ptr, b:{ a:int, b:int }, c:{ a:int, b:int }, d:{ a:int, b:int }, e:int, f:short_ptr@1, g:int, h:int, i:int, j:int)
+ 1079. f_moa(a:int_ptr, b:int, c:int, d:int, e:int, f:int, g:int, h:int, i:int, j:short_ptr@1, k:int, l:int)
+ 1080. f_noa(a:int_ptr, b:int, c:{ a:int, b:int }, d:{ a:int, b:int }, e:int, f:{ a:byte, b:byte, c:byte }, g:int, h:int, i:int)
+ 1081. f_ooa(a:int_ptr, b:{ a:int, b:int }, c:{ a:int, b:int }, d:{ a:int, b:int }, e:int, f:{ a:byte, b:byte, c:byte }, g:int, h:int, i:int, j:int)
+ 1082. f_poa(a:int_ptr, b:int, c:int, d:int, e:int, f:int, g:int, h:int, i:int, j:{ a:byte, b:byte, c:byte }, k:int, l:int)
+ 1083. f_qoa(a:int_ptr, b:int, c:{ a:int, b:int }, d:{ a:int, b:int }, e:int, f:{ a:byte, b:byte, c:byte }, g:int, h:int, i:int)
+ 1084. f_roa(a:int_ptr, b:{ a:int, b:int }, c:{ a:int, b:int }, d:{ a:int, b:int }, e:int, f:{ a:byte, b:byte, c:byte }, g:int, h:int, i:int, j:int)
+ 1085. f_soa(a:int_ptr, b:int, c:int, d:int, e:int, f:int, g:int, h:int, i:int, j:{ a:byte, b:byte, c:byte }, k:int, l:int)
+ 1086. f_toa(a:int_ptr, b:int, c:{ a:int, b:int }, d:{ a:int, b:int }, e:int, f:short_ptr@1, g:int, h:int, i:int)
+ 1087. f_uoa(a:int_ptr, b:{ a:int, b:int }, c:{ a:int, b:int }, d:{ a:int, b:int }, e:int, f:short_ptr@1, g:int, h:int, i:int, j:int)
+ 1088. f_voa(a:int_ptr, b:int, c:int, d:int, e:int, f:int, g:int, h:int, i:int, j:short_ptr@1, k:int, l:int)
+ 1089. f_woa(a:int_ptr, b:int, c:{ a:int, b:int }, d:{ a:int, b:int }, e:int, f:short_ptr@1, g:int, h:int, i:int)
+ 1090. f_xoa(a:int_ptr, b:{ a:int, b:int }, c:{ a:int, b:int }, d:{ a:int, b:int }, e:{ a:int, b:int }, f:short_ptr@1, g:int, h:int, i:int, j:int)
+ 1091. f_yoa(a:int_ptr, b:int, c:int, d:int, e:int, f:int, g:int, h:int, i:int, j:short_ptr@1, k:int, l:int)
+ 1092. f_zoa(a:int_ptr, b:int, c:{ a:int, b:int }, d:{ a:int, b:int }, e:int, f:short_ptr@1, g:int, h:int, i:int)
+ 1093. f_apa(a:int_ptr, b:{ a:int, b:int }, c:{ a:int, b:int }, d:{ a:int, b:int }, e:int, f:short_ptr@1, g:int, h:int, i:int, j:int)
+ 1094. f_bpa(a:int_ptr, b:int, c:int, d:int, e:int, f:int, g:int, h:int, i:int, j:short_ptr@1, k:int, l:int)
+ 1095. f_cpa(a:int_ptr, b:int, c:{ a:int, b:int }, d:{ a:int, b:int }, e:int, f:short_ptr@1, g:int, h:int, i:int)
+ 1096. f_dpa(a:int_ptr, b:{ a:int, b:int }, c:{ a:int, b:int }, d:{ a:int, b:int }, e:{ a:int, b:int }, f:short_ptr@1, g:int, h:int, i:int, j:int)
+ 1097. f_epa(a:int_ptr, b:int, c:int, d:int, e:int, f:int, g:int, h:int, i:int, j:short_ptr@1, k:int, l:int)
+ 1098. f_fpa(a:int_ptr, b:int, c:{ a:int, b:int }, d:{ a:int, b:int }, e:int, f:short_ptr@1, g:int, h:int, i:int)
+ 1099. f_gpa(a:int_ptr, b:{ a:int, b:int }, c:{ a:int, b:int }, d:{ a:int, b:int }, e:int, f:short_ptr@1, g:int, h:int, i:int, j:int)
+ 1100. f_hpa(a:int_ptr, b:int, c:int, d:int, e:int, f:int, g:int, h:int, i:int, j:short_ptr@1, k:int, l:int)
+ 1101. f_ipa(a:int_ptr, b:int, c:{ a:int, b:int }, d:{ a:int, b:int }, e:int, f:short_ptr@1, g:int, h:int, i:int)
+ 1102. f_jpa(a:int_ptr, b:{ a:int, b:int }, c:{ a:int, b:int }, d:{ a:int, b:int }, e:{ a:int, b:int }, f:short_ptr@1, g:int, h:int, i:int, j:int)
+ 1103. f_kpa(a:int_ptr, b:int, c:int, d:int, e:int, f:int, g:int, h:int, i:int, j:short_ptr@1, k:int, l:int)
+ 1104. f_lpa(a:int_ptr, b:int, c:{ a:int, b:int }, d:{ a:int, b:int }, e:int, f:short_ptr@1, g:int, h:int, i:int)
+ 1105. f_mpa(a:int_ptr, b:{ a:int, b:int }, c:{ a:int, b:int }, d:{ a:int, b:int }, e:int, f:short_ptr@1, g:int, h:int, i:int, j:int)
+ 1106. f_npa(a:int_ptr, b:int, c:int, d:int, e:int, f:int, g:int, h:int, i:int, j:short_ptr@1, k:int, l:int)
+ 1107. f_opa(a:int_ptr, b:int, c:{ a:int, b:int }, d:{ a:int, b:int }, e:int, f:short_ptr@1, g:int, h:int, i:int)
+ 1108. f_ppa(a:int_ptr, b:{ a:int, b:int }, c:{ a:int, b:int }, d:{ a:int, b:int }, e:{ a:int, b:int }, f:short_ptr@1, g:int, h:int, i:int, j:int)
+ 1109. f_qpa(a:int_ptr, b:int, c:int, d:int, e:int, f:int, g:int, h:int, i:int, j:short_ptr@1, k:int, l:int)
+ 1110. f_rpa(a:int_ptr, b:int, c:{ a:int, b:int }, d:{ a:int, b:int }, e:int, f:{ a:byte, b:byte, c:byte, d:byte }, g:int, h:int, i:int)
+ 1111. f_spa(a:int_ptr, b:{ a:int, b:int }, c:{ a:int, b:int }, d:{ a:int, b:int }, e:int, f:{ a:byte, b:byte, c:byte, d:byte }, g:int, h:int, i:int, j:int)
+ 1112. f_tpa(a:int_ptr, b:int, c:int, d:int, e:int, f:int, g:int, h:int, i:int, j:{ a:byte, b:byte, c:byte, d:byte }, k:int, l:int)
+ 1113. f_upa(a:int_ptr, b:int, c:{ a:int, b:int }, d:{ a:int, b:int }, e:int, f:{ a:byte, b:byte, c:byte, d:byte }, g:int, h:int, i:int)
+ 1114. f_vpa(a:int_ptr, b:{ a:int, b:int }, c:{ a:int, b:int }, d:{ a:int, b:int }, e:{ a:int, b:int }, f:{ a:byte, b:byte, c:byte, d:byte }, g:int, h:int, i:int, j:int)
+ 1115. f_wpa(a:int_ptr, b:int, c:int, d:int, e:int, f:int, g:int, h:int, i:int, j:{ a:byte, b:byte, c:byte, d:byte }, k:int, l:int)
+ 1116. f_xpa(a:int_ptr, b:int, c:{ a:int, b:int }, d:{ a:int, b:int }, e:int, f:{ a:byte, b:byte, c:byte, d:byte }, g:int, h:int, i:int)
+ 1117. f_ypa(a:int_ptr, b:{ a:int, b:int }, c:{ a:int, b:int }, d:{ a:int, b:int }, e:int, f:{ a:byte, b:byte, c:byte, d:byte }, g:int, h:int, i:int, j:int)
+ 1118. f_zpa(a:int_ptr, b:int, c:int, d:int, e:int, f:int, g:int, h:int, i:int, j:{ a:byte, b:byte, c:byte, d:byte }, k:int, l:int)
+ 1119. f_aqa(a:int_ptr, b:int, c:{ a:int, b:int }, d:{ a:int, b:int }, e:int, f:{ a:byte, b:byte, c:byte, d:byte }, g:int, h:int, i:int)
+ 1120. f_bqa(a:int_ptr, b:{ a:int, b:int }, c:{ a:int, b:int }, d:{ a:int, b:int }, e:{ a:int, b:int }, f:{ a:byte, b:byte, c:byte, d:byte }, g:int, h:int, i:int, j:int)
+ 1121. f_cqa(a:int_ptr, b:int, c:int, d:int, e:int, f:int, g:int, h:int, i:int, j:{ a:byte, b:byte, c:byte, d:byte }, k:int, l:int)
+ 1122. f_dqa(a:int_ptr, b:int, c:{ a:int, b:int }, d:{ a:int, b:int }, e:int, f:{ a:byte, b:byte, c:byte, d:byte }, g:int, h:int, i:int)
+ 1123. f_eqa(a:int_ptr, b:{ a:int, b:int }, c:{ a:int, b:int }, d:{ a:int, b:int }, e:int, f:{ a:byte, b:byte, c:byte, d:byte }, g:int, h:int, i:int, j:int)
+ 1124. f_fqa(a:int_ptr, b:int, c:int, d:int, e:int, f:int, g:int, h:int, i:int, j:{ a:byte, b:byte, c:byte, d:byte }, k:int, l:int)
+ 1125. f_gqa(a:int_ptr, b:int, c:{ a:int, b:int }, d:{ a:int, b:int }, e:int, f:{ a:byte, b:byte, c:byte, d:byte }, g:int, h:int, i:int)
+ 1126. f_hqa(a:int_ptr, b:{ a:int, b:int }, c:{ a:int, b:int }, d:{ a:int, b:int }, e:{ a:int, b:int }, f:{ a:byte, b:byte, c:byte, d:byte }, g:int, h:int, i:int, j:int)
+ 1127. f_iqa(a:int_ptr, b:int, c:int, d:int, e:int, f:int, g:int, h:int, i:int, j:{ a:byte, b:byte, c:byte, d:byte }, k:int, l:int)
+ 1128. f_jqa(a:int_ptr, b:int, c:{ a:int, b:int }, d:{ a:int, b:int }, e:int, f:{ a:byte, b:byte, c:byte, d:byte }, g:int, h:int, i:int)
+ 1129. f_kqa(a:int_ptr, b:{ a:int, b:int }, c:{ a:int, b:int }, d:{ a:int, b:int }, e:int, f:{ a:byte, b:byte, c:byte, d:byte }, g:int, h:int, i:int, j:int)
+ 1130. f_lqa(a:int_ptr, b:int, c:int, d:int, e:int, f:int, g:int, h:int, i:int, j:{ a:byte, b:byte, c:byte, d:byte }, k:int, l:int)
+ 1131. f_mqa(a:int_ptr, b:int, c:{ a:int, b:int }, d:{ a:int, b:int }, e:int, f:{ a:byte, b:byte, c:byte, d:byte }, g:int, h:int, i:int)
+ 1132. f_nqa(a:int_ptr, b:{ a:int, b:int }, c:{ a:int, b:int }, d:{ a:int, b:int }, e:{ a:int, b:int }, f:{ a:byte, b:byte, c:byte, d:byte }, g:int, h:int, i:int, j:int)
+ 1133. f_oqa(a:int_ptr, b:int, c:int, d:int, e:int, f:int, g:int, h:int, i:int, j:{ a:byte, b:byte, c:byte, d:byte }, k:int, l:int)
+ 1134. f_pqa(a:int, b:int, c:{ a:byte, b:byte }, d:int, e:int, f:int, g:int, h:int)
+ 1135. f_qqa(a:int, b:int, c:int, d:int, e:int, f:int, g:int)
+ 1136. f_rqa(a:int, b:int, c:int, d:int, e:int)
+ 1137. f_sqa(a:int, b:int, c:int, d:int, e:int)
+ 1138. f_tqa(a:int, b:int, c:int, d:int, e:int, f:int, g:int)
+ 1139. f_uqa(a:int, b:int, c:int, d:int, e:int)
+ 1140. f_vqa(a:int, b:int, c:int, d:int, e:int, f:int, g:int)
+ 1141. f_wqa(a:int, b:int, c:int, d:int, e:int)
+ 1142. f_xqa(a:int, b:int, c:int, d:int, e:int)
+ 1143. f_yqa(a:int, b:int, c:int, d:int, e:int, f:int, g:int)
+ 1144. f_zqa(a:int, b:int, c:int, d:int, e:int, f:int, g:int)
+ 1145. f_ara(a:int, b:int, c:int, d:int, e:int)
+ 1146. f_bra(a:int, b:int, c:int, d:int, e:int)
+ 1147. f_cra(a:int, b:int, c:int, d:int, e:int, f:int, g:int)
+ 1148. f_dra(a:int, b:int, c:int, d:int, e:int, f:int, g:int)
+ 1149. f_era(a:int, b:int, c:int, d:int, e:int)
+ 1150. f_fra(a:int, b:int, c:int, d:int, e:int)
+ 1151. f_gra(a:int, b:int, c:int, d:int, e:int, f:int, g:int)
+ 1152. f_hra(a:int, b:int, c:int, d:int, e:int, f:int, g:int)
+ 1153. f_ira(a:int, b:int, c:int, d:int, e:int)
+ 1154. f_jra(a:int, b:int, c:int, d:int, e:int)
+ 1155. f_kra(a:int, b:int, c:int, d:int, e:int, f:int, g:int)
+ 1156. f_lra(a:int, b:int, c:int, d:int, e:int, f:int, g:int)
+ 1157. f_mra(a:int, b:int, c:int, d:int, e:int, f:int, g:int, h:int)
+ 1158. f_nra(a:int, b:int, c:int, d:int, e:int, f:int, g:int, h:int)
+ 1159. f_ora(a:int, b:int, c:int, d:int, e:int, f:int, g:int)
+ 1160. f_pra(a:int, b:int, c:int, d:int, e:int, f:int, g:int)
+ 1161. f_qra(a:double) -> double
+ 1162. f_rra(a:int, b:int, c:int, d:int, e:int)
+ 1163. f_sra(a:int, b:int, c:int, d:int, e:int)
+ 1164. f_tra(a:short_ptr@1, b:int, c:int, d:int, e:int, f:int, g:int, h:int)
+ 1165. f_ura(a:short_ptr@1, b:int, c:int, d:int, e:int, f:int, g:int, h:int)
+ 1166. f_vra(a:int, b:int, c:int, d:int, e:int)
+ 1167. f_wra(a:int, b:int, c:int, d:int, e:int)
+ 1168. f_xra(a:int, b:int, c:int, d:int, e:int, f:int, g:int)
+ 1169. f_yra(a:int, b:int, c:int, d:int, e:int, f:int, g:int)
+ 1170. f_zra(a:int) -> int
+ 1171. f_asa(a:int_ptr, b:int) -> long
+ 1172. f_bsa(a:int_ptr, b:int, c:int_ptr, d:int, e:int_ptr, f:int_ptr) -> int
+ 1173. f_csa(a:int_ptr, b:long) -> long
+ 1174. f_dsa(a:int, b:int, c:int) -> int
+ 1175. f_esa(a:int_ptr) -> int
+ 1176. f_fsa(a:int, b:int_ptr, c:int, d:int, e:int, f:int_ptr) -> int
+ 1177. f_gsa(a:int)
+ 1178. f_hsa(a:int, b:int, c:int, d:int, e:int, f:int, g:double, h:int, i:int, j:double, k:double, l:int_ptr, m:int) -> int
+ 1179. f_isa(a:int, b:int, c:int, d:long, e:long)
+ 1180. f_jsa(a:int, b:int, c:int, d:long, e:long)
+ 1181. f_ksa(a:int, b:int, c:int, d:long, e:long)
+ 1182. f_lsa(a:int, b:int, c:int, d:long, e:long)
+ 1183. f_msa(a:int_ptr, b:int, c:int, d:int, e:int) -> int
+ 1184. f_nsa(a:int_ptr, b:int, c:int, d:int, e:int) -> int
+ 1185. f_osa(a:int_ptr, b:int, c:int, d:int, e:int) -> int
+ 1186. f_psa(a:int_ptr, b:int, c:int, d:int, e:int) -> int
+ 1187. f_qsa(a:int_ptr, b:int, c:int, d:int, e:int) -> int
+ 1188. f_rsa(a:int_ptr, b:int, c:int, d:int, e:int) -> int
+ 1189. f_ssa(a:int_ptr, b:int, c:int, d:int, e:int) -> int
+ 1190. f_tsa(a:int_ptr, b:int, c:int, d:int, e:int) -> int
+ 1191. f_usa(a:{ a:int, b:int }, b:{ a:int, b:int, c:int, d:int, e:int, f:int, g:int, h:int }, c:int_ptr, d:int)
+ 1192. f_vsa(a:{ a:int, b:int }, b:{ a:int, b:int, c:int, d:int, e:int, f:int }, c:int_ptr, d:int)
+ 1193. f_wsa(a:int, b:int, c:int, d:int, e:int)
+ 1194. f_xsa(a:int, b:int, c:int, d:int, e:int, f:int, g:int)
+ 1195. f_ysa(a:{ a:int, b:int }, b:{ a:int, b:int, c:int, d:int, e:int, f:int, g:int, h:int }, c:double_ptr, d:int)
+ 1196. f_zsa(a:{ a:int, b:int }, b:{ a:int, b:int, c:int, d:int, e:int, f:int }, c:double_ptr, d:int)
+ 1197. f_ata(a:int, b:int, c:int, d:int, e:int)
+ 1198. f_bta(a:int, b:int, c:int, d:int, e:int, f:int, g:int)
+ 1199. f_cta(a:{ a:int, b:int }, b:{ a:int, b:int, c:int, d:int, e:int, f:int, g:int, h:int }, c:float_ptr, d:int)
+ 1200. f_dta(a:{ a:int, b:int }, b:{ a:int, b:int, c:int, d:int, e:int, f:int }, c:float_ptr, d:int)
+ 1201. f_eta(a:int, b:int, c:int, d:int, e:int)
+ 1202. f_fta(a:int, b:int, c:int, d:int, e:int, f:int, g:int)
+ 1203. f_gta(a:{ a:int, b:int }, b:{ a:int, b:int, c:int, d:int, e:int, f:int, g:int, h:int }, c:int_ptr, d:int)
+ 1204. f_hta(a:{ a:int, b:int }, b:{ a:int, b:int, c:int, d:int, e:int, f:int }, c:int_ptr, d:int)
+ 1205. f_ita(a:int, b:int, c:int, d:int, e:int)
+ 1206. f_jta(a:int, b:int, c:int, d:int, e:int, f:int, g:int)
+ 1207. f_kta(a:{ a:int, b:int }, b:{ a:int, b:int, c:int, d:int, e:int, f:int, g:int, h:int }, c:int_ptr, d:int)
+ 1208. f_lta(a:{ a:int, b:int }, b:{ a:int, b:int, c:int, d:int, e:int, f:int }, c:int_ptr, d:int)
+ 1209. f_mta(a:int, b:int, c:int, d:int, e:int)
+ 1210. f_nta(a:int, b:int, c:int, d:int, e:int, f:int, g:int)
+ 1211. f_ota(a:long_ptr, b:long_ptr, c:int, d:int, e:int)
+ 1212. f_pta(a:double_ptr, b:long_ptr, c:int, d:int, e:int)
+ 1213. f_qta(a:float_ptr, b:long_ptr, c:int, d:int, e:int)
+ 1214. f_rta(a:int_ptr, b:uint_ptr, c:int, d:int, e:int)
+ 1215. f_sta(a:short_ptr, b:ushort_ptr, c:int, d:int, e:int)
+ 1216. f_tta(a:byte_ptr, b:ubyte_ptr, c:int, d:int, e:int)
+ 1217. f_uta(a:long_ptr, b:double_ptr, c:int, d:int, e:int)
+ 1218. f_vta(a:double_ptr, b:double_ptr, c:int, d:int, e:int)
+ 1219. f_wta(a:float_ptr, b:double_ptr, c:int, d:int, e:int)
+ 1220. f_xta(a:int_ptr, b:double_ptr, c:int, d:int, e:int)
+ 1221. f_yta(a:short_ptr, b:double_ptr, c:int, d:int, e:int)
+ 1222. f_zta(a:byte_ptr, b:double_ptr, c:int, d:int, e:int)
+ 1223. f_aua(a:long_ptr, b:float_ptr, c:int, d:int, e:int)
+ 1224. f_bua(a:double_ptr, b:float_ptr, c:int, d:int, e:int)
+ 1225. f_cua(a:float_ptr, b:float_ptr, c:int, d:int, e:int)
+ 1226. f_dua(a:int_ptr, b:float_ptr, c:int, d:int, e:int)
+ 1227. f_eua(a:short_ptr, b:float_ptr, c:int, d:int, e:int)
+ 1228. f_fua(a:byte_ptr, b:float_ptr, c:int, d:int, e:int)
+ 1229. f_gua(a:long_ptr, b:uint_ptr, c:int, d:int, e:int)
+ 1230. f_hua(a:double_ptr, b:int_ptr, c:int, d:int, e:int)
+ 1231. f_iua(a:float_ptr, b:int_ptr, c:int, d:int, e:int)
+ 1232. f_jua(a:int_ptr, b:int_ptr, c:int, d:int, e:int)
+ 1233. f_kua(a:short_ptr, b:ushort_ptr, c:int, d:int, e:int)
+ 1234. f_lua(a:byte_ptr, b:ubyte_ptr, c:int, d:int, e:int)
+ 1235. f_mua(a:long_ptr, b:ushort_ptr, c:int, d:int, e:int)
+ 1236. f_nua(a:int, b:int, c:int) -> int
+ 1237. f_oua(a:double_ptr, b:short_ptr, c:int, d:int, e:int)
+ 1238. f_pua(a:float_ptr, b:short_ptr, c:int, d:int, e:int)
+ 1239. f_qua(a:int_ptr, b:ushort_ptr, c:int, d:int, e:int)
+ 1240. f_rua(a:short_ptr, b:ushort_ptr, c:int, d:int, e:int)
+ 1241. f_sua(a:byte_ptr, b:ubyte_ptr, c:int, d:int, e:int)
+ 1242. f_tua(a:long_ptr, b:ubyte_ptr, c:int, d:int, e:int)
+ 1243. f_uua(a:double_ptr, b:ubyte_ptr, c:int, d:int, e:int)
+ 1244. f_vua(a:float_ptr, b:ubyte_ptr, c:int, d:int, e:int)
+ 1245. f_wua(a:int_ptr, b:ubyte_ptr, c:int, d:int, e:int)
+ 1246. f_xua(a:short_ptr, b:ubyte_ptr, c:int, d:int, e:int)
+ 1247. f_yua(a:int, b:long, c:int) -> long
+ 1248. f_zua(a:byte_ptr, b:ubyte_ptr, c:int, d:int, e:int)
+ 1249. f_ava(a:int_ptr, b:int_ptr, c:int)
+ 1250. f_bva(a:int_ptr, b:int_ptr, c:int)
+ 1251. f_cva(a:int_ptr, b:int_ptr, c:int)
+ 1252. f_dva(a:int_ptr, b:int_ptr, c:int)
+ 1253. f_eva(a:int) -> int
+ 1254. f_fva(a:int_ptr, b:int, c:int) -> int
+ 1255. f_gva(a:int_ptr) -> int
+ 1256. f_hva(a:int, b:int) -> int
+ 1257. f_iva(a:int, b:int) -> int
+ 1258. f_jva(a:int) -> int
+ 1259. f_kva(a:int) -> int
+ 1260. f_lva(a:int) -> int
+ 1261. f_mva(a:int_ptr, b:int, c:int, d:int, e:int, f:int) -> int
+ 1262. f_nva(a:int_ptr) -> int
+ 1263. f_ova(a:int)
+ 1264. f_pva(a:int, b:int_ptr) -> int
+ 1265. f_qva(a:int_ptr) -> int
+ 1266. f_rva(a:int_ptr, b:int, c:int, d:int) -> int
+ 1267. f_sva(a:int_ptr, b:int, c:int, d:int_ptr) -> int
+ 1268. f_tva(a:int_ptr, b:int, c:int_ptr, d:ubyte_ptr) -> int
+ 1269. f_uva(a:int_ptr, b:int, c:int, d:int) -> int
+ 1270. f_vva(a:int, b:{ a:int, b:int }, c:int, d:int) -> int
+ 1271. f_wva(a:int, b:{ a:int, b:int }, c:int, d:int) -> int
+ 1272. f_xva(a:int_ptr, b:int, c:int, d:int) -> int
+ 1273. f_yva(a:int_ptr, b:int, c:int, d:int) -> int
+ 1274. f_zva(a:int_ptr, b:int, c:int, d:ubyte_ptr) -> int
+ 1275. f_awa(a:int_ptr, b:int, c:int, d:{ a:ubyte, b:ubyte }) -> int
+ 1276. f_bwa(a:int_ptr, b:int, c:int, d:int) -> int
+ 1277. f_cwa(a:int_ptr, b:int, c:int, d:int_ptr) -> int
+ 1278. f_dwa(a:int, b:int, c:int, d:{ a:ubyte, b:ubyte }) -> int
+ 1279. f_ewa(a:int_ptr, b:int_ptr, c:int_ptr, d:int) -> int
+ 1280. f_fwa(a:int, b:{ a:int, b:int }, c:int, d:int) -> int
+ 1281. f_gwa(a:int, b:{ a:int, b:int }, c:int, d:int) -> int
+ 1282. f_hwa(a:int, b:int, c:int, d:{ a:ubyte, b:ubyte }) -> int
+ 1283. f_iwa(a:int_ptr, b:int_ptr, c:int_ptr, d:int) -> int
+ 1284. f_jwa(a:int_ptr, b:int, c:{ a:ushort, b:ushort }, d:int) -> int
+ 1285. f_kwa(a:int, b:{ a:int, b:int }, c:int, d:int) -> int
+ 1286. f_lwa(a:int_ptr, b:int, c:{ a:ubyte, b:ubyte }, d:{ a:ubyte, b:ubyte }) -> int
+ 1287. f_mwa(a:int_ptr, b:int_ptr, c:int, d:{ a:ubyte, b:ubyte }) -> int
+ 1288. f_nwa(a:int, b:int, c:int, d:int) -> int
+ 1289. f_owa(a:int, b:{ a:int, b:int }, c:int_ptr, d:int) -> int
+ 1290. f_pwa(a:int_ptr) -> int
+ 1291. f_qwa(a:int) -> int
+ 1292. f_rwa(a:int, b:int) -> int
+ 1293. f_swa(a:int) -> int
+ 1294. f_twa(a:int_ptr, b:int, c:int_ptr, d:int, e:int, f:long_ptr) -> int
+ 1295. f_uwa(a:int_ptr) -> int
+ 1296. f_vwa(a:int_ptr)
+ 1297. f_wwa(a:int) -> int
+ 1298. f_xwa(a:int_ptr) -> int
+ 1299. f_ywa(a:int_ptr) -> int
+ 1300. f_zwa(a:int) -> int
+ 1301. f_axa(a:int_ptr) -> int
+ 1302. f_bxa(a:int_ptr) -> int
+ 1303. f_cxa(a:int)
+ 1304. f_dxa(a:int_ptr) -> int
+ 1305. f_exa(a:int, b:int) -> int
+ 1306. f_fxa(a:int, b:int) -> int
+ 1307. f_gxa(a:int, b:int) -> int
+ 1308. f_hxa(a:int, b:int) -> int
+ 1309. f_ixa(a:{ a:int, b:int, c:byte, d:byte, e:int, f:int }, b:int) -> int
+ 1310. f_jxa(a:int, b:int) -> int
+ 1311. f_kxa(a:int, b:int) -> int
+ 1312. f_lxa(a:int_ptr) -> int
+ 1313. f_mxa(a:int) -> int
+ 1314. f_nxa(a:int_ptr) -> int
+ 1315. f_oxa(a:int_ptr) -> int
+ 1316. f_pxa(a:int)
+ 1317. f_qxa(a:int_ptr) -> int
+ 1318. f_rxa(a:int_ptr) -> int
+ 1319. f_sxa(a:int_ptr) -> int
+ 1320. f_txa(a:int_ptr) -> int
+ 1321. f_uxa(a:int_ptr) -> int
+ 1322. f_vxa(a:int_ptr, b:int) -> int
+ 1323. f_wxa(a:int_ptr) -> int
+ 1324. f_xxa(a:int_ptr, b:int_ptr) -> int
+ 1325. f_yxa(a:int_ptr) -> int
+ 1326. f_zxa(a:int, b:int, c:int, d:int, e:int) -> int
+ 1327. f_aya(a:int, b:int) -> int
+ 1328. f_bya(a:int) -> int
+ 1329. f_cya(a:int, b:int, c:int, d:int)
+ 1330. f_dya(a:int, b:int, c:int, d:int)
+ 1331. f_eya(a:int, b:int, c:int, d:int)
+ 1332. f_fya(a:int, b:int, c:int, d:int)
+ 1333. f_gya(a:int, b:int, c:int, d:int)
+ 1334. f_hya(a:int_ptr, b:int, c:int, d:int_ptr, e:int_ptr, f:int) -> int
+ 1335. f_iya(a:int_ptr) -> int
+ 1336. f_jya(a:int)
+ 1337. f_kya(a:int_ptr) -> int
+ 1338. I(a:int, b:int) -> int
+ 1339. f_mya(a:int_ptr) -> int
+ 1340. f_nya(a:int, b:int) -> int
+ 1341. f_oya(a:int) -> int
+ 1342. f_pya(a:int, b:long_ptr, c:int, d:int, e:int, f:int) -> int
+ 1343. f_qya(a:int_ptr)
+ 1344. f_rya(a:int_ptr) -> int
+ 1345. f_sya(a:int_ptr, b:int) -> int
+ 1346. f_tya(a:int) -> int
+ 1347. f_uya(a:int_ptr) -> int
+ 1348. f_vya(a:int_ptr) -> int
+ 1349. f_wya(a:int_ptr, b:int) -> int
+ 1350. f_xya(a:int) -> int
+ 1351. f_yya(a:int_ptr)
+ 1352. f_zya(a:int) -> int
+ 1353. f_aza(a:int_ptr) -> int
+ 1354. f_bza(a:int_ptr)
+ 1355. f_cza(a:int_ptr) -> int
+ 1356. J(a:int, b:int, c:int, d:int, e:int) -> int
+ 1357. f_eza(a:int_ptr, b:int, c:long, d:int) -> int
+ 1358. f_fza(a:int) -> int
+ 1359. f_gza(a:int, b:int) -> int
+ 1360. f_hza(a:int) -> int
+ 1361. f_iza(a:int_ptr) -> int
+ 1362. f_jza(a:int_ptr) -> int
+ 1363. f_kza(a:int_ptr, b:int) -> int
+ 1364. f_lza(a:int_ptr) -> int
+ 1365. f_mza(a:int, b:int) -> int
+ 1366. f_nza(a:int) -> int
+ 1367. f_oza(a:int_ptr) -> int
+ 1368. f_pza(a:int_ptr, b:int) -> int
+ 1369. f_qza(a:int_ptr) -> int
+ 1370. f_rza(a:int, b:int) -> int
+ 1371. f_sza(a:int_ptr) -> int
+ 1372. f_tza(a:int_ptr) -> int
+ 1373. f_uza(a:int_ptr, b:long, c:int) -> long
+ 1374. f_vza(a:int_ptr, b:int, c:int) -> int
+ 1375. f_wza(a:int_ptr, b:int, c:int) -> int
+ 1376. f_xza(a:int_ptr, b:{ a:ubyte, b:ubyte, c:ubyte, d:ubyte, e:ubyte }, c:int) -> int
+ 1377. f_yza(a:int_ptr) -> int
+ 1378. f_zza(a:int_ptr, b:int) -> int
+ 1379. f_aab(a:int_ptr) -> int
+ 1380. f_bab(a:int_ptr) -> int
+ 1381. f_cab(a:int, b:int_ptr, c:int, d:int_ptr, e:int_ptr) -> int
+ 1382. f_dab(a:int, b:int) -> int
+ 1383. f_eab(a:int_ptr, b:int, c:long, d:int) -> int
+ 1384. f_fab(a:int) -> int
+ 1385. f_gab(a:int, b:int) -> int
+ 1386. f_hab(a:int) -> int
+ 1387. f_iab(a:int) -> int
+ 1388. F(a:double) -> int
+ 1389. f_kab(a:int_ptr, b:int_ptr, c:int_ptr) -> int
+ 1390. f_lab(a:int_ptr, b:int_ptr, c:{ a:ubyte, b:long }) -> int
+ 1391. f_mab(a:int_ptr, b:int_ptr, c:int_ptr) -> int
+ 1392. f_nab(a:int_ptr, b:int_ptr, c:{ a:ubyte, b:long }) -> int
+ 1393. f_oab(a:int, b:int_ptr, c:{ a:ubyte, b:long }) -> int
+ 1394. f_pab(a:int, b:int_ptr, c:long_ptr) -> int
+ 1395. f_qab(a:int, b:int, c:long_ptr) -> int
+ 1396. f_rab(a:int, b:int_ptr, c:{ a:ubyte, b:long }) -> int
+ 1397. f_sab(a:int, b:int_ptr, c:{ a:ubyte, b:long }) -> int
+ 1398. f_tab(a:int_ptr, b:int_ptr, c:{ a:ubyte, b:long }) -> int
+ 1399. f_uab(a:int, b:int_ptr, c:{ a:ubyte, b:long }) -> int
+ 1400. f_vab(a:{ a:ubyte, b:int }, b:int_ptr, c:{ a:ubyte, b:long }) -> int
+ 1401. f_wab(a:int, b:int, c:int) -> int
+ 1402. f_xab(a:int, b:int_ptr, c:int) -> int
+ 1403. f_yab(a:int_ptr, b:int_ptr, c:long_ptr) -> int
+ 1404. f_zab(a:int, b:int_ptr, c:{ a:ubyte, b:long }) -> int
+ 1405. f_abb(a:int_ptr, b:int_ptr, c:long_ptr) -> int
+ 1406. f_bbb(a:int_ptr, b:int_ptr, c:int) -> int
+ 1407. f_cbb(a:int_ptr, b:int, c:long_ptr) -> int
+ 1408. f_dbb(a:int, b:int, c:int) -> int
+ 1409. f_ebb(a:int, b:int_ptr, c:long_ptr) -> int
+ 1410. f_fbb(a:int_ptr, b:int_ptr, c:int) -> int
+ 1411. f_gbb(a:int_ptr, b:int_ptr, c:ubyte_ptr) -> int
+ 1412. f_hbb(a:int_ptr, b:int, c:int_ptr) -> int
+ 1413. f_ibb(a:int_ptr, b:int, c:int) -> int
+ 1414. f_jbb(a:int_ptr, b:int, c:long_ptr) -> int
+ 1415. f_kbb(a:int_ptr, b:int, c:int) -> int
+ 1416. f_lbb(a:int, b:int, c:int) -> int
+ 1417. f_mbb(a:int_ptr, b:int_ptr, c:int) -> int
+ 1418. f_nbb(a:int_ptr, b:int_ptr, c:int_ptr) -> int
+ 1419. f_obb(a:int_ptr, b:int_ptr, c:{ a:ubyte, b:long }) -> int
+ 1420. f_pbb(a:int, b:int_ptr, c:long_ptr) -> int
+ 1421. f_qbb(a:int_ptr, b:int, c:int) -> int
+ 1422. f_rbb(a:int_ptr, b:int_ptr, c:int) -> int
+ 1423. f_sbb(a:int_ptr, b:int, c:{ a:int, b:long }) -> int
+ 1424. f_tbb(a:int_ptr, b:int, c:int) -> int
+ 1425. H(a:int, b:int) -> int
+ 1426. f_vbb(a:int_ptr, b:int, c:ubyte_ptr) -> int
+ 1427. f_wbb(a:int_ptr, b:int, c:int) -> int
+ 1428. f_xbb(a:int_ptr, b:int, c:ubyte_ptr) -> int
+ 1429. f_ybb(a:int_ptr, b:int, c:int) -> int
+ 1430. f_zbb(a:double_ptr, b:int)
+ 1431. f_acb(a:int, b:double, c:int, d:int, e:int, f:{ a:byte, b:byte }) -> int
+ 1432. f_bcb(a:int, b:int_ptr, c:int) -> int
+ 1433. f_ccb(a:int, b:int, c:int) -> int
+ 1434. f_dcb(a:int_ptr, b:int_ptr) -> int
+ 1435. f_ecb(a:int, b:int_ptr, c:int) -> int
+ 1436. f_fcb(a:int, b:{ a:int, b:int }, c:int) -> int
+ 1437. f_gcb(a:int_ptr, b:long, c:int) -> long
+ 1438. f_hcb(a:int_ptr) -> int
+ 1439. f_icb(a:int, b:{ a:int, b:int, c:int, d:int }, c:int, d:int)
+ 1440. f_jcb(a:int, b:{ a:int, b:int, c:int, d:int, e:int, f:int, g:int, h:int }, c:int, d:int)
+ 1441. f_kcb(a:int, b:int, c:int, d:int)
+ 1442. f_lcb(a:int, b:int_ptr, c:int) -> int
+ 1443. f_mcb(a:int, b:int, c:int, d:int)
+ 1444. f_ncb(a:int, b:int, c:int, d:int)
+ 1445. f_ocb(a:int, b:int, c:int, d:int)
+ 1446. f_pcb(a:int, b:int, c:int, d:int)
+ 1447. f_qcb(a:int, b:int, c:int, d:int)
+ 1448. f_rcb(a:int_ptr, b:int_ptr, c:long_ptr) -> int
+ 1449. f_scb(a:int, b:int, c:long, d:int_ptr, e:int, f:int, g:int) -> int
+ 1450. f_tcb(a:int, b:int, c:int, d:int)
+ 1451. f_ucb(a:int, b:int_ptr, c:long, d:int, e:int, f:int, g:int) -> int
+ 1452. f_vcb(a:int_ptr, b:int, c:int, d:int)
+ 1453. f_wcb(a:int_ptr, b:int, c:int, d:{ a:int, b:int, c:int })
+ 1454. f_xcb(a:int_ptr, b:int, c:int, d:int)
+ 1455. f_ycb(a:int_ptr, b:int, c:int) -> int
+ 1456. f_zcb(a:int_ptr, b:int, c:int, d:int)
+ 1457. f_adb(a:int_ptr, b:int_ptr, c:long, d:int_ptr, e:int, f:int, g:int) -> int
+ 1458. f_bdb(a:int_ptr, b:int, c:int, d:int)
+ 1459. f_cdb(a:{ a:int, b:int }, b:int, c:int, d:int)
+ 1460. f_ddb(a:int_ptr, b:int, c:{ a:int, b:int }, d:int)
+ 1461. f_edb(a:int, b:int_ptr, c:long, d:int, e:int, f:int, g:float_ptr) -> int
+ 1462. f_fdb(a:int_ptr, b:int, c:{ a:int, b:int }, d:int)
+ 1463. f_gdb(a:int_ptr, b:int, c:int, d:int)
+ 1464. f_hdb(a:int_ptr, b:int, c:int, d:int)
+ 1465. f_idb(a:{ a:int, b:int, c:int, d:int, e:int, f:int, g:int }, b:int, c:int, d:int)
+ 1466. f_jdb(a:{ a:int, b:int, c:int, d:int, e:int, f:int, g:int }, b:int, c:int, d:int)
+ 1467. f_kdb(a:{ a:int, b:int, c:int, d:int, e:int, f:int, g:int }, b:int, c:int, d:int)
+ 1468. f_ldb(a:int_ptr, b:int, c:int, d:int)
+ 1469. f_mdb(a:int_ptr, b:int, c:int, d:int)
+ 1470. f_ndb(a:int_ptr, b:int, c:int, d:int)
+ 1471. f_odb(a:int_ptr, b:int, c:int, d:int)
+ 1472. f_pdb(a:int, b:int_ptr, c:long, d:int_ptr, e:int, f:int, g:float_ptr) -> int
+ 1473. f_qdb(a:int_ptr, b:int, c:int, d:{ a:int, b:int })
+ 1474. f_rdb(a:int, b:int, c:int, d:int)
+ 1475. f_sdb(a:int, b:int, c:int, d:int)
+ 1476. f_tdb(a:int, b:int_ptr, c:int) -> int
+ 1477. f_udb(a:int, b:int, c:long, d:int, e:int, f:int, g:float_ptr) -> int
+ 1478. f_vdb(a:int_ptr, b:int, c:int, d:int)
+ 1479. f_wdb(a:int_ptr, b:{ a:int, b:int }, c:{ a:int, b:int }, d:{ a:int, b:int, c:int, d:int, e:int, f:int, g:int, h:int })
+ 1480. f_xdb(a:int, b:{ a:int, b:int, c:int, d:int, e:int, f:int, g:int, h:int }, c:long, d:int, e:int, f:int, g:float_ptr) -> int
+ 1481. f_ydb(a:int_ptr, b:int, c:{ a:int, b:int }, d:{ a:int, b:int, c:int, d:int, e:int, f:int, g:int, h:int })
+ 1482. f_zdb()
+ 1483. f_aeb()
+ 1484. f_beb()
+ 1485. f_ceb()
+ 1486. f_deb(a:int, b:int_ptr, c:ubyte_ptr) -> int
+ 1487. f_eeb()
+ 1488. f_feb()
+ 1489. f_geb()
+ 1490. f_heb()
+ 1491. f_ieb()
+ 1492. f_jeb()
+ 1493. f_keb()
+ 1494. f_leb()
+ 1495. f_meb()
+ 1496. f_neb()
+ 1497. f_oeb(a:int_ptr, b:int_ptr, c:int) -> int
+ 1498. f_peb()
+ 1499. f_qeb()
+ 1500. f_reb()
+ 1501. f_seb()
+ 1502. f_teb(a:int, b:{ a:float, b:float, c:float, d:float }, c:int, d:int)
+ 1503. f_ueb(a:int, b:{ a:float, b:float, c:float, d:float, e:float, f:float, g:float, h:float }, c:int, d:int)
+ 1504. f_veb(a:int, b:int, c:int, d:int)
+ 1505. f_web(a:int, b:int, c:int, d:int)
+ 1506. f_xeb(a:int, b:int, c:int, d:int)
+ 1507. f_yeb(a:int, b:int, c:int, d:int)
+ 1508. f_zeb(a:int, b:int, c:int, d:int)
+ 1509. f_afb(a:int, b:int, c:int, d:int)
+ 1510. f_bfb(a:int, b:int, c:long, d:int_ptr, e:int, f:int, g:int) -> int
+ 1511. f_cfb(a:int, b:int, c:int, d:int)
+ 1512. f_dfb(a:int, b:int_ptr, c:long, d:int, e:int, f:int, g:int) -> int
+ 1513. f_efb(a:int_ptr, b:int, c:int, d:int)
+ 1514. f_ffb(a:int_ptr, b:int, c:int, d:int)
+ 1515. f_gfb(a:int_ptr, b:int, c:int, d:int)
+ 1516. f_hfb(a:int_ptr, b:int_ptr, c:ubyte_ptr) -> int
+ 1517. f_ifb(a:int_ptr, b:int, c:int, d:int)
+ 1518. f_jfb(a:int_ptr, b:int_ptr, c:long, d:int_ptr, e:int, f:int, g:int) -> int
+ 1519. f_kfb(a:int_ptr, b:int, c:int, d:int)
+ 1520. f_lfb(a:int, b:int, c:int, d:int)
+ 1521. f_mfb(a:int_ptr, b:int, c:{ a:float, b:float }, d:int)
+ 1522. f_nfb(a:int, b:int_ptr, c:long, d:int, e:int, f:int, g:float_ptr) -> int
+ 1523. f_ofb(a:int_ptr, b:int, c:{ a:float, b:float }, d:int)
+ 1524. f_pfb(a:int_ptr, b:int, c:int, d:int)
+ 1525. f_qfb(a:int_ptr, b:int, c:int, d:int)
+ 1526. f_rfb(a:int, b:int, c:int, d:int)
+ 1527. f_sfb(a:int_ptr, b:int_ptr, c:long_ptr) -> int
+ 1528. f_tfb(a:int, b:int, c:int, d:int)
+ 1529. f_ufb(a:int, b:int, c:int, d:int)
+ 1530. f_vfb(a:int_ptr, b:int, c:int, d:int)
+ 1531. f_wfb(a:int_ptr, b:int, c:int, d:int)
+ 1532. f_xfb(a:int, b:int, c:int, d:{ a:float, b:float })
+ 1533. f_yfb(a:int, b:int, c:int, d:{ a:float, b:float })
+ 1534. f_zfb(a:int, b:int_ptr, c:long, d:int_ptr, e:int, f:int, g:float_ptr) -> int
+ 1535. f_agb(a:int_ptr, b:int, c:int, d:{ a:float, b:float })
+ 1536. f_bgb(a:int, b:int, c:int, d:int)
+ 1537. f_cgb(a:int_ptr, b:int_ptr, c:int_ptr) -> int
+ 1538. f_dgb(a:int, b:int, c:int, d:int)
+ 1539. f_egb(a:int, b:int, c:long, d:int, e:int, f:int, g:float_ptr) -> int
+ 1540. f_fgb(a:int_ptr, b:int, c:int, d:int)
+ 1541. f_ggb(a:int, b:int, c:{ a:float, b:float }, d:{ a:float, b:float, c:float, d:float, e:float, f:float, g:float, h:float })
+ 1542. f_hgb(a:int, b:{ a:float, b:float, c:float, d:float, e:float, f:float, g:float, h:float }, c:long, d:int, e:int, f:int, g:float_ptr) -> int
+ 1543. f_igb(a:int_ptr, b:int, c:{ a:float, b:float }, d:{ a:float, b:float, c:float, d:float, e:float, f:float, g:float, h:float })
+ 1544. f_jgb()
+ 1545. f_kgb()
+ 1546. f_lgb()
+ 1547. f_mgb(a:int_ptr, b:int_ptr, c:int_ptr) -> int
+ 1548. f_ngb()
+ 1549. f_ogb()
+ 1550. f_pgb()
+ 1551. f_qgb()
+ 1552. f_rgb()
+ 1553. f_sgb()
+ 1554. f_tgb()
+ 1555. f_ugb()
+ 1556. f_vgb()
+ 1557. f_wgb()
+ 1558. f_xgb(a:int_ptr, b:int_ptr, c:int_ptr) -> int
+ 1559. f_ygb()
+ 1560. f_zgb()
+ 1561. f_ahb()
+ 1562. f_bhb()
+ 1563. f_chb()
+ 1564. f_dhb(a:int, b:{ a:double, b:double, c:double, d:double }, c:int, d:int)
+ 1565. f_ehb(a:int, b:{ a:double, b:double, c:double, d:double, e:double, f:double, g:double, h:double }, c:int, d:int)
+ 1566. f_fhb(a:int, b:int, c:int, d:int)
+ 1567. f_ghb(a:int, b:int, c:int, d:int)
+ 1568. f_hhb(a:int, b:int, c:int, d:int)
+ 1569. f_ihb(a:int, b:int, c:int, d:int)
+ 1570. f_jhb(a:int, b:int, c:int, d:int)
+ 1571. f_khb(a:int, b:int, c:int, d:int)
+ 1572. f_lhb(a:int, b:int, c:long, d:int_ptr, e:int, f:int, g:int) -> int
+ 1573. f_mhb(a:int, b:int, c:int, d:int)
+ 1574. f_nhb(a:int_ptr, b:int, c:{ a:long, b:long }, d:int)
+ 1575. f_ohb(a:int, b:int_ptr, c:long, d:int, e:int, f:int, g:int) -> int
+ 1576. f_phb(a:int_ptr, b:int, c:{ a:long, b:long, c:long, d:long }, d:int)
+ 1577. f_qhb(a:int, b:{ a:long, b:long }, c:int, d:int)
+ 1578. f_rhb(a:int, b:{ a:long, b:long }, c:int, d:int)
+ 1579. f_shb(a:int, b:int, c:int) -> int
+ 1580. f_thb(a:int, b:{ a:long, b:long }, c:int, d:int)
+ 1581. f_uhb(a:int, b:{ a:long, b:long }, c:int, d:int)
+ 1582. f_vhb(a:int_ptr, b:int_ptr, c:long, d:int_ptr, e:int, f:int, g:int) -> int
+ 1583. f_whb(a:int, b:{ a:long, b:long }, c:int, d:int)
+ 1584. f_xhb(a:int, b:int, c:int, d:int)
+ 1585. f_yhb(a:int_ptr, b:int, c:{ a:double, b:double }, d:int)
+ 1586. f_zhb(a:int, b:int_ptr, c:long, d:int, e:int, f:int, g:double_ptr) -> int
+ 1587. f_aib(a:int_ptr, b:int, c:{ a:double, b:double }, d:int)
+ 1588. f_bib(a:int_ptr, b:int, c:int, d:int)
+ 1589. f_cib(a:int_ptr, b:int, c:int, d:int)
+ 1590. f_dib(a:int_ptr, b:int_ptr, c:int) -> int
+ 1591. f_eib(a:int, b:int, c:int, d:int)
+ 1592. f_fib(a:int, b:int, c:int, d:int)
+ 1593. f_gib(a:int, b:int, c:int, d:int)
+ 1594. f_hib(a:int_ptr, b:int, c:int, d:int)
+ 1595. f_iib(a:int_ptr, b:int, c:int, d:int)
+ 1596. f_jib(a:int, b:int, c:int, d:{ a:double, b:double })
+ 1597. f_kib(a:int, b:int, c:int, d:{ a:double, b:double })
+ 1598. f_lib(a:int, b:int_ptr, c:long, d:int_ptr, e:int, f:int, g:double_ptr) -> int
+ 1599. f_mib(a:int_ptr, b:int, c:int, d:{ a:double, b:double })
+ 1600. f_nib(a:int, b:int, c:int, d:int)
+ 1601. f_oib(a:int_ptr, b:int, c:int) -> int
+ 1602. f_pib(a:int, b:int, c:long, d:int, e:int, f:int, g:double_ptr) -> int
+ 1603. f_qib(a:int, b:int, c:int, d:int)
+ 1604. f_rib(a:int, b:int, c:long, d:int, e:int, f:int, g:double_ptr) -> int
+ 1605. f_sib(a:int_ptr, b:int, c:int, d:int)
+ 1606. f_tib(a:int_ptr, b:int, c:{ a:double, b:double }, d:{ a:double, b:double, c:double, d:double, e:double, f:double, g:double, h:double })
+ 1607. f_uib(a:int, b:{ a:double, b:double, c:double, d:double, e:double, f:double, g:double, h:double }, c:long, d:int, e:int, f:int, g:double_ptr) -> int
+ 1608. f_vib(a:int_ptr, b:int, c:{ a:double, b:double }, d:{ a:double, b:double, c:double, d:double, e:double, f:double, g:double, h:double })
+ 1609. f_wib()
+ 1610. f_xib()
+ 1611. f_yib(a:int_ptr, b:int_ptr, c:int_ptr) -> int
+ 1612. f_zib()
+ 1613. f_ajb()
+ 1614. f_bjb()
+ 1615. f_cjb()
+ 1616. f_djb()
+ 1617. f_ejb()
+ 1618. f_fjb()
+ 1619. f_gjb()
+ 1620. f_hjb()
+ 1621. f_ijb()
+ 1622. f_jjb(a:int, b:int, c:int) -> int
+ 1623. f_kjb()
+ 1624. f_ljb()
+ 1625. f_mjb()
+ 1626. f_njb()
+ 1627. f_ojb()
+ 1628. f_pjb()
+ 1629. f_qjb(a:int_ptr, b:int, c:long, d:int, e:int, f:int, g:int) -> int
+ 1630. f_rjb(a:int, b:int, c:int, d:int)
+ 1631. f_sjb(a:int_ptr, b:int, c:int) -> int
+ 1632. f_tjb(a:byte_ptr, b:int) -> int
+ 1633. f_ujb(a:int, b:int, c:{ a:int, b:long }) -> int
+ 1634. f_vjb(a:int_ptr) -> int
+ 1635. f_wjb(a:int, b:int, c:{ a:int, b:long }) -> int
+ 1636. f_xjb(a:double_ptr, b:int, c:double, d:int)
+ 1637. f_yjb(a:int, b:int, c:double, d:int)
+ 1638. f_zjb(a:int, b:int, c:int, d:int, e:int)
+ 1639. f_akb(a:int, b:int, c:int, d:int, e:int)
+ 1640. f_bkb(a:int, b:int, c:int, d:int)
+ 1641. f_ckb(a:float_ptr, b:float_ptr, c:float_ptr)
+ 1642. f_dkb(a:float_ptr, b:int, c:float, d:int)
+ 1643. f_ekb(a:int, b:int_ptr, c:int) -> int
+ 1644. f_fkb(a:int, b:int, c:float, d:int)
+ 1645. f_gkb(a:int, b:int, c:int, d:int)
+ 1646. f_hkb(a:int, b:int, c:int, d:int)
+ 1647. f_ikb(a:int, b:int, c:int) -> float
+ 1648. f_jkb(a:double) -> double
+ 1649. f_kkb(a:double) -> double
+ 1650. f_lkb(a:double) -> double
+ 1651. f_mkb(a:double) -> double
+ 1652. f_nkb(a:int_ptr, b:int, c:{ a:long, b:long }) -> int
+ 1653. f_okb(a:double) -> double
+ 1654. f_pkb(a:double) -> double
+ 1655. f_qkb(a:double) -> double
+ 1656. f_rkb(a:double) -> double
+ 1657. f_skb(a:int_ptr, b:int, c:int) -> int
+ 1658. f_tkb(a:{ a:int, b:int, c:int, d:int, e:int }, b:int_ptr)
+ 1659. f_ukb(a:int, b:int, c:{ a:long, b:long }) -> int
+ 1660. f_vkb(a:long_ptr, b:long_ptr@1, c:long_ptr@1, d:int, e:long_ptr@1, f:int)
+ 1661. f_wkb(a:long_ptr, b:long_ptr@1, c:long_ptr@1, d:int, e:long_ptr@1, f:int)
+ 1662. f_xkb(a:int_ptr, b:int, c:int_ptr, d:int_ptr, e:int, f:int) -> int
+ 1663. f_ykb(a:{ a:byte, b:byte, c:byte, d:byte }, b:{ a:ubyte, b:ubyte, c:ubyte, d:ubyte }, c:{ a:ubyte, b:ubyte, c:ubyte, d:ubyte }, d:{ a:ubyte, b:ubyte, c:ubyte, d:ubyte }, e:int)
+ 1664. f_zkb(a:{ a:byte, b:byte, c:byte, d:byte }, b:{ a:ubyte, b:ubyte, c:ubyte, d:ubyte }, c:{ a:ubyte, b:ubyte, c:ubyte, d:ubyte }, d:{ a:ubyte, b:ubyte, c:ubyte, d:ubyte }, e:int)
+ 1665. f_alb(a:int_ptr, b:{ a:ubyte, b:ubyte, c:ubyte, d:ubyte }, c:{ a:ubyte, b:ubyte, c:ubyte, d:ubyte }, d:{ a:ubyte, b:ubyte, c:ubyte, d:ubyte }, e:int)
+ 1666. f_blb(a:{ a:byte, b:byte, c:byte, d:byte }, b:{ a:ubyte, b:ubyte, c:ubyte, d:ubyte }, c:{ a:ubyte, b:ubyte, c:ubyte, d:ubyte }, d:{ a:ubyte, b:ubyte, c:ubyte, d:ubyte }, e:{ a:ubyte, b:ubyte, c:ubyte, d:ubyte })
+ 1667. f_clb(a:{ a:byte, b:byte, c:byte, d:byte }, b:int, c:int, d:{ a:ubyte, b:ubyte, c:ubyte, d:ubyte }, e:{ a:ubyte, b:ubyte, c:ubyte, d:ubyte })
+ 1668. f_dlb(a:int, b:int_ptr, c:{ a:long, b:long }) -> int
+ 1669. f_elb(a:{ a:byte, b:byte, c:byte, d:byte }, b:int, c:{ a:ubyte, b:ubyte, c:ubyte, d:ubyte }, d:{ a:ubyte, b:ubyte, c:ubyte, d:ubyte }, e:int)
+ 1670. f_flb(a:{ a:byte, b:byte, c:byte, d:byte }, b:{ a:ubyte, b:ubyte, c:ubyte, d:ubyte }, c:int, d:{ a:ubyte, b:ubyte, c:ubyte, d:ubyte }, e:int)
+ 1671. f_glb(a:{ a:byte, b:byte, c:byte, d:byte }, b:{ a:ubyte, b:ubyte, c:ubyte, d:ubyte }, c:{ a:ubyte, b:ubyte, c:ubyte, d:ubyte }, d:int, e:int)
+ 1672. f_hlb(a:{ a:byte, b:byte, c:byte, d:byte }, b:{ a:ubyte, b:ubyte, c:ubyte, d:ubyte }, c:int, d:{ a:ubyte, b:ubyte, c:ubyte, d:ubyte }, e:{ a:ubyte, b:ubyte, c:ubyte, d:ubyte })
+ 1673. f_ilb(a:int_ptr, b:int, c:int_ptr, d:int, e:int)
+ 1674. f_jlb(a:int_ptr, b:int, c:int, d:int, e:int_ptr)
+ 1675. f_klb(a:int_ptr, b:int, c:int, d:int_ptr, e:int)
+ 1676. f_llb(a:int_ptr, b:int_ptr, c:int, d:int, e:int)
+ 1677. f_mlb(a:int_ptr@1, b:int, c:int, d:int, e:int)
+ 1678. f_nlb(a:int_ptr) -> int
+ 1679. f_olb(a:int_ptr, b:int_ptr, c:int_ptr, d:int_ptr) -> int
+ 1680. f_plb(a:int_ptr) -> int
+ 1681. f_qlb(a:short_ptr, b:int)
+ 1682. f_rlb(a:short_ptr, b:short_ptr)
+ 1683. f_slb(a:int, b:int, c:int)
+ 1684. f_tlb(a:int, b:int, c:int)
+ 1685. f_ulb(a:int, b:int, c:int)
+ 1686. f_vlb(a:int, b:int, c:int, d:int, e:int)
+ 1687. f_wlb(a:int, b:int, c:int, d:int, e:int)
+ 1688. f_xlb(a:ubyte_ptr, b:int, c:int, d:int, e:int, f:int)
+ 1689. f_ylb(a:int, b:int, c:int, d:int, e:int, f:int)
+ 1690. f_zlb(a:int, b:int, c:int, d:int, e:int)
+ 1691. f_amb(a:int, b:int, c:int, d:int, e:int)
+ 1692. f_bmb(a:int_ptr, b:int_ptr, c:int) -> int
+ 1693. f_cmb(a:ubyte_ptr, b:int, c:int, d:int, e:int, f:int)
+ 1694. f_dmb(a:int, b:int, c:int, d:int, e:int, f:int)
+ 1695. f_emb(a:int, b:int, c:int)
+ 1696. f_fmb(a:int, b:int, c:int)
+ 1697. f_gmb(a:int, b:int, c:int, d:int, e:int, f:int, g:int)
+ 1698. f_hmb(a:int, b:int, c:int, d:int, e:int, f:int, g:ubyte_ptr)
+ 1699. f_imb(a:int, b:int, c:int, d:int, e:int, f:int, g:int)
+ 1700. f_jmb(a:int, b:int, c:int, d:int, e:int, f:int, g:ubyte_ptr)
+ 1701. f_kmb(a:int, b:int, c:int, d:int, e:int, f:int, g:int)
+ 1702. f_lmb(a:int, b:int, c:int, d:int, e:int, f:int, g:int)
+ 1703. f_mmb(a:int_ptr, b:int, c:long_ptr) -> int
+ 1704. f_nmb(a:int, b:int, c:int, d:ubyte_ptr, e:int, f:int, g:int)
+ 1705. f_omb(a:int, b:int, c:int, d:ubyte_ptr, e:int, f:int, g:int)
+ 1706. f_pmb(a:{ a:byte, b:byte, c:byte, d:byte, e:byte, f:byte, g:byte, h:byte }, b:int, c:{ a:ubyte, b:ubyte, c:ubyte, d:ubyte, e:ubyte, f:ubyte, g:ubyte, h:ubyte, i:ubyte, j:ubyte }, d:int, e:int, f:int, g:int)
+ 1707. f_qmb(a:{ a:byte, b:byte, c:byte, d:byte, e:byte, f:byte, g:byte, h:byte }, b:int, c:{ a:ubyte, b:ubyte, c:ubyte, d:ubyte, e:ubyte, f:ubyte, g:ubyte, h:ubyte, i:ubyte, j:ubyte, k:ubyte }, d:int, e:int, f:int, g:int)
+ 1708. f_rmb(a:{ a:byte, b:byte, c:byte, d:byte, e:byte, f:byte, g:byte, h:byte }, b:int, c:{ a:ubyte, b:ubyte, c:ubyte, d:ubyte, e:ubyte, f:ubyte, g:ubyte, h:ubyte }, d:int, e:int, f:ubyte_ptr, g:int)
+ 1709. f_smb(a:{ a:byte, b:byte, c:byte, d:byte, e:byte, f:byte, g:byte, h:byte }, b:int, c:{ a:ubyte, b:ubyte, c:ubyte, d:ubyte, e:ubyte, f:ubyte, g:ubyte, h:ubyte, i:ubyte, j:ubyte, k:ubyte, l:ubyte, m:ubyte, n:ubyte, o:ubyte, p:ubyte, q:ubyte, r:ubyte, s:ubyte, t:ubyte, u:ubyte, v:ubyte, w:ubyte, x:ubyte, y:ubyte, z:ubyte, aa:ubyte, ba:ubyte, ca:ubyte, da:ubyte, ea:ubyte, fa:ubyte }, d:int, e:int, f:{ a:byte, b:byte, c:byte, d:byte, e:byte, f:byte, g:byte, h:byte }, g:int)
+ 1710. f_tmb(a:{ a:byte, b:byte, c:byte, d:byte, e:byte, f:byte, g:byte, h:byte }, b:int, c:{ a:ubyte, b:ubyte, c:ubyte, d:ubyte, e:ubyte, f:ubyte, g:ubyte, h:ubyte, i:ubyte, j:ubyte, k:ubyte, l:ubyte, m:ubyte, n:ubyte, o:ubyte, p:ubyte, q:ubyte, r:ubyte, s:ubyte, t:ubyte, u:ubyte, v:ubyte, w:ubyte, x:ubyte, y:ubyte, z:ubyte, aa:ubyte, ba:ubyte, ca:ubyte, da:ubyte, ea:ubyte, fa:ubyte }, d:int, e:int, f:{ a:byte, b:byte, c:byte, d:byte, e:byte, f:byte, g:byte, h:byte }, g:int)
+ 1711. f_umb(a:{ a:byte, b:byte, c:byte, d:byte, e:byte, f:byte, g:byte, h:byte }, b:int, c:{ a:ubyte, b:ubyte, c:ubyte, d:ubyte, e:ubyte, f:ubyte, g:ubyte, h:ubyte }, d:int, e:int, f:ubyte_ptr, g:int)
+ 1712. f_vmb(a:{ a:byte, b:byte, c:byte, d:byte, e:byte, f:byte, g:byte, h:byte }, b:int, c:{ a:ubyte, b:ubyte, c:ubyte, d:ubyte, e:ubyte, f:ubyte, g:ubyte, h:ubyte, i:ubyte, j:ubyte, k:ubyte, l:ubyte, m:ubyte, n:ubyte, o:ubyte, p:ubyte, q:ubyte, r:ubyte, s:ubyte, t:ubyte, u:ubyte, v:ubyte, w:ubyte, x:ubyte, y:ubyte, z:ubyte, aa:ubyte, ba:ubyte, ca:ubyte, da:ubyte, ea:ubyte, fa:ubyte }, d:int, e:int, f:{ a:byte, b:byte, c:byte, d:byte, e:byte, f:byte, g:byte, h:byte }, g:int)
+ 1713. f_wmb(a:{ a:byte, b:byte, c:byte, d:byte, e:byte, f:byte, g:byte, h:byte }, b:int, c:{ a:ubyte, b:ubyte, c:ubyte, d:ubyte, e:ubyte, f:ubyte, g:ubyte, h:ubyte, i:ubyte, j:ubyte, k:ubyte, l:ubyte, m:ubyte, n:ubyte, o:ubyte, p:ubyte, q:ubyte, r:ubyte, s:ubyte, t:ubyte, u:ubyte, v:ubyte, w:ubyte, x:ubyte, y:ubyte, z:ubyte, aa:ubyte, ba:ubyte, ca:ubyte, da:ubyte, ea:ubyte, fa:ubyte }, d:int, e:int, f:{ a:byte, b:byte, c:byte, d:byte, e:byte, f:byte, g:byte, h:byte }, g:int)
+ 1714. f_xmb(a:int, b:int, c:{ a:int, b:long }) -> int
+ 1715. f_ymb(a:{ a:byte, b:byte, c:byte, d:byte }, b:int, c:{ a:ubyte, b:ubyte, c:ubyte, d:ubyte, e:ubyte, f:ubyte }, d:int, e:int, f:int, g:int)
+ 1716. f_zmb(a:{ a:byte, b:byte, c:byte, d:byte }, b:int, c:{ a:ubyte, b:ubyte, c:ubyte, d:ubyte, e:ubyte, f:ubyte, g:ubyte }, d:int, e:int, f:int, g:int)
+ 1717. f_anb(a:{ a:byte, b:byte, c:byte, d:byte }, b:int, c:{ a:ubyte, b:ubyte, c:ubyte, d:ubyte }, d:int, e:int, f:ubyte_ptr, g:int)
+ 1718. f_bnb(a:{ a:byte, b:byte, c:byte, d:byte }, b:int, c:{ a:ubyte, b:ubyte, c:ubyte, d:ubyte, e:ubyte, f:ubyte, g:ubyte, h:ubyte, i:ubyte, j:ubyte, k:ubyte, l:ubyte, m:ubyte, n:ubyte, o:ubyte, p:ubyte }, d:int, e:int, f:{ a:byte, b:byte, c:byte, d:byte }, g:int)
+ 1719. f_cnb(a:{ a:byte, b:byte, c:byte, d:byte }, b:int, c:{ a:ubyte, b:ubyte, c:ubyte, d:ubyte, e:ubyte, f:ubyte, g:ubyte, h:ubyte, i:ubyte, j:ubyte, k:ubyte, l:ubyte, m:ubyte, n:ubyte, o:ubyte, p:ubyte }, d:int, e:int, f:{ a:byte, b:byte, c:byte, d:byte }, g:int)
+ 1720. f_dnb(a:{ a:byte, b:byte, c:byte, d:byte }, b:int, c:{ a:ubyte, b:ubyte, c:ubyte, d:ubyte }, d:int, e:int, f:ubyte_ptr, g:int)
+ 1721. f_enb(a:{ a:byte, b:byte, c:byte, d:byte }, b:int, c:{ a:ubyte, b:ubyte, c:ubyte, d:ubyte, e:ubyte, f:ubyte, g:ubyte, h:ubyte, i:ubyte, j:ubyte, k:ubyte, l:ubyte, m:ubyte, n:ubyte, o:ubyte, p:ubyte }, d:int, e:int, f:{ a:byte, b:byte, c:byte, d:byte }, g:int)
+ 1722. f_fnb(a:{ a:byte, b:byte, c:byte, d:byte }, b:int, c:{ a:ubyte, b:ubyte, c:ubyte, d:ubyte, e:ubyte, f:ubyte, g:ubyte, h:ubyte, i:ubyte, j:ubyte, k:ubyte, l:ubyte, m:ubyte, n:ubyte, o:ubyte, p:ubyte }, d:int, e:int, f:{ a:byte, b:byte, c:byte, d:byte }, g:int)
+ 1723. f_gnb(a:{ a:byte, b:byte, c:byte, d:byte, e:byte, f:byte, g:byte, h:byte, i:byte, j:byte, k:byte, l:byte, m:byte, n:byte, o:byte, p:byte }, b:int, c:{ a:ubyte, b:ubyte, c:ubyte, d:ubyte, e:ubyte, f:ubyte, g:ubyte, h:ubyte, i:ubyte, j:ubyte, k:ubyte, l:ubyte, m:ubyte, n:ubyte, o:ubyte, p:ubyte, q:ubyte }, d:int, e:int, f:int, g:int)
+ 1724. f_hnb(a:{ a:byte, b:byte, c:byte, d:byte, e:byte, f:byte, g:byte, h:byte, i:byte, j:byte, k:byte, l:byte, m:byte, n:byte, o:byte, p:byte }, b:int, c:{ a:ubyte, b:ubyte, c:ubyte, d:ubyte, e:ubyte, f:ubyte, g:ubyte, h:ubyte, i:ubyte, j:ubyte, k:ubyte, l:ubyte, m:ubyte, n:ubyte, o:ubyte, p:ubyte }, d:int, e:int, f:ubyte_ptr, g:int)
+ 1725. f_inb(a:int_ptr, b:int, c:{ a:long, b:long }) -> int
+ 1726. f_jnb(a:{ a:byte, b:byte, c:byte, d:byte, e:byte, f:byte, g:byte, h:byte, i:byte, j:byte, k:byte, l:byte, m:byte, n:byte, o:byte, p:byte }, b:int, c:{ a:ubyte, b:ubyte, c:ubyte, d:ubyte, e:ubyte, f:ubyte, g:ubyte, h:ubyte, i:ubyte, j:ubyte, k:ubyte, l:ubyte, m:ubyte, n:ubyte, o:ubyte, p:ubyte, q:ubyte, r:ubyte, s:ubyte, t:ubyte, u:ubyte, v:ubyte, w:ubyte, x:ubyte, y:ubyte, z:ubyte, aa:ubyte, ba:ubyte, ca:ubyte, da:ubyte, ea:ubyte, fa:ubyte }, d:int, e:int, f:int, g:int)
+ 1727. f_knb(a:long_ptr@1, b:int, c:long_ptr@1, d:int, e:int, f:int, g:int)
+ 1728. f_lnb(a:{ a:byte, b:byte, c:byte, d:byte, e:byte, f:byte, g:byte, h:byte }, b:int, c:{ a:ubyte, b:ubyte, c:ubyte, d:ubyte, e:ubyte, f:ubyte, g:ubyte, h:ubyte, i:ubyte }, d:int, e:int, f:int, g:int)
+ 1729. f_mnb(a:{ a:byte, b:byte, c:byte, d:byte, e:byte, f:byte, g:byte, h:byte }, b:int, c:{ a:ubyte, b:ubyte, c:ubyte, d:ubyte, e:ubyte, f:ubyte, g:ubyte, h:ubyte }, d:int, e:int, f:ubyte_ptr, g:int)
+ 1730. f_nnb(a:{ a:byte, b:byte, c:byte, d:byte, e:byte, f:byte, g:byte, h:byte }, b:int, c:{ a:ubyte, b:ubyte, c:ubyte, d:ubyte, e:ubyte, f:ubyte, g:ubyte, h:ubyte, i:ubyte, j:ubyte, k:ubyte, l:ubyte, m:ubyte, n:ubyte, o:ubyte, p:ubyte }, d:int, e:int, f:int, g:int)
+ 1731. f_onb(a:int_ptr@1, b:int, c:int_ptr@1, d:int, e:int, f:int, g:int)
+ 1732. f_pnb(a:{ a:byte, b:byte, c:byte, d:byte }, b:int, c:{ a:ubyte, b:ubyte, c:ubyte, d:ubyte, e:ubyte }, d:int, e:int, f:int, g:int)
+ 1733. f_qnb(a:{ a:byte, b:byte, c:byte, d:byte }, b:int, c:{ a:ubyte, b:ubyte, c:ubyte, d:ubyte }, d:int, e:int, f:ubyte_ptr, g:int)
+ 1734. f_rnb(a:{ a:byte, b:byte, c:byte, d:byte }, b:int, c:{ a:ubyte, b:ubyte, c:ubyte, d:ubyte, e:ubyte, f:ubyte, g:ubyte, h:ubyte }, d:int, e:int, f:int, g:int)
+ 1735. f_snb(a:long_ptr@1, b:int, c:long_ptr@1, d:int, e:int, f:int, g:int)
+ 1736. f_tnb(a:int_ptr, b:int_ptr, c:{ a:byte, b:long }) -> int
+ 1737. f_unb(a:int_ptr)
+ 1738. f_vnb(a:int, b:int_ptr, c:int_ptr, d:int) -> int
+ 1739. f_wnb(a:int, b:int, c:{ a:int, b:int, c:int }, d:int)
+ 1740. f_xnb(a:int_ptr, b:int, c:int, d:int) -> int
+ 1741. f_ynb(a:int, b:int, c:int, d:int, e:int, f:int)
+ 1742. f_znb(a:int, b:int, c:int, d:int, e:int, f:int)
+ 1743. f_aob(a:int, b:int, c:int, d:int, e:int, f:int)
+ 1744. f_bob(a:int)
+ 1745. f_cob(a:int, b:int) -> float
+ 1746. f_dob(a:int_ptr)
+ 1747. f_eob(a:int, b:long_ptr@1, c:int_ptr) -> int
+ 1748. f_fob(a:int)
+ 1749. f_gob(a:int, b:int)
+ 1750. f_hob(a:int, b:int)
+ 1751. f_iob(a:int, b:int, c:int)
+ 1752. f_job(a:float_ptr, b:float_ptr)
+ 1753. f_kob(a:int, b:int, c:{ a:float, b:float }, d:{ a:float, b:float }, e:float, f:int, g:int)
+ 1754. f_lob(a:{ a:float, b:float }, b:{ a:float, b:float }, c:float_ptr, d:{ a:float, b:float }, e:int)
+ 1755. f_mob(a:int, b:int, c:int, d:int, e:int, f:int)
+ 1756. f_nob(a:int)
+ 1757. f_oob(a:int, b:int, c:int_ptr, d:int_ptr, e:int, f:int) -> int
+ 1758. f_pob(a:int) -> int
+ 1759. f_qob(a:long, b:int_ptr, c:int_ptr, d:int_ptr) -> int
+ 1760. f_rob(a:int_ptr) -> int
+ 1761. f_sob(a:int_ptr, b:int, c:int_ptr, d:int_ptr, e:int, f:int) -> int
+ 1762. f_tob(a:int)
+ 1763. f_uob(a:int_ptr) -> int
+ 1764. f_vob(a:int_ptr, b:int_ptr) -> int
+ 1765. f_wob(a:int, b:int, c:int) -> int
+ 1766. f_xob(a:int_ptr) -> int
+ 1767. f_yob(a:int_ptr) -> int
+ 1768. f_zob(a:int, b:int, c:int, d:int, e:int)
+ 1769. f_apb(a:int, b:{ a:float, b:float, c:float, d:float, e:float, f:float, g:float, h:float, i:float, j:float, k:float, l:float, m:float, n:float, o:float, p:float, q:float, r:float, s:float, t:float, u:float, v:float, w:float, x:float, y:float, z:float, aa:float, ba:float, ca:float, da:float }, c:float_ptr, d:int)
+ 1770. f_bpb(a:int_ptr, b:int, c:int, d:int)
+ 1771. f_cpb(a:int_ptr, b:int, c:int, d:int)
+ 1772. f_dpb(a:int)
+ 1773. f_epb(a:int_ptr, b:int_ptr, c:{ a:ubyte, b:long }) -> int
+ 1774. f_fpb(a:int)
+ 1775. f_gpb(a:int)
+ 1776. f_hpb(a:int)
+ 1777. f_ipb(a:int)
+ 1778. f_jpb(a:int)
+ 1779. f_kpb(a:int_ptr, b:int_ptr, c:ubyte_ptr) -> int
+ 1780. f_lpb(a:int)
+ 1781. f_mpb(a:{ a:float, b:float, c:float, d:float, e:float, f:float, g:float, h:float })
+ 1782. f_npb()
+ 1783. f_opb()
+ 1784. f_ppb()
+ 1785. f_qpb()
+ 1786. f_rpb()
+ 1787. f_spb(a:int_ptr, b:int_ptr, c:long_ptr) -> int
+ 1788. f_tpb()
+ 1789. f_upb()
+ 1790. f_vpb()
+ 1791. f_wpb()
+ 1792. f_xpb()
+ 1793. f_ypb()
+ 1794. f_zpb()
+ 1795. f_aqb()
+ 1796. f_bqb()
+ 1797. f_cqb(a:int_ptr, b:int_ptr, c:int) -> int
+ 1798. f_dqb(a:int_ptr, b:int)
+ 1799. f_eqb(a:int_ptr, b:int)
+ 1800. f_fqb(a:int_ptr, b:int, c:int)
+ 1801. f_gqb(a:int, b:int, c:int)
+ 1802. f_hqb(a:int, b:int, c:int)
+ 1803. f_iqb(a:int, b:int, c:int)
+ 1804. f_jqb(a:int, b:int, c:{ a:int, b:long }) -> int
+ 1805. f_kqb(a:int, b:int, c:int)
+ 1806. f_lqb(a:int, b:int, c:int)
+ 1807. f_mqb(a:int, b:int, c:int)
+ 1808. f_nqb(a:int, b:int, c:int)
+ 1809. f_oqb(a:int, b:int, c:int)
+ 1810. f_pqb(a:int, b:int, c:int)
+ 1811. f_qqb(a:int, b:int, c:int)
+ 1812. f_rqb(a:int, b:int, c:int)
+ 1813. f_sqb(a:int, b:int, c:int)
+ 1814. f_tqb(a:int, b:int, c:int)
+ 1815. f_uqb(a:int_ptr, b:int_ptr, c:int_ptr) -> int
+ 1816. f_vqb(a:int, b:long_ptr@1, c:int)
+ 1817. f_wqb(a:int, b:long_ptr@1, c:int)
+ 1818. f_xqb(a:int, b:long_ptr@1, c:int)
+ 1819. f_yqb(a:int, b:long_ptr@1, c:int)
+ 1820. f_zqb(a:int, b:long_ptr@1, c:int)
+ 1821. f_arb(a:int, b:long_ptr@1, c:int)
+ 1822. f_brb(a:int, b:long_ptr@1, c:int)
+ 1823. f_crb(a:int, b:long_ptr@1, c:int)
+ 1824. f_drb(a:int, b:int, c:int)
+ 1825. f_erb(a:int, b:int, c:int)
+ 1826. f_frb(a:int_ptr, b:int_ptr, c:int) -> int
+ 1827. f_grb(a:int, b:int, c:int)
+ 1828. f_hrb(a:int, b:int, c:int)
+ 1829. f_irb(a:int, b:long_ptr@1, c:int)
+ 1830. f_jrb(a:int, b:long_ptr@1, c:int)
+ 1831. f_krb(a:int, b:long_ptr@1, c:int)
+ 1832. f_lrb(a:int, b:long_ptr@1, c:int)
+ 1833. f_mrb(a:int, b:long_ptr@1, c:int)
+ 1834. f_nrb(a:int, b:long_ptr@1, c:int)
+ 1835. f_orb(a:int, b:long_ptr@1, c:int)
+ 1836. f_prb(a:int, b:long_ptr@1, c:int)
+ 1837. f_qrb(a:int_ptr, b:int_ptr, c:int_ptr) -> int
+ 1838. f_rrb(a:int, b:int, c:int)
+ 1839. f_srb(a:int, b:int, c:int)
+ 1840. f_trb(a:int, b:int, c:int)
+ 1841. f_urb(a:int, b:int, c:int)
+ 1842. f_vrb(a:int, b:int, c:int)
+ 1843. f_wrb(a:int, b:int, c:int)
+ 1844. f_xrb(a:int, b:int, c:int)
+ 1845. f_yrb(a:int, b:int, c:int)
+ 1846. f_zrb(a:int, b:int, c:int)
+ 1847. f_asb(a:int, b:int, c:int)
+ 1848. f_bsb(a:int_ptr, b:int_ptr, c:long_ptr) -> int
+ 1849. f_csb(a:int, b:int, c:int)
+ 1850. f_dsb(a:int, b:int, c:int)
+ 1851. f_esb(a:int, b:long_ptr@1, c:int)
+ 1852. f_fsb(a:int, b:long_ptr@1, c:int)
+ 1853. f_gsb(a:int, b:long_ptr@1, c:int)
+ 1854. f_hsb(a:int, b:long_ptr@1, c:int)
+ 1855. f_isb(a:int, b:long_ptr@1, c:int)
+ 1856. f_jsb(a:int, b:long_ptr@1, c:int)
+ 1857. f_ksb(a:int, b:long_ptr@1, c:int)
+ 1858. f_lsb(a:int, b:long_ptr@1, c:int)
+ 1859. f_msb(a:int, b:int, c:{ a:int, b:long }) -> int
+ 1860. f_nsb(a:int, b:int, c:int)
+ 1861. f_osb(a:int, b:int, c:int)
+ 1862. f_psb(a:int, b:int, c:int)
+ 1863. f_qsb(a:int, b:int, c:int)
+ 1864. f_rsb(a:int, b:long_ptr@1, c:int)
+ 1865. f_ssb(a:int, b:long_ptr@1, c:int)
+ 1866. f_tsb(a:int, b:long_ptr@1, c:int)
+ 1867. f_usb(a:int, b:long_ptr@1, c:int)
+ 1868. f_vsb(a:{ a:long, b:long }, b:long_ptr@1, c:int)
+ 1869. f_wsb(a:int_ptr, b:int_ptr, c:int) -> int
+ 1870. f_xsb(a:{ a:long, b:long }, b:long_ptr@1, c:int)
+ 1871. f_ysb(a:{ a:long, b:long }, b:long_ptr@1, c:int)
+ 1872. f_zsb(a:{ a:long, b:long }, b:long_ptr@1, c:int)
+ 1873. f_atb(a:int, b:int, c:int)
+ 1874. f_btb(a:int, b:int, c:int)
+ 1875. f_ctb(a:int, b:int, c:int)
+ 1876. f_dtb(a:int, b:int, c:int)
+ 1877. f_etb(a:{ a:long, b:long }, b:long_ptr@1, c:int)
+ 1878. f_ftb(a:{ a:long, b:long }, b:long_ptr@1, c:int)
+ 1879. f_gtb(a:{ a:long, b:long }, b:long_ptr@1, c:int)
+ 1880. f_htb(a:{ a:long, b:long }, b:long_ptr@1, c:int)
+ 1881. f_itb(a:{ a:long, b:long }, b:int, c:int)
+ 1882. f_jtb(a:{ a:long, b:long }, b:int, c:int)
+ 1883. f_ktb(a:{ a:long, b:long }, b:int, c:int)
+ 1884. f_ltb(a:{ a:long, b:long }, b:int, c:int)
+ 1885. f_mtb(a:{ a:long, b:long }, b:int, c:int)
+ 1886. f_ntb(a:{ a:long, b:long }, b:int, c:int)
+ 1887. f_otb(a:{ a:long, b:long }, b:int, c:int)
+ 1888. f_ptb(a:{ a:long, b:long }, b:int, c:int)
+ 1889. f_qtb(a:{ a:long, b:long }, b:{ a:long, b:long }, c:int)
+ 1890. f_rtb(a:int, b:int, c:{ a:int, b:long }) -> int
+ 1891. f_stb(a:{ a:long, b:long }, b:{ a:long, b:long }, c:int)
+ 1892. f_ttb(a:{ a:long, b:long }, b:{ a:long, b:long }, c:int)
+ 1893. f_utb(a:{ a:long, b:long }, b:{ a:long, b:long }, c:int)
+ 1894. f_vtb(a:{ a:long, b:long }, b:int, c:int)
+ 1895. f_wtb(a:{ a:long, b:long }, b:int, c:int)
+ 1896. f_xtb(a:{ a:long, b:long }, b:int, c:int)
+ 1897. f_ytb(a:{ a:long, b:long }, b:int, c:int)
+ 1898. f_ztb(a:int, b:long_ptr@1, c:int)
+ 1899. f_aub(a:int, b:long_ptr@1, c:int)
+ 1900. f_bub(a:int, b:long_ptr@1, c:int)
+ 1901. f_cub(a:int_ptr, b:long_ptr@1, c:{ a:int, b:long }) -> int
+ 1902. f_dub(a:int, b:long_ptr@1, c:int)
+ 1903. f_eub(a:{ a:long, b:long }, b:{ a:long, b:long }, c:int)
+ 1904. f_fub(a:{ a:long, b:long }, b:{ a:long, b:long }, c:int)
+ 1905. f_gub(a:{ a:long, b:long }, b:{ a:long, b:long }, c:int)
+ 1906. f_hub(a:{ a:long, b:long }, b:{ a:long, b:long }, c:int)
+ 1907. f_iub(a:int, b:int, c:int)
+ 1908. f_jub(a:int, b:int, c:int)
+ 1909. f_kub(a:int, b:int, c:int)
+ 1910. f_lub(a:int, b:int, c:int)
+ 1911. f_mub(a:{ a:long, b:long }, b:{ a:long, b:long }, c:int)
+ 1912. f_nub(a:{ a:long, b:long }, b:{ a:long, b:long }, c:int)
+ 1913. f_oub(a:{ a:long, b:long }, b:{ a:long, b:long }, c:int)
+ 1914. f_pub(a:{ a:long, b:long }, b:{ a:long, b:long }, c:int)
+ 1915. f_qub(a:{ a:long, b:long }, b:int, c:int)
+ 1916. f_rub(a:{ a:long, b:long }, b:int, c:int)
+ 1917. f_sub(a:{ a:long, b:long }, b:int, c:int)
+ 1918. f_tub(a:{ a:long, b:long }, b:int, c:int)
+ 1919. f_uub(a:{ a:long, b:long }, b:int, c:int)
+ 1920. f_vub(a:{ a:long, b:long }, b:int, c:int)
+ 1921. f_wub(a:{ a:long, b:long }, b:int, c:int)
+ 1922. f_xub(a:{ a:ubyte, b:int }, b:int_ptr, c:long_ptr, d:int) -> int
+ 1923. f_yub(a:{ a:long, b:long }, b:int, c:int)
+ 1924. f_zub(a:{ a:long, b:long }, b:{ a:long, b:long }, c:int)
+ 1925. f_avb(a:{ a:long, b:long }, b:{ a:long, b:long }, c:int)
+ 1926. f_bvb(a:{ a:long, b:long }, b:{ a:long, b:long }, c:int)
+ 1927. f_cvb(a:{ a:long, b:long }, b:{ a:long, b:long }, c:int)
+ 1928. f_dvb(a:{ a:long, b:long }, b:int, c:int)
+ 1929. f_evb(a:{ a:long, b:long }, b:int, c:int)
+ 1930. f_fvb(a:{ a:long, b:long }, b:int, c:int)
+ 1931. f_gvb(a:{ a:long, b:long }, b:int, c:int)
+ 1932. f_hvb(a:int_ptr, b:int_ptr, c:int, d:int) -> int
+ 1933. f_ivb(a:long_ptr, b:long_ptr@1, c:int)
+ 1934. f_jvb(a:long_ptr, b:long_ptr@1, c:int)
+ 1935. f_kvb(a:long_ptr, b:long_ptr@1, c:int)
+ 1936. f_lvb(a:long_ptr, b:long_ptr@1, c:int)
+ 1937. f_mvb(a:int, b:int, c:int)
+ 1938. f_nvb(a:int, b:int, c:int)
+ 1939. f_ovb(a:int, b:int, c:int)
+ 1940. f_pvb(a:int, b:int, c:int)
+ 1941. f_qvb(a:long_ptr, b:long_ptr@1, c:int)
+ 1942. f_rvb(a:long_ptr, b:long_ptr@1, c:int)
+ 1943. f_svb(a:int_ptr, b:int_ptr, c:ubyte_ptr, d:int) -> int
+ 1944. f_tvb(a:long_ptr, b:long_ptr@1, c:int)
+ 1945. f_uvb(a:long_ptr, b:long_ptr@1, c:int)
+ 1946. f_vvb(a:long_ptr, b:int, c:int)
+ 1947. f_wvb(a:long_ptr, b:int, c:int)
+ 1948. f_xvb(a:long_ptr, b:int, c:int)
+ 1949. f_yvb(a:long_ptr, b:int, c:int)
+ 1950. f_zvb(a:long_ptr, b:int, c:int)
+ 1951. f_awb(a:long_ptr, b:int, c:int)
+ 1952. f_bwb(a:long_ptr, b:int, c:int)
+ 1953. f_cwb(a:long_ptr, b:int, c:int)
+ 1954. f_dwb(a:int_ptr, b:int_ptr, c:ubyte_ptr, d:int) -> int
+ 1955. f_ewb(a:long_ptr, b:int, c:int)
+ 1956. f_fwb(a:long_ptr, b:int, c:int)
+ 1957. f_gwb(a:long_ptr, b:int, c:int)
+ 1958. f_hwb(a:long_ptr, b:int, c:int)
+ 1959. f_iwb(a:long_ptr, b:int, c:int)
+ 1960. f_jwb(a:long_ptr, b:int, c:int)
+ 1961. f_kwb(a:long_ptr, b:int, c:int)
+ 1962. f_lwb(a:long_ptr, b:int, c:int)
+ 1963. f_mwb(a:int, b:long_ptr@1, c:int)
+ 1964. f_nwb(a:int, b:long_ptr@1, c:int)
+ 1965. f_owb(a:int_ptr, b:int, c:long_ptr) -> int
+ 1966. f_pwb(a:int, b:long_ptr@1, c:int)
+ 1967. f_qwb(a:int, b:long_ptr@1, c:int)
+ 1968. f_rwb(a:long_ptr, b:int, c:int)
+ 1969. f_swb(a:long_ptr, b:int, c:int)
+ 1970. f_twb(a:long_ptr, b:int, c:int)
+ 1971. f_uwb(a:long_ptr, b:int, c:int)
+ 1972. f_vwb(a:int, b:int, c:int)
+ 1973. f_wwb(a:int, b:int, c:int)
+ 1974. f_xwb(a:int, b:int, c:int)
+ 1975. f_ywb(a:int, b:int, c:int)
+ 1976. f_zwb(a:int, b:int, c:int) -> int
+ 1977. f_axb(a:long_ptr, b:int, c:int)
+ 1978. f_bxb(a:long_ptr, b:int, c:int)
+ 1979. f_cxb(a:long_ptr, b:int, c:int)
+ 1980. f_dxb(a:long_ptr, b:int, c:int)
+ 1981. f_exb(a:long_ptr, b:int, c:int)
+ 1982. f_fxb(a:long_ptr, b:int, c:int)
+ 1983. f_gxb(a:long_ptr, b:int, c:int)
+ 1984. f_hxb(a:long_ptr, b:int, c:int)
+ 1985. f_ixb(a:long_ptr, b:int, c:int)
+ 1986. f_jxb(a:long_ptr, b:int, c:int)
+ 1987. f_kxb(a:long_ptr, b:int, c:int)
+ 1988. f_lxb(a:long_ptr, b:int, c:int)
+ 1989. f_mxb(a:long_ptr, b:int, c:int)
+ 1990. f_nxb(a:long_ptr, b:int, c:int)
+ 1991. f_oxb(a:long_ptr, b:int, c:int)
+ 1992. f_pxb(a:long_ptr, b:int, c:int)
+ 1993. f_qxb(a:long_ptr, b:int, c:int)
+ 1994. f_rxb(a:long_ptr, b:int, c:int)
+ 1995. f_sxb(a:long_ptr, b:int, c:int)
+ 1996. f_txb(a:long_ptr, b:int, c:int)
+ 1997. f_uxb(a:int_ptr, b:int, c:int)
+ 1998. f_vxb(a:int_ptr, b:int, c:int)
+ 1999. f_wxb(a:int_ptr, b:int, c:int)
+ 2000. f_xxb(a:int_ptr, b:int, c:int)
+ 2001. f_yxb(a:int, b:{ a:ushort, b:ushort, c:ushort, d:ushort, e:ushort }, c:int)
+ 2002. f_zxb(a:int, b:{ a:ushort, b:ushort, c:ushort, d:ushort, e:ushort }, c:int)
+ 2003. f_ayb(a:int, b:{ a:ushort, b:ushort, c:ushort, d:ushort, e:ushort }, c:int)
+ 2004. f_byb(a:int, b:{ a:ushort, b:ushort, c:ushort, d:ushort, e:ushort }, c:int)
+ 2005. f_cyb(a:int_ptr, b:int, c:int)
+ 2006. f_dyb(a:int_ptr, b:int, c:int)
+ 2007. f_eyb(a:int_ptr, b:int, c:int)
+ 2008. f_fyb(a:int_ptr, b:int, c:int)
+ 2009. f_gyb(a:int_ptr, b:int_ptr@1, c:int)
+ 2010. f_hyb(a:int_ptr, b:int_ptr@1, c:int)
+ 2011. f_iyb(a:int_ptr, b:int_ptr@1, c:int)
+ 2012. f_jyb(a:int_ptr, b:int_ptr@1, c:int)
+ 2013. f_kyb(a:int_ptr, b:{ a:ushort, b:ushort, c:ushort, d:ushort, e:ushort }, c:int)
+ 2014. f_lyb(a:int_ptr, b:{ a:ushort, b:ushort, c:ushort, d:ushort, e:ushort }, c:int)
+ 2015. f_myb(a:int_ptr, b:{ a:ushort, b:ushort, c:ushort, d:ushort, e:ushort }, c:int)
+ 2016. f_nyb(a:int_ptr, b:{ a:ushort, b:ushort, c:ushort, d:ushort, e:ushort }, c:int)
+ 2017. f_oyb(a:int_ptr, b:{ a:ushort, b:ushort, c:ushort, d:ushort, e:ushort }, c:int)
+ 2018. f_pyb(a:int_ptr, b:{ a:ushort, b:ushort, c:ushort, d:ushort, e:ushort }, c:int)
+ 2019. f_qyb(a:int_ptr, b:{ a:ushort, b:ushort, c:ushort, d:ushort, e:ushort }, c:int)
+ 2020. f_ryb(a:int_ptr, b:{ a:ushort, b:ushort, c:ushort, d:ushort, e:ushort }, c:int)
+ 2021. f_syb(a:int_ptr, b:{ a:ushort, b:ushort, c:ushort, d:ushort, e:ushort }, c:int)
+ 2022. f_tyb(a:int_ptr, b:{ a:ushort, b:ushort, c:ushort, d:ushort, e:ushort }, c:int)
+ 2023. f_uyb(a:int_ptr, b:{ a:ushort, b:ushort, c:ushort, d:ushort, e:ushort }, c:int)
+ 2024. f_vyb(a:int_ptr, b:{ a:ushort, b:ushort, c:ushort, d:ushort, e:ushort }, c:int)
+ 2025. f_wyb(a:{ a:short, b:short }, b:int, c:int)
+ 2026. f_xyb(a:{ a:short, b:short }, b:int, c:int)
+ 2027. f_yyb(a:{ a:short, b:short }, b:int, c:int)
+ 2028. f_zyb(a:{ a:short, b:short }, b:int, c:int)
+ 2029. f_azb(a:int_ptr, b:int, c:int)
+ 2030. f_bzb(a:int_ptr, b:int, c:int)
+ 2031. f_czb(a:int_ptr, b:int, c:int)
+ 2032. f_dzb(a:int_ptr, b:int, c:int)
+ 2033. f_ezb(a:int, b:int, c:int)
+ 2034. f_fzb(a:int, b:int, c:int)
+ 2035. f_gzb(a:int, b:int, c:int)
+ 2036. f_hzb(a:int, b:int)
+ 2037. f_izb(a:int, b:int, c:int)
+ 2038. f_jzb(a:int_ptr, b:int, c:int)
+ 2039. f_kzb(a:int_ptr, b:int, c:int)
+ 2040. f_lzb(a:int_ptr, b:int, c:int)
+ 2041. f_mzb(a:int_ptr, b:int, c:int)
+ 2042. f_nzb(a:int_ptr, b:int_ptr@1, c:int)
+ 2043. f_ozb(a:int_ptr, b:int_ptr@1, c:int)
+ 2044. f_pzb(a:int_ptr, b:int_ptr@1, c:int)
+ 2045. f_qzb(a:int_ptr, b:int_ptr@1, c:int)
+ 2046. f_rzb(a:int_ptr, b:int, c:int)
+ 2047. f_szb(a:int_ptr, b:int) -> int
+ 2048. f_tzb(a:int_ptr, b:int, c:int)
+ 2049. f_uzb(a:int_ptr, b:int, c:int)
+ 2050. f_vzb(a:int_ptr, b:int, c:int)
+ 2051. f_wzb(a:int_ptr, b:int, c:int)
+ 2052. f_xzb(a:int_ptr, b:int, c:int)
+ 2053. f_yzb(a:int_ptr, b:int, c:int)
+ 2054. f_zzb(a:int) -> int
+ 2055. f_aac(a:int_ptr, b:int, c:int)
+ 2056. f_bac(a:int_ptr, b:int, c:int)
+ 2057. f_cac(a:int_ptr, b:int, c:int)
+ 2058. f_dac(a:int_ptr, b:int, c:int)
+ 2059. f_eac(a:int_ptr, b:int, c:int)
+ 2060. f_fac(a:int, b:int, c:int)
+ 2061. f_gac(a:int, b:int, c:int)
+ 2062. f_hac(a:int, b:int, c:int)
+ 2063. f_iac(a:int, b:int, c:int)
+ 2064. f_jac(a:int, b:int, c:int)
+ 2065. f_kac(a:int, b:int, c:int)
+ 2066. f_lac(a:int, b:int, c:int)
+ 2067. f_mac(a:int, b:int, c:int)
+ 2068. f_nac(a:int, b:int, c:int)
+ 2069. f_oac(a:int, b:int, c:int)
+ 2070. f_pac(a:int, b:int, c:int)
+ 2071. f_qac(a:int, b:int, c:int)
+ 2072. f_rac(a:int, b:long_ptr@1, c:int)
+ 2073. f_sac(a:int, b:long_ptr@1, c:int)
+ 2074. f_tac(a:int, b:long_ptr@1, c:int)
+ 2075. f_uac(a:int, b:long_ptr@1, c:int)
+ 2076. f_vac(a:int, b:long_ptr@1, c:int)
+ 2077. f_wac(a:int, b:long_ptr@1, c:int)
+ 2078. f_xac(a:int, b:long_ptr@1, c:int)
+ 2079. f_yac(a:int, b:long_ptr@1, c:int)
+ 2080. f_zac(a:int, b:int, c:int)
+ 2081. f_abc(a:int, b:int, c:int)
+ 2082. f_bbc(a:int, b:int, c:int)
+ 2083. f_cbc(a:int, b:int, c:int)
+ 2084. f_dbc(a:int, b:long_ptr@1, c:int)
+ 2085. f_ebc(a:int, b:long_ptr@1, c:int)
+ 2086. f_fbc(a:int, b:long_ptr@1, c:int)
+ 2087. f_gbc(a:int, b:long_ptr@1, c:int)
+ 2088. f_hbc(a:int, b:long_ptr@1, c:int)
+ 2089. f_ibc(a:int, b:long_ptr@1, c:int)
+ 2090. f_jbc(a:int, b:long_ptr@1, c:int)
+ 2091. f_kbc(a:int, b:long_ptr@1, c:int)
+ 2092. f_lbc(a:int, b:int, c:int)
+ 2093. f_mbc(a:int, b:int, c:int)
+ 2094. f_nbc(a:int) -> int
+ 2095. f_obc(a:int, b:int, c:int)
+ 2096. f_pbc(a:int, b:int, c:int)
+ 2097. f_qbc(a:int, b:int, c:int)
+ 2098. f_rbc(a:int, b:int, c:int)
+ 2099. f_sbc(a:int, b:int, c:int)
+ 2100. f_tbc(a:int, b:int, c:int)
+ 2101. f_ubc(a:int, b:int, c:int)
+ 2102. f_vbc(a:int, b:int, c:int)
+ 2103. f_wbc(a:int, b:int, c:int)
+ 2104. f_xbc(a:int, b:int, c:int)
+ 2105. f_ybc(a:int_ptr@1)
+ 2106. f_zbc(a:int, b:long_ptr@1, c:int)
+ 2107. f_acc(a:int, b:long_ptr@1, c:int)
+ 2108. f_bcc(a:int, b:long_ptr@1, c:int)
+ 2109. f_ccc(a:int, b:long_ptr@1, c:int)
+ 2110. f_dcc(a:int, b:long_ptr@1, c:int)
+ 2111. f_ecc(a:int, b:long_ptr@1, c:int)
+ 2112. f_fcc(a:int, b:long_ptr@1, c:int)
+ 2113. f_gcc(a:int, b:long_ptr@1, c:int)
+ 2114. f_hcc(a:int, b:int, c:int)
+ 2115. f_icc(a:int, b:int, c:int)
+ 2116. f_jcc(a:int, b:int, c:int, d:int_ptr, e:int_ptr, f:long_ptr@1)
+ 2117. f_kcc(a:int, b:int, c:int)
+ 2118. f_lcc(a:int, b:int, c:int)
+ 2119. f_mcc(a:int, b:long_ptr@1, c:int)
+ 2120. f_ncc(a:int, b:long_ptr@1, c:int)
+ 2121. f_occ(a:int, b:long_ptr@1, c:int)
+ 2122. f_pcc(a:int, b:long_ptr@1, c:int)
+ 2123. f_qcc(a:{ a:long, b:long }, b:long_ptr@1, c:int)
+ 2124. f_rcc(a:{ a:long, b:long }, b:long_ptr@1, c:int)
+ 2125. f_scc(a:int_ptr@1)
+ 2126. f_tcc(a:{ a:long, b:long }, b:long_ptr@1, c:int)
+ 2127. f_ucc(a:{ a:long, b:long }, b:long_ptr@1, c:int)
+ 2128. f_vcc(a:int, b:int, c:int)
+ 2129. f_wcc(a:int, b:int, c:int)
+ 2130. f_xcc(a:int, b:int, c:int)
+ 2131. f_ycc(a:int, b:int, c:int)
+ 2132. f_zcc(a:int, b:int, c:long_ptr@1, d:int, e:int_ptr, f:int)
+ 2133. f_adc(a:{ a:long, b:long }, b:long_ptr@1, c:int)
+ 2134. f_bdc(a:{ a:long, b:long }, b:long_ptr@1, c:int)
+ 2135. f_cdc(a:{ a:long, b:long }, b:long_ptr@1, c:int)
+ 2136. f_ddc(a:{ a:long, b:long }, b:long_ptr@1, c:int)
+ 2137. f_edc(a:{ a:long, b:long }, b:int, c:int)
+ 2138. f_fdc(a:{ a:long, b:long }, b:int, c:int)
+ 2139. f_gdc(a:{ a:long, b:long }, b:int, c:int)
+ 2140. f_hdc(a:{ a:long, b:long }, b:int, c:int)
+ 2141. f_idc(a:{ a:long, b:long }, b:int, c:int)
+ 2142. f_jdc(a:{ a:long, b:long }, b:int, c:int)
+ 2143. f_kdc(a:int)
+ 2144. f_ldc(a:{ a:long, b:long }, b:int, c:int)
+ 2145. f_mdc(a:{ a:long, b:long }, b:int, c:int)
+ 2146. f_ndc(a:{ a:long, b:long }, b:{ a:long, b:long }, c:int)
+ 2147. f_odc(a:{ a:long, b:long }, b:{ a:long, b:long }, c:int)
+ 2148. f_pdc(a:{ a:long, b:long }, b:{ a:long, b:long }, c:int)
+ 2149. f_qdc(a:{ a:long, b:long }, b:{ a:long, b:long }, c:int)
+ 2150. f_rdc(a:{ a:long, b:long }, b:int, c:int)
+ 2151. f_sdc(a:{ a:long, b:long }, b:int, c:int)
+ 2152. f_tdc(a:{ a:long, b:long }, b:int, c:int)
+ 2153. f_udc(a:{ a:long, b:long }, b:int, c:int)
+ 2154. f_vdc(a:int, b:long_ptr@1, c:int)
+ 2155. f_wdc(a:int, b:long_ptr@1, c:int)
+ 2156. f_xdc(a:int, b:long_ptr@1, c:int)
+ 2157. f_ydc(a:int, b:long_ptr@1, c:int)
+ 2158. f_zdc(a:{ a:long, b:long }, b:{ a:long, b:long }, c:int)
+ 2159. f_aec(a:{ a:long, b:long }, b:{ a:long, b:long }, c:int)
+ 2160. f_bec(a:{ a:long, b:long }, b:{ a:long, b:long }, c:int)
+ 2161. f_cec(a:{ a:long, b:long }, b:{ a:long, b:long }, c:int)
+ 2162. f_dec(a:int, b:int, c:int)
+ 2163. f_eec(a:int, b:int, c:int)
+ 2164. f_fec(a:int, b:int, c:int)
+ 2165. f_gec(a:int, b:int, c:int)
+ 2166. f_hec(a:int, b:int_ptr, c:int, d:int, e:int_ptr, f:int)
+ 2167. f_iec(a:{ a:long, b:long }, b:{ a:long, b:long }, c:int)
+ 2168. f_jec(a:{ a:long, b:long }, b:{ a:long, b:long }, c:int)
+ 2169. f_kec(a:{ a:long, b:long }, b:{ a:long, b:long }, c:int)
+ 2170. f_lec(a:{ a:long, b:long }, b:{ a:long, b:long }, c:int)
+ 2171. f_mec(a:{ a:long, b:long }, b:int, c:int)
+ 2172. f_nec(a:{ a:long, b:long }, b:int, c:int)
+ 2173. f_oec(a:{ a:long, b:long }, b:int, c:int)
+ 2174. f_pec(a:{ a:long, b:long }, b:int, c:int)
+ 2175. f_qec(a:{ a:long, b:long }, b:int, c:int)
+ 2176. f_rec(a:{ a:long, b:long }, b:int, c:int)
+ 2177. f_sec(a:int_ptr@1)
+ 2178. f_tec(a:{ a:long, b:long }, b:int, c:int)
+ 2179. f_uec(a:{ a:long, b:long }, b:int, c:int)
+ 2180. f_vec(a:{ a:long, b:long }, b:{ a:long, b:long }, c:int)
+ 2181. f_wec(a:{ a:long, b:long }, b:{ a:long, b:long }, c:int)
+ 2182. f_xec(a:{ a:long, b:long }, b:{ a:long, b:long }, c:int)
+ 2183. f_yec(a:{ a:long, b:long }, b:{ a:long, b:long }, c:int)
+ 2184. f_zec(a:int, b:int_ptr, c:int, d:int, e:int_ptr, f:int)
+ 2185. f_afc(a:{ a:long, b:long }, b:int, c:int)
+ 2186. f_bfc(a:{ a:long, b:long }, b:int, c:int)
+ 2187. f_cfc(a:{ a:long, b:long }, b:int, c:int)
+ 2188. f_dfc(a:{ a:long, b:long }, b:int, c:int)
+ 2189. f_efc(a:long_ptr, b:long_ptr@1, c:int)
+ 2190. f_ffc(a:long_ptr, b:long_ptr@1, c:int)
+ 2191. f_gfc(a:long_ptr, b:long_ptr@1, c:int)
+ 2192. f_hfc(a:long_ptr, b:long_ptr@1, c:int)
+ 2193. f_ifc(a:int, b:{ a:ushort, b:ushort, c:ushort, d:ushort, e:ushort, f:ushort, g:ushort }, c:int)
+ 2194. f_jfc(a:int, b:{ a:ushort, b:ushort, c:ushort, d:ushort, e:ushort, f:ushort, g:ushort }, c:int)
+ 2195. f_kfc(a:int, b:{ a:ushort, b:ushort, c:ushort, d:ushort, e:ushort, f:ushort, g:ushort }, c:int)
+ 2196. f_lfc(a:int, b:{ a:ushort, b:ushort, c:ushort, d:ushort, e:ushort, f:ushort, g:ushort }, c:int)
+ 2197. f_mfc(a:long_ptr, b:long_ptr@1, c:int)
+ 2198. f_nfc(a:long_ptr, b:long_ptr@1, c:int)
+ 2199. f_ofc(a:long_ptr, b:long_ptr@1, c:int)
+ 2200. f_pfc(a:long_ptr, b:long_ptr@1, c:int)
+ 2201. f_qfc(a:long_ptr, b:long_ptr, c:int)
+ 2202. f_rfc(a:long_ptr, b:long_ptr, c:int)
+ 2203. f_sfc(a:long_ptr, b:long_ptr, c:int)
+ 2204. f_tfc(a:long_ptr, b:long_ptr, c:int)
+ 2205. f_ufc(a:long_ptr, b:long_ptr, c:int)
+ 2206. f_vfc(a:long_ptr, b:long_ptr, c:int)
+ 2207. f_wfc(a:long_ptr, b:long_ptr, c:int)
+ 2208. f_xfc(a:long_ptr, b:long_ptr, c:int)
+ 2209. f_yfc(a:long_ptr, b:long_ptr, c:int)
+ 2210. f_zfc(a:long_ptr, b:long_ptr, c:int)
+ 2211. f_agc(a:long_ptr, b:long_ptr, c:int)
+ 2212. f_bgc(a:long_ptr, b:long_ptr, c:int)
+ 2213. f_cgc(a:long_ptr, b:long_ptr, c:int)
+ 2214. f_dgc(a:long_ptr, b:long_ptr, c:int)
+ 2215. f_egc(a:long_ptr, b:long_ptr, c:int)
+ 2216. L(a:int) -> int
+ 2217. f_ggc(a:long_ptr, b:long_ptr, c:int)
+ 2218. f_hgc(a:int, b:int, c:int)
+ 2219. f_igc(a:int, b:int, c:int)
+ 2220. f_jgc(a:int, b:int, c:int)
+ 2221. f_kgc(a:int, b:int, c:int)
+ 2222. f_lgc(a:long_ptr, b:long_ptr, c:int)
+ 2223. f_mgc(a:long_ptr, b:long_ptr, c:int)
+ 2224. f_ngc(a:long_ptr, b:long_ptr, c:int)
+ 2225. f_ogc(a:long_ptr, b:long_ptr, c:int)
+ 2226. f_pgc(a:int, b:int, c:int)
+ 2227. f_qgc(a:int, b:int, c:int)
+ 2228. f_rgc(a:int, b:int, c:int)
+ 2229. f_sgc(a:int, b:int, c:int)
+ 2230. f_tgc(a:long_ptr, b:long_ptr, c:int)
+ 2231. f_ugc(a:long_ptr, b:long_ptr, c:int)
+ 2232. f_vgc(a:long_ptr, b:long_ptr, c:int)
+ 2233. f_wgc(a:long_ptr, b:long_ptr, c:int)
+ 2234. f_xgc(a:long_ptr, b:long_ptr, c:int)
+ 2235. f_ygc(a:long_ptr, b:long_ptr, c:int)
+ 2236. f_zgc(a:long_ptr, b:long_ptr, c:int)
+ 2237. f_ahc(a:long_ptr, b:long_ptr, c:int)
+ 2238. f_bhc(a:long_ptr, b:long_ptr, c:int)
+ 2239. f_chc(a:long_ptr, b:long_ptr, c:int)
+ 2240. f_dhc(a:long_ptr, b:long_ptr, c:int)
+ 2241. f_ehc(a:long_ptr, b:long_ptr, c:int)
+ 2242. f_fhc(a:long_ptr, b:long_ptr, c:int)
+ 2243. f_ghc(a:long_ptr, b:long_ptr, c:int)
+ 2244. f_hhc(a:int_ptr) -> int
+ 2245. f_ihc(a:long_ptr, b:long_ptr, c:int)
+ 2246. f_jhc(a:long_ptr, b:long_ptr, c:int)
+ 2247. f_khc(a:long_ptr, b:long_ptr, c:int)
+ 2248. f_lhc(a:long_ptr, b:long_ptr, c:int)
+ 2249. f_mhc(a:long_ptr, b:long_ptr, c:int)
+ 2250. f_nhc(a:long_ptr, b:long_ptr, c:int)
+ 2251. f_ohc(a:{ a:int, b:int, c:int, d:int }, b:int_ptr@1, c:int)
+ 2252. f_phc(a:int, b:int, c:int)
+ 2253. f_qhc(a:int, b:int, c:int)
+ 2254. f_rhc(a:int, b:int, c:int)
+ 2255. f_shc(a:int, b:int_ptr@1, c:int)
+ 2256. f_thc(a:int, b:int_ptr@1, c:int)
+ 2257. f_uhc(a:int, b:int, c:int)
+ 2258. f_vhc(a:int, b:int_ptr@1, c:int)
+ 2259. f_whc(a:int, b:int_ptr@1, c:int)
+ 2260. f_xhc(a:int, b:int, c:int)
+ 2261. f_yhc(a:int, b:int, c:int)
+ 2262. f_zhc(a:int, b:int, c:int)
+ 2263. f_aic(a:int, b:int_ptr@1, c:int)
+ 2264. f_bic(a:int, b:int_ptr@1, c:int)
+ 2265. f_cic(a:int, b:int, c:int)
+ 2266. f_dic(a:int, b:int_ptr@1, c:int)
+ 2267. f_eic(a:{ a:int, b:int }, b:int_ptr@1, c:int)
+ 2268. f_fic(a:{ a:int, b:int }, b:int_ptr@1, c:int)
+ 2269. f_gic(a:int, b:int, c:int)
+ 2270. f_hic(a:{ a:int, b:int }, b:int_ptr@1, c:int)
+ 2271. f_iic(a:{ a:int, b:int }, b:int, c:int)
+ 2272. f_jic(a:{ a:int, b:int }, b:int, c:int)
+ 2273. f_kic(a:{ a:int, b:int }, b:{ a:int, b:int }, c:int)
+ 2274. f_lic(a:{ a:int, b:int }, b:int, c:int)
+ 2275. f_mic(a:int_ptr, b:int) -> int
+ 2276. f_nic(a:int, b:int_ptr@1, c:int)
+ 2277. f_oic(a:{ a:int, b:int }, b:{ a:int, b:int }, c:int)
+ 2278. f_pic(a:int, b:int, c:int)
+ 2279. f_qic(a:{ a:int, b:int }, b:{ a:int, b:int }, c:int)
+ 2280. f_ric(a:{ a:int, b:int }, b:int, c:int)
+ 2281. f_sic(a:{ a:int, b:int }, b:int, c:int)
+ 2282. f_tic(a:{ a:int, b:int }, b:{ a:int, b:int }, c:int)
+ 2283. f_uic(a:{ a:int, b:int }, b:int, c:int)
+ 2284. f_vic(a:int_ptr, b:int_ptr@1, c:int)
+ 2285. f_wic(a:int_ptr, b:int_ptr@1, c:int)
+ 2286. f_xic(a:int, b:int, c:int)
+ 2287. f_yic(a:int_ptr, b:int_ptr@1, c:int)
+ 2288. f_zic(a:int_ptr, b:int_ptr@1, c:int)
+ 2289. f_ajc(a:int_ptr, b:int, c:int)
+ 2290. f_bjc(a:int_ptr, b:int, c:int)
+ 2291. f_cjc(a:int_ptr, b:int, c:int)
+ 2292. f_djc(a:int, b:int_ptr@1, c:int)
+ 2293. f_ejc(a:int_ptr, b:int, c:int)
+ 2294. f_fjc(a:int, b:int, c:int)
+ 2295. f_gjc(a:int_ptr, b:int, c:int)
+ 2296. f_hjc(a:int_ptr, b:int_ptr@1, c:int)
+ 2297. f_ijc(a:int_ptr, b:int, c:int)
+ 2298. f_jjc(a:int_ptr, b:int, c:int)
+ 2299. f_kjc(a:int_ptr, b:int, c:int)
+ 2300. f_ljc(a:short_ptr, b:ushort_ptr@1, c:int)
+ 2301. f_mjc(a:short_ptr, b:int, c:int)
+ 2302. f_njc(a:int, b:{ a:ubyte, b:ubyte, c:ubyte, d:ubyte, e:ubyte }, c:ubyte_ptr)
+ 2303. f_ojc(a:short_ptr, b:int, c:int)
+ 2304. f_pjc(a:short_ptr, b:ushort_ptr@1, c:int)
+ 2305. f_qjc(a:short_ptr, b:{ a:ubyte, b:ubyte, c:ubyte, d:ubyte, e:ubyte }, c:int)
+ 2306. f_rjc(a:int_ptr) -> int
+ 2307. f_sjc(a:short_ptr, b:{ a:ubyte, b:ubyte, c:ubyte, d:ubyte, e:ubyte }, c:int)
+ 2308. f_tjc(a:short_ptr, b:{ a:ubyte, b:ubyte, c:ubyte, d:ubyte, e:ubyte }, c:int)
+ 2309. f_ujc(a:{ a:byte, b:byte }, b:int, c:int)
+ 2310. f_vjc(a:short_ptr, b:int, c:int)
+ 2311. f_wjc(a:int, b:int, c:int)
+ 2312. f_xjc(a:short_ptr, b:int, c:int)
+ 2313. f_yjc(a:short_ptr, b:ushort_ptr@1, c:int)
+ 2314. f_zjc(a:short_ptr, b:{ a:ubyte, b:ubyte, c:ubyte, d:ubyte, e:ubyte }, c:int)
+ 2315. f_akc(a:short_ptr, b:int, c:int)
+ 2316. f_bkc(a:short_ptr, b:{ a:ubyte, b:ubyte, c:ubyte, d:ubyte, e:ubyte }, c:int)
+ 2317. f_ckc(a:int) -> int
+ 2318. f_dkc(a:int, b:int, c:int)
+ 2319. f_ekc(a:int, b:int, c:int)
+ 2320. f_fkc(a:int, b:int, c:int)
+ 2321. f_gkc(a:int, b:int, c:int)
+ 2322. f_hkc(a:int, b:int_ptr@1, c:int)
+ 2323. f_ikc(a:int, b:int_ptr@1, c:int)
+ 2324. f_jkc(a:int, b:int, c:int)
+ 2325. f_kkc(a:int, b:int_ptr@1, c:int)
+ 2326. f_lkc(a:int, b:int_ptr@1, c:int)
+ 2327. f_mkc(a:int, b:int, c:int)
+ 2328. f_nkc(a:int, b:int, c:int)
+ 2329. f_okc(a:int, b:int, c:int)
+ 2330. f_pkc(a:int, b:int_ptr@1, c:int)
+ 2331. f_qkc(a:int, b:int_ptr@1, c:int)
+ 2332. f_rkc(a:int, b:int, c:int)
+ 2333. f_skc(a:int, b:int_ptr@1, c:int)
+ 2334. f_tkc(a:{ a:int, b:int }, b:int_ptr@1, c:int)
+ 2335. f_ukc(a:{ a:int, b:int }, b:int_ptr@1, c:int)
+ 2336. f_vkc(a:int, b:int, c:int)
+ 2337. f_wkc(a:{ a:int, b:int }, b:int_ptr@1, c:int)
+ 2338. f_xkc(a:{ a:int, b:int }, b:int, c:int)
+ 2339. f_ykc(a:{ a:int, b:int }, b:int, c:int)
+ 2340. f_zkc(a:{ a:int, b:int }, b:{ a:int, b:int }, c:int)
+ 2341. f_alc(a:{ a:int, b:int }, b:int, c:int)
+ 2342. f_blc(a:int, b:int_ptr@1, c:int)
+ 2343. f_clc(a:{ a:int, b:int }, b:{ a:int, b:int }, c:int)
+ 2344. f_dlc(a:int, b:int, c:int)
+ 2345. f_elc(a:{ a:int, b:int }, b:{ a:int, b:int }, c:int)
+ 2346. f_flc(a:{ a:int, b:int }, b:int, c:int)
+ 2347. f_glc(a:{ a:int, b:int }, b:int, c:int)
+ 2348. f_hlc(a:{ a:int, b:int }, b:{ a:int, b:int }, c:int)
+ 2349. f_ilc(a:{ a:int, b:int }, b:int, c:int)
+ 2350. f_jlc(a:int_ptr, b:int_ptr@1, c:int)
+ 2351. f_klc(a:int_ptr, b:int_ptr@1, c:int)
+ 2352. f_llc(a:int, b:{ a:ubyte, b:ubyte, c:ubyte, d:ubyte, e:ubyte, f:ubyte, g:ubyte }, c:int)
+ 2353. f_mlc(a:int_ptr, b:int_ptr@1, c:int)
+ 2354. f_nlc(a:int_ptr, b:int, c:int)
+ 2355. f_olc(a:int_ptr, b:int_ptr, c:int)
+ 2356. f_plc(a:int_ptr, b:int_ptr, c:int)
+ 2357. f_qlc(a:int_ptr, b:int_ptr, c:int)
+ 2358. f_rlc(a:int, b:int, c:int)
+ 2359. f_slc(a:int_ptr, b:int_ptr, c:int)
+ 2360. f_tlc(a:int, b:int, c:int)
+ 2361. f_ulc(a:int_ptr, b:int_ptr, c:int)
+ 2362. f_vlc(a:int_ptr, b:int, c:int)
+ 2363. f_wlc(a:int_ptr, b:int_ptr, c:int)
+ 2364. f_xlc(a:int_ptr, b:int_ptr, c:int)
+ 2365. f_ylc(a:int_ptr, b:int_ptr, c:int)
+ 2366. f_zlc(a:long_ptr@4, b:int)
+ 2367. f_amc(a:long_ptr@4, b:int)
+ 2368. f_bmc(a:long_ptr@4, b:int)
+ 2369. f_cmc(a:long_ptr@4, b:int)
+ 2370. f_dmc(a:int_ptr, b:ubyte_ptr, c:int)
+ 2371. f_emc(a:int_ptr, b:ubyte_ptr, c:int)
+ 2372. f_fmc(a:{ a:byte, b:byte, c:byte, d:byte }, b:{ a:ubyte, b:ubyte, c:ubyte, d:ubyte }, c:int)
+ 2373. f_gmc(a:{ a:byte, b:byte, c:byte, d:byte }, b:{ a:ubyte, b:ubyte, c:ubyte, d:ubyte }, c:int)
+ 2374. f_hmc(a:int_ptr, b:int, c:int)
+ 2375. f_imc(a:int_ptr, b:int, c:int)
+ 2376. f_jmc(a:{ a:byte, b:byte, c:byte, d:byte, e:byte, f:byte, g:byte, h:byte }, b:int)
+ 2377. f_kmc(a:{ a:byte, b:byte, c:byte, d:byte, e:byte, f:byte, g:byte, h:byte, i:byte, j:byte, k:byte, l:byte, m:byte, n:byte, o:byte, p:byte }, b:int)
+ 2378. f_lmc(a:{ a:byte, b:byte, c:byte, d:byte }, b:int, c:{ a:byte, b:byte, c:byte, d:byte })
+ 2379. f_mmc(a:int, b:int, c:int)
+ 2380. f_nmc(a:{ a:byte, b:byte, c:byte, d:byte }, b:int, c:{ a:byte, b:byte, c:byte, d:byte })
+ 2381. f_omc(a:{ a:byte, b:byte, c:byte, d:byte }, b:{ a:ubyte, b:ubyte, c:ubyte, d:ubyte }, c:{ a:byte, b:byte, c:byte, d:byte })
+ 2382. f_pmc(a:{ a:byte, b:byte, c:byte, d:byte }, b:int, c:{ a:byte, b:byte, c:byte, d:byte })
+ 2383. f_qmc(a:int, b:int, c:int)
+ 2384. f_rmc(a:int, b:int)
+ 2385. f_smc(a:{ a:byte, b:byte, c:byte, d:byte }, b:int_ptr, c:int, d:int)
+ 2386. f_tmc(a:{ a:byte, b:byte, c:byte, d:byte }, b:{ a:int, b:int, c:int, d:int }, c:int, d:int)
+ 2387. f_umc(a:int, b:int, c:int, d:int)
+ 2388. f_vmc(a:int, b:int, c:int, d:int)
+ 2389. f_wmc(a:int, b:int, c:int, d:int)
+ 2390. f_xmc(a:int, b:int, c:int, d:int)
+ 2391. f_ymc(a:{ a:int, b:int, c:int, d:int }, b:int)
+ 2392. f_zmc(a:int, b:int)
+ 2393. f_anc(a:{ a:int, b:int, c:int, d:int }, b:int)
+ 2394. f_bnc(a:{ a:int, b:int, c:int, d:int }, b:int)
+ 2395. f_cnc(a:long_ptr@4, b:int)
+ 2396. f_dnc(a:{ a:byte, b:byte, c:byte, d:byte }, b:int, c:int)
+ 2397. f_enc(a:{ a:byte, b:byte, c:byte, d:byte, e:byte, f:byte, g:byte, h:byte }, b:ubyte_ptr, c:int)
+ 2398. f_fnc(a:{ a:byte, b:byte, c:byte, d:byte, e:byte, f:byte, g:byte, h:byte }, b:ubyte_ptr, c:int, d:ubyte_ptr, e:int)
+ 2399. f_gnc(a:{ a:int, b:int, c:int, d:int }, b:int)
+ 2400. f_hnc(a:int, b:int, c:int)
+ 2401. f_inc(a:int, b:ubyte_ptr, c:int)
+ 2402. f_jnc(a:{ a:byte, b:byte, c:byte, d:byte, e:byte, f:byte, g:byte, h:byte }, b:ubyte_ptr, c:{ a:ubyte, b:ubyte, c:ubyte, d:ubyte, e:ubyte, f:ubyte, g:ubyte, h:ubyte, i:ubyte }, d:int, e:int)
+ 2403. f_knc(a:{ a:int, b:int, c:int, d:int }, b:int)
+ 2404. f_lnc(a:long_ptr@4, b:int)
+ 2405. f_mnc(a:{ a:int, b:int }, b:{ a:int, b:int })
+ 2406. f_nnc(a:int_ptr, b:int) -> int
+ 2407. f_onc(a:{ a:int, b:int }, b:int)
+ 2408. f_pnc(a:{ a:int, b:int }, b:{ a:int, b:int })
+ 2409. f_qnc(a:int_ptr, b:int)
+ 2410. f_rnc(a:int_ptr, b:int)
+ 2411. f_snc(a:{ a:int, b:int }, b:int)
+ 2412. f_tnc(a:{ a:int, b:int }, b:int)
+ 2413. f_unc(a:long_ptr@4, b:int)
+ 2414. f_vnc(a:{ a:int, b:int }, b:{ a:int, b:int })
+ 2415. f_wnc(a:{ a:int, b:int }, b:int)
+ 2416. f_xnc(a:int, b:int)
+ 2417. f_ync(a:int_ptr, b:int)
+ 2418. f_znc(a:{ a:int, b:int }, b:int)
+ 2419. f_aoc(a:{ a:int, b:int }, b:int)
+ 2420. f_boc(a:{ a:int, b:int }, b:int)
+ 2421. f_coc(a:{ a:int, b:int }, b:int)
+ 2422. f_doc(a:{ a:byte, b:byte, c:byte, d:byte, e:byte, f:byte, g:byte, h:byte }, b:int)
+ 2423. f_eoc(a:{ a:byte, b:byte, c:byte, d:byte, e:byte, f:byte, g:byte, h:byte }, b:int)
+ 2424. f_foc(a:{ a:int, b:int }, b:int)
+ 2425. f_goc(a:{ a:int, b:int }, b:int)
+ 2426. f_hoc(a:{ a:int, b:int }, b:{ a:int, b:int }, c:int, d:int)
+ 2427. f_ioc(a:{ a:int, b:int }, b:{ a:ubyte, b:ubyte, c:ubyte, d:ubyte, e:ubyte, f:ubyte, g:ubyte, h:ubyte, i:ubyte }, c:int, d:int)
+ 2428. f_joc(a:{ a:byte, b:byte, c:byte, d:byte, e:byte, f:byte, g:byte, h:byte }, b:int, c:{ a:byte, b:byte, c:byte, d:byte, e:byte, f:byte, g:byte, h:byte }, d:int)
+ 2429. f_koc(a:{ a:byte, b:byte, c:byte, d:byte, e:byte, f:byte, g:byte, h:byte }, b:{ a:byte, b:byte, c:byte, d:byte, e:byte, f:byte, g:byte, h:byte }, c:int, d:{ a:byte, b:byte, c:byte, d:byte, e:byte, f:byte, g:byte, h:byte })
+ 2430. f_loc(a:{ a:byte, b:byte, c:byte, d:byte, e:byte, f:byte, g:byte, h:byte }, b:{ a:byte, b:byte, c:byte, d:byte, e:byte, f:byte, g:byte, h:byte }, c:int, d:{ a:byte, b:byte, c:byte, d:byte, e:byte, f:byte, g:byte, h:byte })
+ 2431. f_moc(a:{ a:byte, b:byte, c:byte, d:byte, e:byte, f:byte, g:byte, h:byte }, b:int, c:int, d:{ a:byte, b:byte, c:byte, d:byte, e:byte, f:byte, g:byte, h:byte })
+ 2432. f_noc(a:{ a:byte, b:byte, c:byte, d:byte, e:byte, f:byte, g:byte, h:byte }, b:int, c:int, d:int)
+ 2433. f_ooc(a:{ a:byte, b:byte, c:byte, d:byte, e:byte, f:byte, g:byte, h:byte }, b:{ a:byte, b:byte, c:byte, d:byte, e:byte, f:byte, g:byte, h:byte }, c:int, d:{ a:byte, b:byte, c:byte, d:byte, e:byte, f:byte, g:byte, h:byte })
+ 2434. f_poc(a:{ a:int, b:int }, b:int, c:ubyte_ptr, d:int)
+ 2435. f_qoc(a:{ a:int, b:int }, b:{ a:ubyte, b:ubyte, c:ubyte, d:ubyte, e:ubyte, f:ubyte, g:ubyte, h:ubyte, i:ubyte }, c:int, d:int)
+ 2436. f_roc(a:long_ptr@4, b:int, c:int, d:int)
+ 2437. f_soc(a:int, b:{ a:ubyte, b:ubyte, c:ubyte, d:ubyte, e:ubyte, f:ubyte, g:ubyte, h:ubyte, i:ubyte }, c:int, d:int)
+ 2438. f_toc(a:int_ptr, b:int, c:int)
+ 2439. f_uoc(a:int_ptr, b:int, c:int)
+ 2440. f_voc(a:int_ptr, b:ubyte_ptr, c:int)
+ 2441. f_woc(a:int_ptr, b:ubyte_ptr, c:int)
+ 2442. f_xoc(a:{ a:byte, b:byte, c:byte, d:byte }, b:{ a:ubyte, b:ubyte, c:ubyte, d:ubyte }, c:{ a:byte, b:byte, c:byte, d:byte })
+ 2443. f_yoc(a:{ a:byte, b:byte, c:byte, d:byte }, b:int, c:int)
+ 2444. f_zoc(a:{ a:byte, b:byte, c:byte, d:byte }, b:int, c:int)
+ 2445. f_apc(a:{ a:byte, b:byte, c:byte, d:byte }, b:ubyte_ptr, c:{ a:byte, b:byte, c:byte, d:byte })
+ 2446. f_bpc(a:{ a:byte, b:byte, c:byte, d:byte }, b:{ a:ubyte, b:ubyte, c:ubyte }, c:int)
+ 2447. f_cpc(a:{ a:byte, b:byte, c:byte, d:byte }, b:int, c:{ a:byte, b:byte, c:byte, d:byte })
+ 2448. f_dpc(a:int_ptr, b:ubyte_ptr, c:int)
+ 2449. f_epc(a:int_ptr, b:{ a:ubyte, b:ubyte, c:ubyte, d:ubyte }, c:int)
+ 2450. f_fpc(a:{ a:long, b:long, c:long, d:long }, b:int)
+ 2451. f_gpc(a:{ a:short, b:short, c:short, d:short, e:short, f:short, g:short, h:short, i:short, j:short, k:short, l:short, m:short, n:short, o:short, p:short }, b:ushort_ptr)
+ 2452. f_hpc(a:{ a:long, b:long }, b:{ a:long, b:long })
+ 2453. f_ipc(a:{ a:long, b:long }, b:int)
+ 2454. f_jpc(a:{ a:long, b:long }, b:int)
+ 2455. f_kpc(a:{ a:long, b:long }, b:int)
+ 2456. f_lpc(a:{ a:long, b:long }, b:int)
+ 2457. f_mpc(a:{ a:long, b:long }, b:int)
+ 2458. f_npc(a:{ a:short, b:short, c:short, d:short, e:short, f:short, g:short, h:short }, b:ushort_ptr)
+ 2459. f_opc(a:{ a:short, b:short, c:short, d:short, e:short, f:short, g:short, h:short }, b:ushort_ptr)
+ 2460. f_ppc(a:{ a:long, b:long }, b:int, c:int, d:int)
+ 2461. f_qpc(a:long_ptr, b:int, c:int)
+ 2462. f_rpc(a:{ a:long, b:long, c:long, d:long }, b:int)
+ 2463. f_spc(a:{ a:short, b:short, c:short, d:short, e:short, f:short, g:short, h:short, i:short, j:short, k:short, l:short, m:short, n:short, o:short, p:short }, b:ushort_ptr)
+ 2464. f_tpc(a:{ a:long, b:long }, b:{ a:long, b:long })
+ 2465. f_upc(a:{ a:long, b:long }, b:int)
+ 2466. f_vpc(a:{ a:long, b:long }, b:int)
+ 2467. f_wpc(a:{ a:long, b:long }, b:int)
+ 2468. f_xpc(a:{ a:long, b:long }, b:int)
+ 2469. f_ypc(a:{ a:long, b:long }, b:int)
+ 2470. f_zpc(a:{ a:short, b:short, c:short, d:short, e:short, f:short, g:short, h:short }, b:ushort_ptr)
+ 2471. f_aqc(a:{ a:short, b:short, c:short, d:short, e:short, f:short, g:short, h:short }, b:ushort_ptr)
+ 2472. f_bqc(a:{ a:long, b:long }, b:int, c:int, d:int)
+ 2473. f_cqc(a:long_ptr, b:int, c:int)
+ 2474. f_dqc(a:{ a:long, b:long, c:long, d:long }, b:int)
+ 2475. f_eqc(a:{ a:short, b:short, c:short, d:short, e:short, f:short, g:short, h:short, i:short, j:short, k:short, l:short, m:short, n:short, o:short, p:short }, b:ushort_ptr)
+ 2476. f_fqc(a:{ a:long, b:long }, b:{ a:long, b:long })
+ 2477. f_gqc(a:{ a:long, b:long }, b:int)
+ 2478. f_hqc(a:{ a:long, b:long }, b:int)
+ 2479. f_iqc(a:{ a:long, b:long }, b:int)
+ 2480. f_jqc(a:{ a:long, b:long }, b:int)
+ 2481. f_kqc(a:{ a:long, b:long }, b:int)
+ 2482. f_lqc(a:{ a:short, b:short, c:short, d:short, e:short, f:short, g:short, h:short }, b:ushort_ptr)
+ 2483. f_mqc(a:{ a:short, b:short, c:short, d:short, e:short, f:short, g:short, h:short }, b:ushort_ptr)
+ 2484. f_nqc(a:{ a:long, b:long }, b:int, c:int, d:int)
+ 2485. f_oqc(a:long_ptr, b:int, c:int)
+ 2486. f_pqc(a:{ a:long, b:long, c:long, d:long }, b:int)
+ 2487. f_qqc(a:{ a:short, b:short, c:short, d:short, e:short, f:short, g:short, h:short, i:short, j:short, k:short, l:short, m:short, n:short, o:short, p:short }, b:ushort_ptr)
+ 2488. f_rqc(a:{ a:long, b:long }, b:{ a:long, b:long })
+ 2489. f_sqc(a:{ a:long, b:long }, b:int)
+ 2490. f_tqc(a:{ a:long, b:long }, b:int)
+ 2491. f_uqc(a:{ a:long, b:long }, b:int)
+ 2492. f_vqc(a:{ a:long, b:long }, b:int)
+ 2493. f_wqc(a:{ a:long, b:long }, b:int)
+ 2494. f_xqc(a:{ a:short, b:short, c:short, d:short, e:short, f:short, g:short, h:short }, b:ushort_ptr)
+ 2495. f_yqc(a:{ a:short, b:short, c:short, d:short, e:short, f:short, g:short, h:short }, b:ushort_ptr)
+ 2496. f_zqc(a:{ a:long, b:long }, b:int, c:int, d:int)
+ 2497. f_arc(a:long_ptr, b:int, c:int)
+ 2498. f_brc(a:int, b:int) -> int
+ 2499. f_crc(a:int, b:int, c:int, d:int, e:{ a:byte, b:byte, c:byte, d:byte })
+ 2500. f_drc(a:int, b:int, c:int, d:int)
+ 2501. f_erc(a:int, b:int, c:int, d:int, e:{ a:byte, b:byte, c:byte, d:byte })
+ 2502. f_frc(a:int, b:int, c:int, d:int)
+ 2503. f_grc(a:int, b:int, c:byte_ptr, d:int)
+ 2504. f_hrc(a:int, b:int, c:int, d:int, e:int)
+ 2505. f_irc(a:int, b:int, c:int, d:int, e:int)
+ 2506. f_jrc(a:short_ptr, b:int)
+ 2507. f_krc(a:short_ptr, b:int)
+ 2508. f_lrc(a:int, b:{ a:ubyte, b:ubyte, c:ubyte, d:ubyte, e:ubyte, f:ubyte, g:ubyte, h:ubyte }, c:int, d:int, e:int, f:int, g:int, h:int)
+ 2509. f_mrc(a:int, b:{ a:ubyte, b:ubyte, c:ubyte, d:ubyte }, c:int, d:int, e:int, f:int, g:int, h:int)
+ 2510. f_nrc(a:int, b:{ a:ubyte, b:ubyte }, c:int, d:int, e:int, f:int, g:int, h:int)
+ 2511. f_orc(a:int, b:int, c:int, d:int, e:int, f:int)
+ 2512. f_prc(a:int, b:int, c:int, d:int, e:int, f:int)
+ 2513. f_qrc(a:int, b:int, c:int, d:int, e:int, f:int)
+ 2514. f_rrc(a:int, b:int, c:int, d:int, e:int, f:int)
+ 2515. f_src(a:int, b:{ a:ubyte, b:ubyte, c:ubyte, d:ubyte, e:ubyte, f:ubyte, g:ubyte, h:ubyte, i:ubyte, j:ubyte, k:ubyte, l:ubyte, m:ubyte, n:ubyte, o:ubyte, p:ubyte }, c:int, d:int, e:int, f:int, g:int, h:int)
+ 2516. f_trc(a:int, b:int, c:int, d:int, e:int)
+ 2517. f_urc(a:int, b:int, c:int, d:int, e:int)
+ 2518. f_vrc(a:int, b:int, c:int, d:int, e:int)
+ 2519. f_wrc(a:int, b:int, c:int, d:int)
+ 2520. f_xrc(a:int, b:int, c:int, d:int)
+ 2521. f_yrc(a:int, b:int, c:int, d:int)
+ 2522. f_zrc(a:int, b:int, c:byte_ptr, d:int, e:{ a:byte, b:byte, c:byte, d:byte })
+ 2523. f_asc(a:int, b:int, c:int, d:int, e:int)
+ 2524. f_bsc(a:int, b:int_ptr, c:ushort_ptr, d:int, e:ubyte_ptr)
+ 2525. f_csc(a:int, b:int, c:int, d:int, e:int)
+ 2526. f_dsc(a:short_ptr, b:{ a:short, b:short, c:short, d:short, e:short, f:short, g:short, h:short, i:short, j:short, k:short, l:short, m:short, n:short, o:short, p:short }, c:int)
+ 2527. f_esc(a:int, b:int, c:int, d:int, e:{ a:byte, b:byte, c:byte, d:byte })
+ 2528. f_fsc(a:int, b:int, c:int, d:int)
+ 2529. f_gsc(a:int, b:int, c:int, d:int, e:{ a:byte, b:byte, c:byte, d:byte })
+ 2530. f_hsc(a:int, b:int, c:int, d:int)
+ 2531. f_isc(a:int, b:short_ptr, c:int, d:int)
+ 2532. f_jsc(a:int, b:int, c:int, d:int, e:int)
+ 2533. f_ksc(a:int, b:int, c:int, d:int, e:int)
+ 2534. f_lsc(a:int, b:{ a:ushort, b:ushort, c:ushort, d:ushort, e:ushort, f:ushort, g:ushort, h:ushort }, c:int, d:int, e:int, f:int, g:int, h:int)
+ 2535. f_msc(a:int, b:{ a:ushort, b:ushort, c:ushort, d:ushort }, c:int, d:int, e:int, f:int, g:int, h:int)
+ 2536. f_nsc(a:int, b:{ a:ushort, b:ushort }, c:int, d:int, e:int, f:int, g:int, h:int)
+ 2537. f_osc(a:int, b:int, c:int, d:int, e:int, f:int)
+ 2538. f_psc(a:int, b:int, c:int, d:int, e:int, f:int)
+ 2539. f_qsc(a:int, b:int, c:int, d:int, e:int, f:int)
+ 2540. f_rsc(a:int, b:int, c:int, d:int, e:int, f:int)
+ 2541. f_ssc(a:int, b:{ a:ushort, b:ushort, c:ushort, d:ushort, e:ushort, f:ushort, g:ushort, h:ushort, i:ushort, j:ushort, k:ushort, l:ushort, m:ushort, n:ushort, o:ushort, p:ushort }, c:int, d:int, e:int, f:int, g:int, h:int)
+ 2542. f_tsc(a:int, b:int, c:int, d:int, e:int)
+ 2543. f_usc(a:int, b:int, c:int, d:int, e:int)
+ 2544. f_vsc(a:int, b:int, c:int, d:int, e:int)
+ 2545. f_wsc(a:int, b:int, c:int, d:int)
+ 2546. f_xsc(a:int, b:int, c:int, d:int)
+ 2547. f_ysc(a:int, b:int, c:int, d:int)
+ 2548. f_zsc(a:int, b:int, c:int, d:int, e:{ a:byte, b:byte, c:byte, d:byte })
+ 2549. f_atc(a:int, b:int_ptr, c:int)
+ 2550. f_btc(a:int, b:int, c:int, d:int, e:int)
+ 2551. f_ctc(a:int, b:int, c:int, d:int, e:int)
+ 2552. f_dtc(a:int, b:int, c:int, d:int, e:int)
+ 2553. f_etc(a:int, b:int, c:int, d:int, e:{ a:byte, b:byte, c:byte, d:byte })
+ 2554. f_ftc(a:int, b:int, c:int, d:int)
+ 2555. f_gtc(a:int, b:int, c:int, d:int, e:{ a:byte, b:byte, c:byte, d:byte })
+ 2556. f_htc(a:int, b:int, c:int, d:int)
+ 2557. f_itc(a:int, b:short_ptr, c:int, d:int)
+ 2558. f_jtc(a:int, b:int, c:int, d:int, e:int)
+ 2559. f_ktc(a:int, b:int, c:int, d:int, e:int)
+ 2560. f_ltc(a:int, b:{ a:ushort, b:ushort, c:ushort, d:ushort, e:ushort, f:ushort, g:ushort, h:ushort }, c:int, d:int, e:int, f:int, g:int, h:int)
+ 2561. f_mtc(a:int, b:{ a:ushort, b:ushort, c:ushort, d:ushort }, c:int, d:int, e:int, f:int, g:int, h:int)
+ 2562. f_ntc(a:int, b:{ a:ushort, b:ushort }, c:int, d:int, e:int, f:int, g:int, h:int)
+ 2563. f_otc(a:int, b:int, c:int, d:int, e:int, f:int)
+ 2564. f_ptc(a:int, b:int, c:int, d:int, e:int, f:int)
+ 2565. f_qtc(a:int, b:int, c:int, d:int, e:int, f:int)
+ 2566. f_rtc(a:int, b:int, c:int, d:int, e:int, f:int)
+ 2567. f_stc(a:int, b:{ a:ushort, b:ushort, c:ushort, d:ushort, e:ushort, f:ushort, g:ushort, h:ushort, i:ushort, j:ushort, k:ushort, l:ushort, m:ushort, n:ushort, o:ushort, p:ushort }, c:int, d:int, e:int, f:int, g:int, h:int)
+ 2568. f_ttc(a:int, b:int, c:int, d:int, e:int)
+ 2569. f_utc(a:int, b:int, c:int, d:int, e:int)
+ 2570. f_vtc(a:int, b:int, c:int, d:int, e:int)
+ 2571. f_wtc(a:int, b:int, c:int, d:int)
+ 2572. f_xtc(a:int, b:int, c:int, d:int)
+ 2573. f_ytc(a:int, b:int, c:int, d:int)
+ 2574. f_ztc(a:int, b:int, c:int, d:int, e:{ a:byte, b:byte, c:byte, d:byte })
+ 2575. f_auc(a:int, b:int_ptr, c:int)
+ 2576. f_buc(a:int, b:int, c:int, d:int, e:int)
+ 2577. f_cuc(a:int, b:int, c:int, d:int, e:int)
+ 2578. f_duc(a:int, b:int, c:int, d:int, e:int)
+ 2579. f_euc(a:int, b:int, c:int, d:int, e:{ a:byte, b:byte, c:byte, d:byte })
+ 2580. f_fuc(a:int, b:int, c:int, d:int)
+ 2581. f_guc(a:int, b:int, c:int, d:int, e:{ a:byte, b:byte, c:byte, d:byte })
+ 2582. f_huc(a:int_ptr, b:int_ptr) -> int
+ 2583. f_iuc(a:int, b:int, c:int, d:int)
+ 2584. f_juc(a:int, b:short_ptr, c:int, d:int)
+ 2585. f_kuc(a:int, b:int, c:int, d:int, e:int)
+ 2586. f_luc(a:int, b:int, c:int, d:int, e:int)
+ 2587. f_muc(a:int, b:{ a:ushort, b:ushort, c:ushort, d:ushort, e:ushort, f:ushort, g:ushort, h:ushort }, c:int, d:int, e:int, f:int, g:int, h:int)
+ 2588. f_nuc(a:int, b:{ a:ushort, b:ushort, c:ushort, d:ushort }, c:int, d:int, e:int, f:int, g:int, h:int)
+ 2589. f_ouc(a:int, b:{ a:ushort, b:ushort }, c:int, d:int, e:int, f:int, g:int, h:int)
+ 2590. f_puc(a:int, b:int, c:int, d:int, e:int, f:int)
+ 2591. f_quc(a:int, b:int, c:int, d:int, e:int, f:int)
+ 2592. f_ruc(a:int, b:int, c:int, d:int, e:int, f:int)
+ 2593. f_suc(a:int, b:int, c:int, d:int, e:int, f:int)
+ 2594. f_tuc(a:int, b:{ a:ushort, b:ushort, c:ushort, d:ushort, e:ushort, f:ushort, g:ushort, h:ushort, i:ushort, j:ushort, k:ushort, l:ushort, m:ushort, n:ushort, o:ushort, p:ushort }, c:int, d:int, e:int, f:int, g:int, h:int)
+ 2595. f_uuc(a:int, b:int, c:int, d:int, e:int)
+ 2596. f_vuc(a:int, b:int, c:int, d:int, e:int)
+ 2597. f_wuc(a:int, b:int, c:int, d:int, e:int)
+ 2598. f_xuc(a:int, b:int, c:int, d:int)
+ 2599. f_yuc(a:int, b:int, c:int, d:int)
+ 2600. f_zuc(a:int, b:int, c:int, d:int)
+ 2601. f_avc(a:int, b:int, c:int, d:int, e:{ a:byte, b:byte, c:byte, d:byte })
+ 2602. f_bvc(a:int, b:int_ptr, c:int)
+ 2603. f_cvc(a:int, b:int, c:int, d:int, e:int)
+ 2604. f_dvc(a:int, b:int, c:int, d:int, e:int)
+ 2605. f_evc(a:int, b:int, c:int, d:int, e:int)
+ 2606. f_fvc(a:int, b:int, c:int, d:int, e:{ a:byte, b:byte, c:byte, d:byte })
+ 2607. f_gvc(a:int, b:int, c:int, d:int)
+ 2608. f_hvc(a:int, b:int, c:int, d:int, e:{ a:byte, b:byte, c:byte, d:byte })
+ 2609. f_ivc(a:int, b:int, c:int, d:int)
+ 2610. f_jvc(a:int, b:short_ptr, c:int, d:int)
+ 2611. f_kvc(a:int, b:int, c:int, d:int, e:int)
+ 2612. f_lvc(a:int, b:int, c:int, d:int, e:int)
+ 2613. f_mvc(a:int, b:{ a:ushort, b:ushort, c:ushort, d:ushort, e:ushort, f:ushort, g:ushort, h:ushort }, c:int, d:int, e:int, f:int, g:int, h:int)
+ 2614. f_nvc(a:int, b:{ a:ushort, b:ushort, c:ushort, d:ushort }, c:int, d:int, e:int, f:int, g:int, h:int)
+ 2615. f_ovc(a:int, b:{ a:ushort, b:ushort }, c:int, d:int, e:int, f:int, g:int, h:int)
+ 2616. f_pvc(a:int, b:int, c:int, d:int, e:int, f:int)
+ 2617. f_qvc(a:int, b:int, c:int, d:int, e:int, f:int)
+ 2618. f_rvc(a:int, b:int, c:int, d:int, e:int, f:int)
+ 2619. f_svc(a:int, b:int, c:int, d:int, e:int, f:int)
+ 2620. f_tvc(a:int, b:{ a:ushort, b:ushort, c:ushort, d:ushort, e:ushort, f:ushort, g:ushort, h:ushort, i:ushort, j:ushort, k:ushort, l:ushort, m:ushort, n:ushort, o:ushort, p:ushort }, c:int, d:int, e:int, f:int, g:int, h:int)
+ 2621. f_uvc(a:int, b:int, c:int, d:int, e:int)
+ 2622. f_vvc(a:int, b:int, c:int, d:int, e:int)
+ 2623. f_wvc(a:int, b:int, c:int, d:int, e:int)
+ 2624. f_xvc(a:int, b:int, c:int, d:int)
+ 2625. f_yvc(a:int, b:int, c:int, d:int)
+ 2626. f_zvc(a:int, b:int, c:int, d:int)
+ 2627. f_awc(a:int, b:int, c:int, d:int, e:{ a:byte, b:byte, c:byte, d:byte })
+ 2628. f_bwc(a:int, b:int_ptr, c:int)
+ 2629. f_cwc(a:int, b:int, c:int, d:int, e:int)
+ 2630. f_dwc(a:int, b:int, c:int, d:int, e:int)
+ 2631. f_ewc(a:int, b:int, c:int, d:int, e:int)
+ 2632. f_fwc(a:int, b:int, c:int)
+ 2633. f_gwc(a:int, b:int, c:int)
+ 2634. f_hwc(a:int, b:ubyte_ptr, c:int)
+ 2635. f_iwc(a:int, b:ushort_ptr, c:int)
+ 2636. f_jwc(a:int, b:int)
+ 2637. f_kwc(a:int_ptr)
+ 2638. f_lwc(a:int_ptr) -> int
+ 2639. f_mwc(a:int, b:int_ptr, c:int_ptr, d:int) -> int
+ 2640. f_nwc(a:int) -> int
+ 2641. f_owc(a:int, b:int, c:int, d:ushort_ptr, e:int, f:{ a:short, b:short, c:short, d:short }, g:int, h:int, i:int, j:int)
+ 2642. f_pwc(a:ubyte_ptr, b:int, c:int, d:{ a:byte, b:byte, c:byte, d:byte }, e:int, f:int, g:int, h:int, i:int, j:int)
+ 2643. f_qwc(a:int, b:int, c:int)
+ 2644. f_rwc(a:int_ptr, b:{ a:short, b:short }, c:int, d:int, e:{ a:ushort, b:int }, f:int, g:int, h:int, i:int)
+ 2645. f_swc(a:int, b:{ a:ubyte, b:ubyte, c:ubyte, d:ubyte, e:ubyte, f:ubyte, g:ubyte, h:ubyte, i:ubyte, j:ubyte, k:ubyte, l:ubyte, m:ubyte, n:ubyte, o:ubyte, p:ubyte }, c:{ a:ubyte, b:ubyte, c:ubyte, d:ubyte, e:ubyte, f:ubyte, g:ubyte, h:ubyte, i:ubyte, j:ubyte, k:ubyte, l:ubyte, m:ubyte, n:ubyte, o:ubyte, p:ubyte }, d:int, e:int) -> int
+ 2646. f_twc(a:int, b:{ a:ushort, b:ushort }, c:ushort_ptr, d:int, e:int, f:int)
+ 2647. f_uwc(a:int, b:{ a:ubyte, b:ubyte }, c:int, d:int, e:int, f:ubyte_ptr)
+ 2648. f_vwc(a:int, b:{ a:ushort, b:ushort, c:ushort }, c:ushort_ptr, d:int, e:int, f:int)
+ 2649. f_wwc(a:int, b:{ a:ubyte, b:ubyte, c:ubyte }, c:ubyte_ptr, d:int, e:ubyte_ptr, f:int)
+ 2650. f_xwc(a:int, b:{ a:ushort, b:ushort, c:ushort, d:ushort, e:ushort }, c:ushort_ptr, d:int, e:int, f:int)
+ 2651. f_ywc(a:int, b:{ a:ubyte, b:ubyte, c:ubyte, d:ubyte, e:ubyte }, c:ubyte_ptr, d:int, e:ubyte_ptr, f:int)
+ 2652. f_zwc(a:int, b:{ a:ushort, b:ushort, c:ushort, d:ushort, e:ushort, f:ushort, g:ushort, h:ushort, i:ushort }, c:ushort_ptr, d:int, e:int, f:int)
+ 2653. f_axc(a:int, b:{ a:ubyte, b:ubyte, c:ubyte, d:ubyte, e:ubyte, f:ubyte, g:ubyte, h:ubyte, i:ubyte }, c:ubyte_ptr, d:int, e:ubyte_ptr, f:int)
+ 2654. f_bxc(a:int, b:{ a:ushort, b:ushort }, c:ushort_ptr, d:int, e:int, f:int)
+ 2655. f_cxc(a:int, b:{ a:ubyte, b:ubyte }, c:int, d:int, e:int, f:ubyte_ptr)
+ 2656. f_dxc(a:{ a:short, b:short }, b:{ a:ushort, b:ushort, c:ushort }, c:ushort_ptr, d:int, e:int, f:int)
+ 2657. f_exc(a:{ a:byte, b:byte }, b:{ a:ubyte, b:ubyte, c:ubyte }, c:int, d:int, e:ubyte_ptr, f:int)
+ 2658. f_fxc(a:{ a:short, b:short, c:short, d:short }, b:{ a:ushort, b:ushort, c:ushort, d:ushort, e:ushort }, c:ushort_ptr, d:int, e:int, f:int)
+ 2659. f_gxc(a:{ a:byte, b:byte, c:byte, d:byte }, b:{ a:ubyte, b:ubyte, c:ubyte, d:ubyte, e:ubyte }, c:int, d:int, e:ubyte_ptr, f:int)
+ 2660. f_hxc(a:{ a:short, b:short, c:short, d:short, e:short, f:short, g:short, h:short }, b:{ a:ushort, b:ushort, c:ushort, d:ushort, e:ushort, f:ushort, g:ushort, h:ushort, i:ushort }, c:ushort_ptr, d:int, e:int, f:int)
+ 2661. f_ixc(a:{ a:byte, b:byte, c:byte, d:byte, e:byte, f:byte, g:byte, h:byte }, b:{ a:ubyte, b:ubyte, c:ubyte, d:ubyte, e:ubyte, f:ubyte, g:ubyte, h:ubyte, i:ubyte }, c:int, d:int, e:ubyte_ptr, f:int)
+ 2662. f_jxc(a:int_ptr, b:int)
+ 2663. f_kxc(a:int, b:int)
+ 2664. f_lxc(a:int, b:int_ptr, c:int_ptr) -> int
+ 2665. f_mxc(a:int, b:int, c:int) -> int
+ 2666. f_nxc(a:int, b:int_ptr)
+ 2667. f_oxc(a:int_ptr, b:int_ptr) -> int
+ 2668. f_pxc(a:int_ptr) -> int
+ 2669. f_qxc(a:int_ptr)
+ 2670. f_rxc(a:int_ptr)
+ 2671. f_sxc(a:int, b:int_ptr) -> int
+ 2672. f_txc(a:int) -> int
+ 2673. f_uxc(a:int_ptr, b:long, c:int) -> long
+ 2674. f_vxc(a:int_ptr, b:int) -> int
+ 2675. f_wxc(a:int_ptr) -> int
+ 2676. f_xxc(a:int) -> int
+ 2677. f_yxc(a:int, b:int, c:int) -> int
+ 2678. f_zxc(a:int, b:int, c:int, d:int, e:int) -> int
+ 2679. f_ayc(a:int, b:int, c:int, d:int, e:int, f:int) -> int
+ 2680. f_byc(a:int_ptr, b:int)
+ 2681. f_cyc(a:int_ptr, b:int_ptr)
+ 2682. f_dyc(a:int_ptr, b:int)
+ 2683. f_eyc(a:int_ptr)
+ 2684. f_fyc(a:int_ptr) -> int
+ 2685. f_gyc(a:int, b:int_ptr, c:int_ptr, d:int) -> int
+ 2686. f_hyc(a:int_ptr, b:int)
+ 2687. f_iyc(a:int, b:int)
+ 2688. f_jyc(a:int, b:int, c:int, d:int)
+ 2689. f_kyc(a:int_ptr, b:int, c:int, d:int)
+ 2690. f_lyc(a:int_ptr, b:int)
+ 2691. f_myc(a:int) -> int
+ 2692. f_nyc(a:{ a:float, b:float, c:float, d:float, e:float, f:float, g:float, h:float, i:float, j:float, k:float, l:float, m:float, n:float, o:float, p:float }, b:int_ptr, c:int, d:int, e:int) -> int
+ 2693. f_oyc(a:int, b:int, c:int_ptr, d:int, e:{ a:int, b:int })
+ 2694. f_pyc(a:int_ptr) -> int
+ 2695. f_qyc(a:int_ptr, b:float_ptr, c:int, d:int, e:int, f:int) -> int
+ 2696. f_ryc(a:int_ptr, b:int, c:int, d:int, e:int)
+ 2697. f_syc(a:int_ptr, b:int) -> int
+ 2698. f_tyc(a:int, b:int, c:{ a:float, b:float, c:float, d:float, e:float, f:float, g:float, h:float }, d:{ a:float, b:float, c:float, d:float, e:float, f:float, g:float, h:float }, e:int)
+ 2699. f_uyc(a:int, b:int, c:{ a:float, b:float, c:float, d:float }, d:{ a:float, b:float, c:float, d:float }, e:int)
+ 2700. f_vyc(a:int, b:int, c:int, d:{ a:float, b:float }, e:{ a:float, b:float, c:float, d:float, e:float, f:float }, f:int, g:float, h:int)
+ 2701. f_wyc(a:int, b:int, c:int, d:int)
+ 2702. f_xyc(a:int, b:int, c:int, d:int)
+ 2703. f_yyc(a:int, b:{ a:float, b:float, c:float, d:float, e:float, f:float, g:float, h:float, i:float, j:float, k:float, l:float, m:float, n:float, o:float, p:float, q:float, r:float, s:float, t:float, u:float, v:float, w:float, x:float, y:float, z:float }, c:int, d:int, e:int)
+ 2704. f_zyc(a:{ a:float, b:float }, b:{ a:float, b:float }, c:float_ptr, d:int)
+ 2705. f_azc(a:float_ptr, b:{ a:float, b:float }, c:int)
+ 2706. f_bzc(a:int, b:{ a:int, b:int, c:int, d:int }, c:int, d:int_ptr) -> int
+ 2707. f_czc(a:int_ptr, b:{ a:int, b:int, c:int, d:int }, c:int, d:int_ptr) -> int
+ 2708. f_dzc(a:int_ptr, b:{ a:int, b:int, c:int, d:int, e:int, f:int }, c:int_ptr, d:int_ptr) -> int
+ 2709. f_ezc(a:int_ptr, b:int_ptr, c:int, d:{ a:int, b:int, c:int, d:int, e:int, f:int }) -> int
+ 2710. f_fzc(a:int, b:int, c:int, d:int, e:int, f:int, g:int, h:int)
+ 2711. f_gzc(a:int, b:int, c:int, d:int, e:int, f:int, g:int, h:int)
+ 2712. f_hzc(a:int, b:int, c:int, d:int, e:int, f:int, g:int, h:int)
+ 2713. f_izc(a:int, b:int, c:int, d:int, e:int, f:int, g:int, h:int)
+ 2714. f_jzc(a:int, b:int, c:int, d:int, e:int, f:int, g:int, h:int)
+ 2715. f_kzc(a:int, b:int, c:int, d:int, e:int, f:int, g:int, h:int)
+ 2716. f_lzc(a:int, b:int, c:int, d:int, e:int, f:int, g:int, h:int)
+ 2717. f_mzc(a:int, b:int, c:int, d:int, e:int, f:int, g:int, h:int)
+ 2718. f_nzc(a:{ a:ubyte, b:ubyte }, b:int, c:int, d:int, e:int, f:int, g:int, h:int)
+ 2719. f_ozc(a:{ a:ubyte, b:ubyte }, b:int, c:int, d:int, e:int, f:int, g:int, h:int)
+ 2720. f_pzc(a:{ a:ubyte, b:ubyte }, b:int, c:int, d:int, e:int, f:int, g:int, h:int)
+ 2721. f_qzc(a:{ a:ubyte, b:ubyte }, b:int, c:int, d:int, e:int, f:int, g:int, h:int)
+ 2722. f_rzc(a:int, b:int, c:int, d:int, e:int, f:int, g:int, h:int)
+ 2723. f_szc(a:int, b:int, c:int, d:int, e:int, f:int, g:int, h:int)
+ 2724. f_tzc(a:int, b:int, c:int, d:int, e:int, f:int, g:int, h:int)
+ 2725. f_uzc(a:int, b:int, c:int, d:int, e:int, f:int, g:int, h:int)
+ 2726. f_vzc(a:int, b:int, c:int, d:int, e:int, f:int, g:int, h:int)
+ 2727. f_wzc(a:int, b:int, c:int, d:int, e:int, f:int, g:int, h:int)
+ 2728. f_xzc(a:int, b:int, c:int, d:int, e:int, f:int, g:int, h:int)
+ 2729. f_yzc(a:int, b:int, c:int, d:int, e:int, f:int, g:int, h:int)
+ 2730. f_zzc(a:{ a:ubyte, b:ubyte, c:ubyte }, b:int, c:int, d:int, e:int, f:int, g:int, h:int)
+ 2731. f_aad(a:{ a:ubyte, b:ubyte, c:ubyte }, b:int, c:int, d:int, e:int, f:int, g:int, h:int)
+ 2732. f_bad(a:{ a:ubyte, b:ubyte, c:ubyte }, b:int, c:int, d:int, e:int, f:int, g:int, h:int)
+ 2733. f_cad(a:{ a:ubyte, b:ubyte, c:ubyte }, b:int, c:int, d:int, e:int, f:int, g:int, h:int)
+ 2734. f_dad(a:ushort_ptr@1, b:int, c:{ a:short, b:short, c:short, d:short, e:short, f:short }, d:int, e:int)
+ 2735. f_ead(a:ushort_ptr@1, b:int, c:{ a:short, b:short, c:short, d:short, e:short, f:short }, d:int, e:int)
+ 2736. f_fad(a:ushort_ptr@1, b:int, c:{ a:short, b:short, c:short, d:short, e:short, f:short }, d:int, e:int)
+ 2737. f_gad(a:ushort_ptr@1, b:int, c:{ a:short, b:short, c:short, d:short, e:short, f:short }, d:int, e:int)
+ 2738. f_had(a:ushort_ptr@1, b:int, c:{ a:short, b:short, c:short, d:short, e:short, f:short }, d:int, e:int)
+ 2739. f_iad(a:ushort_ptr@1, b:int, c:{ a:short, b:short, c:short, d:short, e:short, f:short }, d:int, e:int)
+ 2740. f_jad(a:ushort_ptr@1, b:int, c:{ a:short, b:short, c:short, d:short, e:short, f:short }, d:int, e:int)
+ 2741. f_kad(a:ushort_ptr@1, b:int, c:{ a:short, b:short, c:short, d:short, e:short, f:short }, d:int, e:int)
+ 2742. f_lad(a:{ a:ubyte, b:ubyte }, b:int, c:{ a:short, b:short, c:short, d:short, e:short, f:short }, d:int, e:int)
+ 2743. f_mad(a:{ a:ubyte, b:ubyte }, b:int, c:{ a:short, b:short, c:short, d:short, e:short, f:short }, d:int, e:int)
+ 2744. f_nad(a:{ a:ubyte, b:ubyte }, b:int, c:{ a:short, b:short, c:short, d:short, e:short, f:short }, d:int, e:int)
+ 2745. f_oad(a:{ a:ubyte, b:ubyte }, b:int, c:{ a:short, b:short, c:short, d:short, e:short, f:short }, d:int, e:int)
+ 2746. f_pad(a:ushort_ptr@1, b:ushort_ptr@1, c:int, d:int, e:int)
+ 2747. f_qad(a:ushort_ptr@1, b:ushort_ptr@1, c:int, d:int, e:int)
+ 2748. f_rad(a:ushort_ptr@1, b:ushort_ptr@1, c:int, d:int, e:int)
+ 2749. f_sad(a:ushort_ptr@1, b:ushort_ptr@1, c:int, d:int, e:int)
+ 2750. f_tad(a:ushort_ptr@1, b:ushort_ptr@1, c:int, d:int, e:int)
+ 2751. f_uad(a:ushort_ptr@1, b:ushort_ptr@1, c:int, d:int, e:int)
+ 2752. f_vad(a:ushort_ptr@1, b:ushort_ptr@1, c:int, d:int, e:int)
+ 2753. f_wad(a:ushort_ptr@1, b:ushort_ptr@1, c:int, d:int, e:int)
+ 2754. f_xad(a:{ a:ubyte, b:ubyte, c:ubyte }, b:ubyte_ptr, c:int, d:int, e:int)
+ 2755. f_yad(a:{ a:ubyte, b:ubyte, c:ubyte }, b:ubyte_ptr, c:int, d:int, e:int)
+ 2756. f_zad(a:{ a:ubyte, b:ubyte, c:ubyte }, b:ubyte_ptr, c:int, d:int, e:int)
+ 2757. f_abd(a:{ a:ubyte, b:ubyte, c:ubyte }, b:ubyte_ptr, c:int, d:int, e:int)
+ 2758. f_bbd(a:int, b:int, c:{ a:byte, b:byte, c:byte, d:byte, e:byte, f:byte }, d:int, e:int)
+ 2759. f_cbd(a:int, b:int, c:{ a:byte, b:byte, c:byte, d:byte, e:byte, f:byte }, d:int, e:int)
+ 2760. f_dbd(a:int, b:int, c:{ a:byte, b:byte, c:byte, d:byte, e:byte, f:byte }, d:int, e:int)
+ 2761. f_ebd(a:int, b:int, c:{ a:byte, b:byte, c:byte, d:byte, e:byte, f:byte }, d:int, e:int)
+ 2762. f_fbd(a:int, b:int, c:{ a:byte, b:byte, c:byte, d:byte, e:byte, f:byte }, d:int, e:int)
+ 2763. f_gbd(a:int, b:int, c:{ a:byte, b:byte, c:byte, d:byte, e:byte, f:byte }, d:int, e:int)
+ 2764. f_hbd(a:int, b:int, c:{ a:byte, b:byte, c:byte, d:byte, e:byte, f:byte }, d:int, e:int)
+ 2765. f_ibd(a:int, b:int, c:{ a:byte, b:byte, c:byte, d:byte, e:byte, f:byte }, d:int, e:int)
+ 2766. f_jbd(a:{ a:ubyte, b:ubyte }, b:int, c:{ a:byte, b:byte, c:byte, d:byte, e:byte, f:byte }, d:int, e:int)
+ 2767. f_kbd(a:{ a:ubyte, b:ubyte }, b:int, c:{ a:byte, b:byte, c:byte, d:byte, e:byte, f:byte }, d:int, e:int)
+ 2768. f_lbd(a:{ a:ubyte, b:ubyte }, b:int, c:{ a:byte, b:byte, c:byte, d:byte, e:byte, f:byte }, d:int, e:int)
+ 2769. f_mbd(a:{ a:ubyte, b:ubyte }, b:int, c:{ a:byte, b:byte, c:byte, d:byte, e:byte, f:byte }, d:int, e:int)
+ 2770. f_nbd(a:int, b:int, c:{ a:byte, b:byte, c:byte, d:byte, e:byte, f:byte, g:byte, h:byte, i:byte, j:byte, k:byte, l:byte }, d:int, e:int)
+ 2771. f_obd(a:int, b:int, c:{ a:byte, b:byte, c:byte, d:byte, e:byte, f:byte, g:byte, h:byte, i:byte, j:byte, k:byte, l:byte }, d:int, e:int)
+ 2772. f_pbd(a:int, b:int, c:{ a:byte, b:byte, c:byte, d:byte, e:byte, f:byte, g:byte, h:byte, i:byte, j:byte, k:byte, l:byte }, d:int, e:int)
+ 2773. f_qbd(a:int_ptr) -> int
+ 2774. f_rbd(a:int, b:int, c:{ a:byte, b:byte, c:byte, d:byte, e:byte, f:byte, g:byte, h:byte, i:byte, j:byte, k:byte, l:byte }, d:int, e:int)
+ 2775. f_sbd(a:int, b:int, c:{ a:byte, b:byte, c:byte, d:byte, e:byte, f:byte, g:byte, h:byte, i:byte, j:byte, k:byte, l:byte }, d:int, e:int)
+ 2776. f_tbd(a:int, b:int, c:{ a:byte, b:byte, c:byte, d:byte, e:byte, f:byte, g:byte, h:byte, i:byte, j:byte, k:byte, l:byte }, d:int, e:int)
+ 2777. f_ubd(a:int, b:int, c:{ a:byte, b:byte, c:byte, d:byte, e:byte, f:byte, g:byte, h:byte, i:byte, j:byte, k:byte, l:byte }, d:int, e:int)
+ 2778. f_vbd(a:int, b:int, c:{ a:byte, b:byte, c:byte, d:byte, e:byte, f:byte, g:byte, h:byte, i:byte, j:byte, k:byte, l:byte }, d:int, e:int)
+ 2779. f_wbd(a:{ a:ubyte, b:ubyte, c:ubyte }, b:ubyte_ptr, c:{ a:byte, b:byte, c:byte, d:byte, e:byte, f:byte, g:byte, h:byte, i:byte, j:byte, k:byte, l:byte }, d:int, e:int)
+ 2780. f_xbd(a:{ a:ubyte, b:ubyte, c:ubyte }, b:ubyte_ptr, c:{ a:byte, b:byte, c:byte, d:byte, e:byte, f:byte, g:byte, h:byte, i:byte, j:byte, k:byte, l:byte }, d:int, e:int)
+ 2781. f_ybd(a:{ a:ubyte, b:ubyte, c:ubyte }, b:ubyte_ptr, c:{ a:byte, b:byte, c:byte, d:byte, e:byte, f:byte, g:byte, h:byte, i:byte, j:byte, k:byte, l:byte }, d:int, e:int)
+ 2782. f_zbd(a:{ a:ubyte, b:ubyte, c:ubyte }, b:ubyte_ptr, c:{ a:byte, b:byte, c:byte, d:byte, e:byte, f:byte, g:byte, h:byte, i:byte, j:byte, k:byte, l:byte }, d:int, e:int)
+ 2783. f_acd(a:int, b:{ a:byte, b:byte, c:byte }, c:int, d:int)
+ 2784. f_bcd(a:int, b:int, c:int, d:int)
+ 2785. f_ccd(a:int, b:{ a:byte, b:byte, c:byte }, c:int, d:int)
+ 2786. f_dcd(a:{ a:ubyte, b:ubyte }, b:int, c:int, d:int)
+ 2787. f_ecd(a:{ a:ubyte, b:ubyte }, b:int, c:int, d:int)
+ 2788. f_fcd(a:int_ptr, b:int_ptr, c:int, d:int, e:int, f:int_ptr, g:int) -> int
+ 2789. f_gcd(a:int_ptr, b:int_ptr, c:int_ptr, d:int, e:int, f:int_ptr, g:int_ptr) -> int
+ 2790. f_hcd(a:int_ptr, b:int_ptr, c:int_ptr, d:int, e:int, f:{ a:int, b:int, c:int, d:int }, g:{ a:int, b:int, c:int, d:int }) -> int
+ 2791. f_icd(a:int_ptr, b:int_ptr, c:int_ptr, d:int, e:int, f:{ a:int, b:int, c:int }, g:{ a:int, b:int, c:int }) -> int
+ 2792. f_jcd(a:int_ptr, b:int_ptr, c:int_ptr, d:int, e:int, f:{ a:int, b:int, c:int, d:int }, g:{ a:int, b:int, c:int, d:int }) -> int
+ 2793. f_kcd(a:int_ptr, b:int_ptr, c:int_ptr, d:int, e:int, f:{ a:int, b:int, c:int }, g:{ a:int, b:int, c:int }) -> int
+ 2794. f_lcd(a:int, b:int, c:int, d:int, e:int, f:int_ptr, g:{ a:int, b:int }) -> int
+ 2795. f_mcd(a:int, b:int, c:int, d:int, e:int, f:int_ptr, g:{ a:int, b:int }) -> int
+ 2796. f_ncd(a:int, b:int, c:int, d:int, e:int, f:int_ptr, g:{ a:int, b:int }) -> int
+ 2797. f_ocd(a:int_ptr, b:int_ptr, c:int_ptr, d:int, e:int, f:int_ptr, g:int_ptr) -> int
+ 2798. f_pcd(a:int_ptr, b:int_ptr, c:int_ptr, d:int, e:int, f:int_ptr, g:int_ptr) -> int
+ 2799. f_qcd(a:int_ptr, b:int_ptr, c:int_ptr, d:int, e:int, f:int_ptr, g:int_ptr) -> int
+ 2800. f_rcd(a:int, b:int, c:int, d:int, e:int, f:int_ptr, g:{ a:int, b:int }) -> int
+ 2801. f_scd(a:int_ptr, b:{ a:int, b:int, c:int, d:int }, c:{ a:int, b:int, c:int, d:int }, d:int, e:int, f:{ a:int, b:int, c:int, d:int }, g:{ a:int, b:int, c:int, d:int }) -> int
+ 2802. f_tcd(a:int_ptr, b:{ a:int, b:int, c:int, d:int }, c:{ a:int, b:int, c:int, d:int }, d:int, e:int, f:{ a:int, b:int, c:int, d:int }, g:{ a:int, b:int, c:int, d:int }) -> int
+ 2803. f_ucd(a:int_ptr, b:int_ptr, c:int_ptr, d:int, e:int, f:{ a:int, b:int, c:int }, g:{ a:int, b:int, c:int }) -> int
+ 2804. f_vcd(a:int_ptr, b:int_ptr, c:int_ptr, d:int, e:int, f:int_ptr, g:int_ptr) -> int
+ 2805. f_wcd(a:int_ptr, b:int_ptr, c:int_ptr, d:int, e:int, f:int_ptr, g:int_ptr) -> int
+ 2806. f_xcd(a:int_ptr, b:int_ptr, c:int_ptr, d:int, e:int, f:{ a:int, b:int, c:int }, g:int) -> int
+ 2807. f_ycd(a:int_ptr, b:{ a:int, b:int, c:int, d:int }, c:{ a:int, b:int, c:int, d:int }, d:int, e:int, f:int_ptr, g:int_ptr) -> int
+ 2808. f_zcd(a:int_ptr, b:int, c:{ a:int, b:int, c:int, d:int }, d:int, e:int, f:int_ptr, g:int_ptr) -> int
+ 2809. f_add(a:int_ptr, b:int_ptr, c:int_ptr, d:int, e:int, f:{ a:int, b:int, c:int, d:int }, g:int) -> int
+ 2810. f_bdd(a:int, b:{ a:int, b:int, c:int }, c:{ a:int, b:int, c:int }, d:int, e:int, f:int_ptr, g:int_ptr) -> int
+ 2811. f_cdd(a:int_ptr) -> int
+ 2812. f_ddd(a:int_ptr, b:{ a:int, b:int, c:int }, c:{ a:int, b:int, c:int }, d:int, e:int, f:{ a:int, b:int, c:int, d:int }, g:{ a:int, b:int, c:int, d:int }) -> int
+ 2813. f_edd(a:int_ptr, b:int, c:int_ptr, d:int, e:int, f:int_ptr, g:int_ptr) -> int
+ 2814. f_fdd(a:int, b:{ a:int, b:int, c:int }, c:int, d:int, e:int, f:{ a:int, b:int }, g:int) -> int
+ 2815. f_gdd(a:int_ptr, b:{ a:int, b:int, c:int }, c:{ a:int, b:int, c:int }, d:int, e:int, f:{ a:int, b:int, c:int, d:int }, g:{ a:int, b:int, c:int, d:int }) -> int
+ 2816. f_hdd(a:int_ptr, b:int_ptr, c:int_ptr, d:int, e:int, f:{ a:int, b:int, c:int, d:int }, g:{ a:int, b:int, c:int, d:int }) -> int
+ 2817. f_idd(a:int_ptr, b:{ a:int, b:int, c:int }, c:{ a:int, b:int, c:int }, d:int, e:int, f:{ a:int, b:int }, g:int) -> int
+ 2818. f_jdd(a:int_ptr, b:int_ptr, c:{ a:int, b:int, c:int }, d:int, e:int, f:int_ptr, g:int_ptr) -> int
+ 2819. f_kdd(a:int_ptr, b:{ a:int, b:int, c:int }, c:{ a:int, b:int, c:int }, d:int, e:int, f:int_ptr, g:int_ptr) -> int
+ 2820. f_ldd(a:int_ptr, b:{ a:int, b:int, c:int }, c:{ a:int, b:int, c:int }, d:int, e:int, f:int_ptr, g:int_ptr) -> int
+ 2821. f_mdd(a:int_ptr, b:{ a:int, b:int, c:int }, c:{ a:int, b:int, c:int }, d:int, e:int, f:int_ptr, g:int_ptr) -> int
+ 2822. f_ndd(a:int, b:int, c:int, d:int, e:int, f:int, g:int) -> int
+ 2823. f_odd(a:int, b:int, c:int, d:int, e:int, f:int, g:int) -> int
+ 2824. f_pdd(a:int, b:int, c:int, d:int, e:int, f:int, g:int) -> int
+ 2825. f_qdd(a:int_ptr, b:{ a:int, b:int, c:int }, c:{ a:int, b:int, c:int }, d:int, e:int, f:int_ptr, g:int_ptr) -> int
+ 2826. f_rdd(a:int_ptr, b:{ a:int, b:int, c:int }, c:{ a:int, b:int, c:int }, d:int, e:int, f:int_ptr, g:int_ptr) -> int
+ 2827. f_sdd(a:int_ptr, b:{ a:int, b:int, c:int, d:int, e:int, f:int, g:int, h:int }, c:{ a:int, b:int, c:int }, d:int, e:int, f:int, g:int_ptr) -> int
+ 2828. f_tdd(a:int_ptr, b:{ a:int, b:int, c:int, d:int, e:int, f:int, g:int, h:int }, c:{ a:int, b:int, c:int, d:int }, d:int, e:int, f:int, g:int_ptr) -> int
+ 2829. f_udd(a:int_ptr, b:{ a:int, b:int, c:int, d:int, e:int, f:int, g:int, h:int }, c:{ a:int, b:int, c:int, d:int }, d:int, e:int, f:int, g:int_ptr) -> int
+ 2830. f_vdd(a:int_ptr, b:{ a:int, b:int, c:int }, c:{ a:int, b:int, c:int }, d:int, e:int, f:int_ptr, g:int_ptr) -> int
+ 2831. f_wdd(a:int_ptr, b:{ a:int, b:int, c:int }, c:{ a:int, b:int, c:int }, d:int, e:int, f:int_ptr, g:int_ptr) -> int
+ 2832. f_xdd(a:int, b:{ a:int, b:int }, c:{ a:int, b:int }, d:int, e:int, f:{ a:int, b:int, c:int }, g:{ a:int, b:int, c:int }) -> int
+ 2833. f_ydd(a:int, b:{ a:int, b:int }, c:{ a:int, b:int }, d:int, e:int, f:{ a:int, b:int, c:int }, g:{ a:int, b:int, c:int }) -> int
+ 2834. f_zdd(a:int_ptr, b:int_ptr, c:int_ptr, d:{ a:byte, b:byte }, e:int, f:{ a:int, b:int }, g:{ a:int, b:int }) -> int
+ 2835. f_aed(a:int_ptr, b:int_ptr, c:int_ptr, d:{ a:byte, b:byte }, e:int, f:{ a:int, b:int }, g:{ a:int, b:int }) -> int
+ 2836. f_bed(a:int_ptr, b:int_ptr, c:int_ptr, d:int, e:int, f:int_ptr, g:int_ptr) -> int
+ 2837. f_ced(a:int, b:int, c:int)
+ 2838. f_ded(a:int, b:int, c:int)
+ 2839. f_eed(a:int, b:int, c:int)
+ 2840. f_fed(a:int, b:int, c:int)
+ 2841. f_ged(a:int, b:int, c:int)
+ 2842. f_hed(a:int, b:int, c:int)
+ 2843. f_ied(a:int, b:int, c:int)
+ 2844. f_jed(a:int, b:int, c:int)
+ 2845. f_ked(a:int, b:int, c:int)
+ 2846. f_led(a:int, b:int, c:int)
+ 2847. f_med(a:int, b:int, c:int)
+ 2848. f_ned(a:int, b:int, c:int)
+ 2849. f_oed(a:int, b:int, c:int)
+ 2850. f_ped(a:ushort_ptr, b:{ a:byte, b:byte, c:byte }, c:int)
+ 2851. f_qed(a:int, b:int, c:int) -> int
+ 2852. f_red(a:ushort_ptr, b:{ a:byte, b:byte, c:byte, d:byte }, c:int)
+ 2853. f_sed(a:int, b:int, c:int)
+ 2854. f_ted(a:int, b:int, c:int)
+ 2855. f_ued(a:ushort_ptr, b:{ a:byte, b:byte, c:byte }, c:int)
+ 2856. f_ved(a:ushort_ptr, b:short_ptr, c:int)
+ 2857. f_wed(a:ushort_ptr, b:{ a:byte, b:byte, c:byte, d:byte }, c:int)
+ 2858. f_xed(a:int, b:int, c:int)
+ 2859. f_yed(a:int, b:int, c:int)
+ 2860. f_zed(a:int_ptr, b:short_ptr, c:int)
+ 2861. f_afd(a:int_ptr, b:short_ptr, c:int)
+ 2862. f_bfd(a:int, b:int, c:int)
+ 2863. f_cfd(a:int, b:int, c:int)
+ 2864. f_dfd(a:int, b:int, c:int)
+ 2865. f_efd(a:int, b:int, c:int)
+ 2866. f_ffd(a:int, b:int, c:int)
+ 2867. f_gfd(a:int, b:int, c:int)
+ 2868. f_hfd(a:{ a:ubyte, b:ubyte, c:ubyte }, b:short_ptr, c:int)
+ 2869. f_ifd(a:{ a:ubyte, b:ubyte, c:ubyte }, b:short_ptr, c:int)
+ 2870. f_jfd(a:{ a:ubyte, b:ubyte, c:ubyte }, b:{ a:byte, b:byte, c:byte }, c:int)
+ 2871. f_kfd(a:int_ptr, b:short_ptr, c:int)
+ 2872. f_lfd(a:int_ptr, b:short_ptr, c:int)
+ 2873. f_mfd(a:{ a:ubyte, b:ubyte, c:ubyte }, b:{ a:byte, b:byte, c:byte, d:byte }, c:int)
+ 2874. f_nfd(a:{ a:ubyte, b:ubyte, c:ubyte }, b:short_ptr, c:int)
+ 2875. f_ofd(a:{ a:ubyte, b:ubyte, c:ubyte }, b:short_ptr, c:int)
+ 2876. f_pfd(a:int, b:int, c:int)
+ 2877. f_qfd(a:ushort_ptr, b:{ a:byte, b:byte, c:byte, d:byte }, c:int)
+ 2878. f_rfd(a:ushort_ptr, b:{ a:byte, b:byte, c:byte }, c:int)
+ 2879. f_sfd(a:ushort_ptr, b:{ a:byte, b:byte, c:byte, d:byte }, c:int)
+ 2880. f_tfd(a:int, b:int, c:int)
+ 2881. f_ufd(a:int, b:int, c:int) -> int
+ 2882. f_vfd(a:ushort_ptr, b:{ a:byte, b:byte, c:byte }, c:int)
+ 2883. f_wfd(a:int_ptr, b:int, c:int, d:int, e:int, f:int, g:int)
+ 2884. f_xfd(a:int_ptr, b:int, c:int, d:int, e:int, f:int, g:int)
+ 2885. f_yfd(a:int, b:int, c:int, d:int, e:int, f:int, g:int)
+ 2886. f_zfd(a:int, b:int, c:int, d:int, e:int, f:int, g:int)
+ 2887. f_agd(a:int_ptr, b:int) -> int
+ 2888. f_bgd(a:int_ptr, b:int)
+ 2889. f_cgd(a:int, b:int)
+ 2890. f_dgd(a:short_ptr, b:int)
+ 2891. f_egd(a:int, b:int)
+ 2892. f_fgd(a:int, b:int, c:int)
+ 2893. f_ggd(a:int_ptr, b:int, c:int_ptr)
+ 2894. f_hgd(a:int, b:int, c:int)
+ 2895. f_igd(a:short_ptr, b:int, c:short_ptr)
+ 2896. f_jgd(a:{ a:int, b:int }) -> int
+ 2897. f_kgd(a:int_ptr, b:int_ptr, c:int, d:int) -> int
+ 2898. f_lgd(a:int_ptr, b:int_ptr, c:int, d:int) -> int
+ 2899. f_mgd(a:int_ptr, b:int_ptr, c:int_ptr, d:int) -> int
+ 2900. f_ngd(a:int_ptr, b:{ a:int, b:int, c:int, d:int }, c:int, d:int) -> int
+ 2901. f_ogd(a:int_ptr, b:{ a:int, b:int, c:int, d:int }, c:int, d:int) -> int
+ 2902. f_pgd(a:int, b:int_ptr, c:int, d:int) -> int
+ 2903. f_qgd(a:int, b:int, c:int, d:ubyte_ptr, e:ubyte_ptr, f:int, g:int, h:int)
+ 2904. f_rgd(a:int, b:int, c:ubyte_ptr, d:int, e:int, f:int)
+ 2905. f_sgd(a:int, b:int, c:int, d:int, e:int, f:int)
+ 2906. f_tgd(a:int, b:int, c:int, d:int, e:int, f:int)
+ 2907. f_ugd(a:int, b:int, c:int, d:int, e:int, f:int)
+ 2908. f_vgd(a:int, b:int, c:int, d:int, e:int, f:int)
+ 2909. f_wgd(a:int, b:int, c:int, d:int, e:int, f:int)
+ 2910. f_xgd(a:int, b:int, c:int, d:int, e:int, f:int)
+ 2911. f_ygd(a:int, b:int, c:int, d:int, e:int, f:int)
+ 2912. f_zgd(a:int, b:int, c:int, d:int, e:int, f:int)
+ 2913. f_ahd(a:int, b:int, c:int, d:int, e:int, f:{ a:int, b:int, c:int })
+ 2914. f_bhd(a:int, b:int, c:int, d:int, e:int, f:{ a:int, b:int, c:int })
+ 2915. f_chd(a:int, b:int, c:int, d:int, e:int, f:int)
+ 2916. f_dhd(a:int, b:int, c:int, d:int, e:int, f:int)
+ 2917. f_ehd(a:int, b:int, c:int, d:int, e:int, f:int)
+ 2918. f_fhd(a:int, b:int, c:int, d:int, e:int, f:int)
+ 2919. f_ghd(a:int, b:int, c:int, d:int, e:int, f:int)
+ 2920. f_hhd(a:int, b:int, c:ushort_ptr@1, d:int, e:int, f:{ a:int, b:int, c:int })
+ 2921. f_ihd(a:int, b:int, c:ushort_ptr@1, d:int, e:int, f:{ a:int, b:int, c:int })
+ 2922. f_jhd(a:int, b:int, c:ushort_ptr@1, d:int, e:int, f:{ a:int, b:int, c:int })
+ 2923. f_khd(a:int, b:int, c:ushort_ptr@1, d:int, e:int, f:{ a:int, b:int, c:int })
+ 2924. f_lhd(a:int, b:int, c:ushort_ptr@1, d:int, e:int, f:{ a:int, b:int, c:int })
+ 2925. f_mhd(a:int, b:int, c:ushort_ptr@1, d:int, e:int, f:{ a:int, b:int, c:int })
+ 2926. f_nhd(a:int, b:int, c:ushort_ptr@1, d:int, e:int, f:{ a:int, b:int, c:int })
+ 2927. f_ohd(a:int, b:int, c:ushort_ptr@1, d:int, e:int, f:{ a:int, b:int, c:int })
+ 2928. f_phd(a:int, b:int, c:int, d:int, e:int, f:{ a:int, b:int, c:int })
+ 2929. f_qhd(a:int, b:int, c:int, d:int, e:int, f:{ a:int, b:int, c:int })
+ 2930. f_rhd(a:int, b:int, c:int, d:int, e:int, f:{ a:int, b:int, c:int })
+ 2931. f_shd(a:int, b:int, c:int, d:int, e:int, f:{ a:int, b:int, c:int })
+ 2932. f_thd(a:int, b:int, c:{ a:short, b:short, c:short, d:short, e:short, f:short, g:short, h:short }, d:int, e:int, f:int)
+ 2933. f_uhd(a:int, b:int, c:{ a:short, b:short, c:short, d:short, e:short, f:short, g:short, h:short }, d:int, e:int, f:int)
+ 2934. f_vhd(a:int, b:int, c:int, d:int, e:int, f:int)
+ 2935. f_whd(a:int, b:int, c:int, d:int, e:int, f:{ a:int, b:int, c:int })
+ 2936. f_xhd(a:int, b:int, c:int, d:int, e:int, f:{ a:int, b:int, c:int })
+ 2937. f_yhd(a:int, b:int, c:int, d:int, e:int, f:{ a:int, b:int, c:int })
+ 2938. f_zhd(a:int, b:int, c:int, d:int, e:int, f:{ a:int, b:int, c:int })
+ 2939. f_aid(a:int, b:int, c:int, d:int, e:int, f:{ a:int, b:int, c:int })
+ 2940. f_bid(a:int, b:int, c:int, d:int, e:int, f:{ a:int, b:int, c:int })
+ 2941. f_cid(a:int, b:int, c:{ a:ubyte, b:ubyte, c:ubyte }, d:int, e:int, f:{ a:int, b:int, c:int })
+ 2942. f_did(a:int, b:int, c:int, d:int, e:int, f:{ a:int, b:int, c:int })
+ 2943. f_eid(a:int, b:int, c:int, d:int, e:int, f:{ a:int, b:int, c:int })
+ 2944. f_fid(a:int, b:int, c:int, d:int, e:int, f:{ a:int, b:int, c:int })
+ 2945. f_gid(a:int, b:int, c:int, d:int, e:int, f:{ a:int, b:int, c:int })
+ 2946. f_hid(a:int, b:int, c:int, d:int, e:int, f:{ a:int, b:int, c:int })
+ 2947. f_iid(a:int, b:int, c:int, d:int, e:int, f:{ a:int, b:int, c:int })
+ 2948. f_jid(a:int, b:int, c:{ a:ubyte, b:ubyte, c:ubyte }, d:int, e:int, f:{ a:int, b:int, c:int })
+ 2949. f_kid(a:int, b:int, c:int, d:int, e:int, f:int)
+ 2950. f_lid(a:int, b:int, c:int, d:int, e:int, f:int)
+ 2951. f_mid(a:int, b:int, c:int, d:int, e:int, f:int)
+ 2952. f_nid(a:int, b:int, c:int, d:int, e:int, f:int)
+ 2953. f_oid(a:int, b:int, c:int, d:int, e:int, f:int)
+ 2954. f_pid(a:int, b:int, c:int, d:int, e:int, f:int)
+ 2955. f_qid(a:int, b:{ a:int, b:int, c:int }, c:int, d:{ a:int, b:int, c:int })
+ 2956. f_rid(a:int, b:int_ptr, c:int, d:int)
+ 2957. f_sid(a:int, b:{ a:int, b:int, c:int }, c:int, d:{ a:int, b:int, c:int })
+ 2958. f_tid(a:int, b:int_ptr, c:int, d:int)
+ 2959. f_uid(a:int, b:{ a:int, b:int, c:int }, c:int, d:{ a:int, b:int, c:int })
+ 2960. f_vid(a:int, b:int_ptr, c:int, d:int)
+ 2961. f_wid(a:int, b:{ a:int, b:int, c:int }, c:int, d:{ a:int, b:int, c:int })
